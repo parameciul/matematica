@@ -6450,6 +6450,672 @@ Show that the perimeter of triangle $CMN$ is constant and independent of the pos
 
 ## Clasa a X-a / Grade 10
 
+### Fișă recapitulativă: numere complexe
+- Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-recapitulativa-numere-complexe-1043
+- Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-recapitulativa-numere-complexe-1043
+- Author: Laura Miron. License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Published: 2026-12-02. Updated: 2026-12-02.
+- Fișă recapitulativă pentru clasa a X-a: forma algebrică, conjugat și modul, ecuații în ℂ, forma trigonometrică, Moivre și rădăcini, 41 de probleme.
+- Rezumat: Fișa recapitulează capitolul despre numere complexe: forma algebrică, puterile lui i, conjugatul și modulul, interpretarea geometrică și ecuațiile de gradul al doilea și bipătrate în ℂ. Urmează forma trigonometrică, înmulțirea ca rotație, formula lui Moivre, rădăcinile de ordinul n și o secțiune de analiză a erorilor.
+- Întrebări frecvente:
+  - Q: Cum aleg între forma algebrică și forma trigonometrică?
+  - A: Adunarea și scăderea se fac ușor în forma algebrică. Înmulțirea, împărțirea și mai ales puterile mari se fac mai repede în forma trigonometrică: modulele se înmulțesc, iar argumentele se adună. Pentru puterile lui 1 + i este și mai scurt să folosești (1 + i)² = 2i.
+  - Q: De ce soluțiile unei ecuații de gradul al doilea cu coeficienți reali sunt conjugate?
+  - A: Când discriminantul este negativ, formula dă soluțiile (−b ± i√(−Δ))/(2a), care diferă doar prin semnul părții imaginare. De aceea, dacă știi o soluție nereală, o știi și pe cealaltă, iar relațiile lui Viète rămân valabile: suma este −b/a, iar produsul c/a.
+  - Q: Câte rădăcini de ordinul n are un număr complex nenul?
+  - A: Are exact n rădăcini de ordinul n. Toate au același modul, rădăcina de ordinul n a modulului, iar argumentele lor diferă prin multipli de 2π/n. Pentru n ≥ 3, imaginile lor sunt vârfurile unui poligon regulat cu n laturi. De exemplu, ecuația z⁴ = 16 are patru soluții: ±2 și ±2i.
+
+La finalul fișei vei ști să:
+- identifici partea reală, partea imaginară, conjugatul și modulul unui număr complex și calculezi puterile lui $i$;
+- efectuezi operații cu numere complexe scrise sub formă algebrică și folosești proprietățile conjugatului și ale modulului;
+- interpretezi geometric adunarea, scăderea și înmulțirea cu un număr real și descrii mulțimi de puncte din plan;
+- rezolvi în $\mathbb{C}$ ecuații de gradul al doilea cu coeficienți reali și ecuații bipătrate și folosești relațiile lui Viète;
+- treci de la forma algebrică la forma trigonometrică și invers, înmulțești și împarți numere complexe scrise sub formă trigonometrică și interpretezi geometric rezultatul;
+- ridici la putere cu formula lui Moivre, alegând forma de scriere potrivită;
+- determini rădăcinile de ordinul $n$ ale unui număr complex, rezolvi ecuații binome și reprezinți soluțiile în plan.
+1. Forma algebrică a unui număr complex
+Definiții
+Orice număr complex se scrie în mod unic $z=a+bi$, cu $a,b\in\mathbb{R}$ și $i^2=-1$. Numărul $a=\operatorname{Re}z$ este partea reală, iar $b=\operatorname{Im}z$ este partea imaginară.
+- $z$ este real dacă $b=0$; $z$ este pur imaginar dacă $a=0$ și $b\ne 0$.
+- Egalitatea: $a+bi=c+di$ dacă și numai dacă $a=c$ și $b=d$.
+Puterile lui $i$ și operațiile
+- Puterile lui $i$ se repetă din patru în patru: $i^{4k}=1$, $i^{4k+1}=i$, $i^{4k+2}=-1$, $i^{4k+3}=-i$, $k\in\mathbb{N}$.
+- $(a+bi)\pm(c+di)=(a\pm c)+(b\pm d)i$ și $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$.
+- La împărțire amplificăm cu conjugatul numitorului: $\frac{a+bi}{c+di}=\frac{(a+bi)(c-di)}{c^2+d^2}$.
+2. Conjugatul și modulul
+Definiții și proprietăți
+Pentru $z=a+bi$: $\overline{z}=a-bi$ și $|z|=\sqrt{a^2+b^2}$.
+- $z\cdot\overline{z}=|z|^2$, $z+\overline{z}=2a$, $z-\overline{z}=2bi$.
+- $\overline{z_1\pm z_2}=\overline{z_1}\pm\overline{z_2}$, $\overline{z_1z_2}=\overline{z_1}\cdot\overline{z_2}$, $\overline{\left(\frac{z_1}{z_2}\right)}=\frac{\overline{z_1}}{\overline{z_2}}$, $\overline{z^n}=\left(\overline{z}\right)^n$.
+- $|z_1z_2|=|z_1|\cdot|z_2|$, $\left|\frac{z_1}{z_2}\right|=\frac{|z_1|}{|z_2|}$, $|z^n|=|z|^n$, $|z_1+z_2|\le|z_1|+|z_2|$.
+- $z$ este real dacă și numai dacă $\overline{z}=z$; $z$ are partea reală $0$ dacă și numai dacă $\overline{z}=-z$.
+De la $\mathbb{R}$ la $\mathbb{C}$
+- Rămân valabile: proprietățile adunării și ale înmulțirii, formulele de calcul prescurtat, formula soluțiilor ecuației de gradul al doilea și relațiile lui Viète.
+- Numerele complexe nereale nu se compară: scrieri ca $z>0$ sau $z_1<z_2$ au sens numai pentru numere reale.
+- Modulul se calculează cu $|z|^2=z\cdot\overline{z}$, nu cu $z^2$.
+3. Interpretarea geometrică
+Puncte și vectori
+Numărului $z=a+bi$ îi asociem punctul $M(a,b)$, numit imaginea lui $z$ ($z$ este afixul lui $M$), și vectorul $\overrightarrow{OM}$.
+- Imaginea lui $\overline{z}$ este simetrica lui $M$ față de axa $Ox$, iar imaginea lui $-z$ este simetrica lui $M$ față de $O$.
+- Adunarea: $z_1+z_2$ este afixul celui de-al patrulea vârf al paralelogramului construit pe vectorii $\overrightarrow{OM_1}$ și $\overrightarrow{OM_2}$ (regula paralelogramului).
+- Scăderea: vectorul $\overrightarrow{AB}$ are afixul $z_B-z_A$, deci $AB=|z_B-z_A|$. Mijlocul segmentului $[AB]$ are afixul $\frac{z_A+z_B}{2}$, iar centrul de greutate al triunghiului $ABC$ are afixul $\frac{z_A+z_B+z_C}{3}$.
+- Înmulțirea cu un număr real $k\ne 0$ este omotetia de centru $O$ și raport $k$.
+Mulțimi de puncte
+- $|z-z_0|=r$ descrie cercul de centru $M_0$ (afixul $z_0$) și rază $r$.
+- $|z-z_1|=|z-z_2|$ descrie mediatoarea segmentului $[M_1M_2]$.
+4. Ecuații de gradul al doilea în ℂ
+Ecuația de gradul al doilea cu coeficienți reali
+Ecuația $az^2+bz+c=0$, cu $a,b,c\in\mathbb{R}$, $a\ne 0$ și $\Delta=b^2-4ac<0$, are soluțiile
+$$z_{1,2}=\frac{-b\pm i\sqrt{-\Delta}}{2a}.$$
+- Soluțiile sunt numere complexe conjugate: $z_2=\overline{z_1}$.
+- Relațiile lui Viète rămân valabile: $z_1+z_2=-\frac{b}{a}$, $z_1z_2=\frac{c}{a}$.
+Ecuații bipătrate. Ecuația $z^2=w$
+- Ecuația bipătrată $az^4+bz^2+c=0$: notăm $z^2=y$, rezolvăm $ay^2+by+c=0$, apoi ecuațiile $z^2=y_1$ și $z^2=y_2$.
+- Ecuația $z^2=w$: scriem $z=x+yi$, cu $x,y\in\mathbb{R}$, și folosim egalitatea a două numere complexe.
+5. Forma trigonometrică
+Definiție
+Pentru $z=a+bi\ne 0$: $z=r(\cos t+i\sin t)$, cu $r=|z|>0$ și $t=\arg z\in[0,2\pi)$, unde $\cos t=\frac{a}{r}$ și $\sin t=\frac{b}{r}$. Unghiul $t$ se alege după cadranul în care se află $M$.
+Înmulțirea și împărțirea
+- $z_1z_2=r_1r_2\bigl(\cos(t_1+t_2)+i\sin(t_1+t_2)\bigr)$ și $\frac{z_1}{z_2}=\frac{r_1}{r_2}\bigl(\cos(t_1-t_2)+i\sin(t_1-t_2)\bigr)$. Dacă unghiul obținut nu este în $[0,2\pi)$, adunăm sau scădem multipli de $2\pi$.
+- Înmulțirea cu $\cos t+i\sin t$ este rotația de centru $O$ și unghi $t$ (în sens trigonometric). Înmulțirea cu $r(\cos t+i\sin t)$ este această rotație urmată de omotetia de centru $O$ și raport $r$.
+6. Formula lui Moivre. Rădăcinile de ordinul n
+Formula lui Moivre
+$$\bigl[r(\cos t+i\sin t)\bigr]^n=r^n(\cos nt+i\sin nt),\quad n\in\mathbb{N}^*.$$
+Rădăcinile de ordinul $n$
+Rădăcinile de ordinul $n$ ale numărului $w=r(\cos t+i\sin t)$, adică soluțiile ecuației binome $z^n=w$, sunt
+$$z_k=\sqrt[n]{r}\left(\cos\frac{t+2k\pi}{n}+i\sin\frac{t+2k\pi}{n}\right),\quad k\in\{0,1,\ldots,n-1\}.$$
+Pentru $n\ge 3$, imaginile lor sunt vârfurile unui poligon regulat cu $n$ laturi, înscris în cercul de centru $O$ și rază $\sqrt[n]{r}$.
+Exemplul 1 (alegerea formei potrivite)
+Calculăm $\left(\sqrt{3}-i\right)^6$. Sub formă algebrică ar trebui să dezvoltăm o putere a șasea. Scriem baza sub formă trigonometrică: $\sqrt{3}-i=2\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)$, deci
+$$\left(\sqrt{3}-i\right)^6=2^6(\cos 11\pi+i\sin 11\pi)=64(\cos\pi+i\sin\pi)=-64.$$
+Pentru puterile lui $1+i$ este mai rapid să folosim $(1+i)^2=2i$.
+Exemplul 2 (ecuație binomă)
+Rezolvăm $z^3=8i$. Avem $8i=8\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)$, deci
+$$z_k=2\left(\cos\frac{\frac{\pi}{2}+2k\pi}{3}+i\sin\frac{\frac{\pi}{2}+2k\pi}{3}\right),\quad k\in\{0,1,2\}.$$
+Obținem unghiurile $\frac{\pi}{6}$, $\frac{5\pi}{6}$, $\frac{3\pi}{2}$ și soluțiile $z_0=\sqrt{3}+i$, $z_1=-\sqrt{3}+i$, $z_2=-2i$. Imaginile lor sunt vârfurile unui triunghi echilateral înscris în cercul de centru $O$ și rază $2$.
+Exerciții
+A. Forma algebrică. Egalitatea a două numere complexe. Puterile lui i
+-
+Necesitatea numerelor complexe.
+a) Arătați că ecuația $x^2-2x+5=0$ nu are soluții reale.
+b) Verificați prin calcul că numerele $1+2i$ și $1-2i$ sunt soluții ale ecuației în $\mathbb{C}$.
+c) Ce proprietate a numărului $i$ ați folosit la punctul b)?
+-
+Completați tabelul.
+$z$
+$\operatorname{Re}z$
+$\operatorname{Im}z$
+$\overline{z}$
+$\lvert z\rvert$
+$3-4i$
+$-5i$
+$7$
+$-\frac{1}{2}+\frac{\sqrt{3}}{2}i$
+$(2+i)^2$
+-
+Calculați:
+a) $i^{14}$;
+b) $i^{2027}$;
+c) $i^{4n+3}$, unde $n\in\mathbb{N}$;
+d) $i+i^2+i^3+\ldots+i^{10}$;
+e) $i\cdot i^2\cdot i^3\cdot\ldots\cdot i^{10}$.
+-
+Determinați numerele reale $x$ și $y$ pentru care:
+a) $(x+2)+(y-1)i=5+3i$;
+b) $(2x-y)+(x+y)i=1+5i$;
+c) $x(1+i)+y(2-i)=4+i$;
+d) $(x+yi)(2-i)=5+5i$.
+-
+Determinați numărul real $m$ pentru care:
+a) $z=\left(m^2-1\right)+(m+1)i$ este număr real;
+b) $z=\left(m^2-9\right)+(m+3)i$ este pur imaginar;
+c) $w=\frac{m+2i}{1+i}$ este număr real. Pentru ce valoare a lui $m$ este $w$ pur imaginar?
+-
+Determinați numărul complex $z$ pentru care:
+a) $2z+3i=4-i$;
+b) $(1+i)z=3-i$;
+c) $iz+2=3i$.
+B. Operații cu numere complexe. Conjugatul și modulul
+-
+Calculați și scrieți rezultatul sub forma $a+bi$, cu $a,b\in\mathbb{R}$:
+a) $(3-2i)+(-1+5i)$;
+b) $(2+3i)(4-i)$;
+c) $(1-2i)^2$;
+d) $(1+i)^3$;
+e) $\frac{5}{2-i}$;
+f) $\frac{3+i}{1+2i}$;
+g) $(2+i)(2-i)$;
+h) $\frac{1+i}{1-i}+\frac{1-i}{1+i}$.
+-
+Fie $z_1=2-3i$ și $z_2=1+i$. Calculați:
+a) $\overline{z_1}+z_2$;
+b) $z_1\cdot\overline{z_2}$;
+c) $|z_1|$, $|z_2|$ și $|z_1z_2|$. Verificați că $|z_1z_2|=|z_1|\cdot|z_2|$;
+d) $\frac{z_1}{z_2}$ și $\left|\frac{z_1}{z_2}\right|$.
+-
+Calculați modulul numărului, fără a-l aduce la forma algebrică:
+a) $(3+4i)^5$;
+b) $\frac{(1+i)^4}{\left(1-i\sqrt{3}\right)^3}$;
+c) $\frac{(2-i)(3+4i)}{1+2i}$.
+-
+Arătați, folosind proprietățile conjugatului, că:
+a) $(2+i)^6+(2-i)^6$ este număr real;
+b) $(1+i)^{10}-(1-i)^{10}$ este pur imaginar;
+c) pentru orice $z\in\mathbb{C}$, numărul $z^2+\left(\overline{z}\right)^2$ este real.
+-
+Determinați numerele complexe $z$ pentru care:
+a) $z+2\overline{z}=6-i$;
+b) $|z|+z=8+4i$;
+c) $z\cdot\overline{z}+3\left(z-\overline{z}\right)=13+12i$;
+d) $\overline{z}=z^2$.
+-
+Fie $z\in\mathbb{C}$ cu $|z|=1$.
+a) Arătați că $\overline{z}=\frac{1}{z}$.
+b) Deduceți că $z+\frac{1}{z}$ este număr real.
+c) Verificați rezultatul pentru $z=\frac{3}{5}+\frac{4}{5}i$.
+-
+Ce rămâne adevărat din $\mathbb{R}$ în $\mathbb{C}$? Stabiliți dacă afirmația este adevărată sau falsă. Justificați afirmațiile adevărate și dați un contraexemplu pentru cele false.
+a) Pentru orice $z_1,z_2\in\mathbb{C}$: $(z_1+z_2)^2=z_1^2+2z_1z_2+z_2^2$.
+b) Pentru orice $z\in\mathbb{C}$: $z^2\ge 0$.
+c) Pentru orice $z\in\mathbb{C}$: $|z|^2=z^2$.
+d) Pentru orice $z\in\mathbb{C}$: $|z|^2=z\cdot\overline{z}$.
+e) Dacă $z_1,z_2\in\mathbb{C}$ și $z_1^2+z_2^2=0$, atunci $z_1=z_2=0$.
+f) Pentru orice $z_1,z_2\in\mathbb{C}$: $|z_1+z_2|=|z_1|+|z_2|$.
+C. Interpretarea geometrică
+-
+În planul complex se consideră punctele $A$, $B$, $C$ de afixe $z_A=1+2i$, $z_B=4+3i$ și $z_C=2-i$.
+a) Reprezentați punctele $A$, $B$, $C$ și vectorii $\overrightarrow{OA}$ și $\overrightarrow{OB}$.
+b) Construiți punctul $S$ de afix $z_A+z_B$. Ce fel de patrulater este $OASB$?
+c) Determinați afixul vectorului $\overrightarrow{AB}$ și lungimea segmentului $[AB]$.
+d) Determinați afixul mijlocului $M$ al segmentului $[BC]$ și afixul centrului de greutate $G$ al triunghiului $ABC$.
+e) Determinați afixul punctului $D$ pentru care $ABCD$ este paralelogram.
+-
+Fie $z=2+i$.
+a) Reprezentați în același sistem de axe imaginile numerelor $z$, $3z$, $-2z$ și $\frac{1}{2}z$.
+b) Ce observați despre poziția acestor puncte? Ce transformare geometrică duce imaginea lui $z$ în imaginea lui $kz$, unde $k\in\mathbb{R}^*$?
+c) Calculați $|3z|$, $\left|-2z\right|$ și $\left|\frac{1}{2}z\right|$ și comparați-le cu $|z|$.
+-
+Punctele $A$, $B$, $C$ au afixele $z_A=1+i$, $z_B=3+5i$ și $z_C=5-i$. Calculați lungimile laturilor triunghiului $ABC$, precizați natura triunghiului și calculați aria lui.
+-
+Fie $z=a+bi$, cu $a,b\in\mathbb{R}$, și $M$ imaginea lui $z$. Completați tabelul, scriind fiecare condiție cu ajutorul lui $a$ și $b$ și descriind mulțimea punctelor $M$.
+Condiția
+Scrisă cu $a$ și $b$
+Mulțimea punctelor $M$
+$z$ este număr real
+$z$ este pur imaginar
+$\lvert z\rvert=1$
+$\operatorname{Re}z=\operatorname{Im}z$
+$z\ne 0$ și $\arg z=\frac{\pi}{4}$
+$\lvert z-2i\rvert=\lvert z\rvert$
+-
+Reprezentați în plan mulțimea punctelor $M$ de afix $z$ pentru care:
+a) $|z-1-i|=2$;
+b) $|z-2|=|z+2i|$;
+c) $1\le|z|\le 2$;
+d) $|z-3|\le|z|$.
+D. Ecuații de gradul al doilea în ℂ. Ecuații bipătrate. Relațiile lui Viète
+-
+Rezolvați în $\mathbb{C}$ ecuațiile:
+a) $z^2+9=0$;
+b) $z^2-4z+13=0$;
+c) $z^2+z+1=0$;
+d) $2z^2-2z+5=0$;
+e) $z^2-2\sqrt{2}\,z+3=0$.
+-
+Determinați numerele complexe $z$ pentru care:
+a) $z^2=-2i$;
+b) $z^2=3+4i$;
+c) $z^2=-5+12i$.
+-
+Rezolvați în $\mathbb{C}$ ecuațiile bipătrate:
+a) $z^4+5z^2+4=0$;
+b) $z^4-3z^2-4=0$;
+c) $z^4+2z^2-3=0$;
+d) $z^4+z^2+1=0$.
+-
+Fie $z_1$ și $z_2$ soluțiile ecuației $z^2-2z+5=0$. Fără a rezolva ecuația, calculați:
+a) $z_1+z_2$ și $z_1z_2$;
+b) $z_1^2+z_2^2$;
+c) $\frac{1}{z_1}+\frac{1}{z_2}$;
+d) $|z_1|$ și $|z_2|$ (folosiți faptul că soluțiile sunt conjugate);
+e) $z_1^3+z_2^3$.
+-
+Ecuații cu soluții date.
+a) Scrieți o ecuație de gradul al doilea cu coeficienți reali care are soluția $z_1=3-2i$.
+b) Determinați numerele reale $a$ și $b$ pentru care $z=1+i$ este soluție a ecuației $z^2+az+b=0$. Care este cealaltă soluție?
+-
+Fie $\varepsilon$ o soluție a ecuației $z^2+z+1=0$.
+a) Arătați că $\varepsilon^3=1$ și $\overline{\varepsilon}=\varepsilon^2$.
+b) Calculați $\varepsilon^{2027}+\frac{1}{\varepsilon^{2027}}$.
+c) Calculați $(1+\varepsilon)\left(1+\varepsilon^2\right)$.
+E. Forma trigonometrică. Înmulțirea și împărțirea
+-
+Scrieți sub formă trigonometrică numerele:
+a) $z_1=-6$;
+b) $z_2=3i$;
+c) $z_3=1-i$;
+d) $z_4=-\sqrt{3}+i$;
+e) $z_5=-2-2i\sqrt{3}$;
+f) $z_6=\frac{4i}{1+i\sqrt{3}}$.
+-
+Scrieți sub formă algebrică numerele:
+a) $4\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)$;
+b) $\sqrt{2}\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)$;
+c) $6\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)$;
+d) $5\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)$.
+-
+Precizați dacă scrierea este forma trigonometrică a numărului. Dacă nu este, scrieți forma trigonometrică corectă.
+a) $2\left(\cos\frac{\pi}{9}-i\sin\frac{\pi}{9}\right)$;
+b) $-3\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)$;
+c) $\cos\frac{\pi}{5}+i\sin\frac{\pi}{5}$;
+d) $\sin\frac{\pi}{10}+i\cos\frac{\pi}{10}$.
+-
+Fie $z_1=6\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right)$ și $z_2=2\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)$. Calculați sub formă trigonometrică, apoi sub formă algebrică:
+a) $z_1z_2$;
+b) $\frac{z_1}{z_2}$;
+c) $\frac{z_2}{z_1}$.
+-
+Fie $z_1=1+i\sqrt{3}$ și $z_2=1-i$.
+a) Scrieți $z_1$ și $z_2$ sub formă trigonometrică.
+b) Calculați $\frac{z_1}{z_2}$ în două moduri: sub formă algebrică și sub formă trigonometrică.
+c) Comparând rezultatele, deduceți valorile lui $\cos\frac{7\pi}{12}$ și $\sin\frac{7\pi}{12}$.
+-
+Rotații și omotetii.
+a) Punctul $A$ are afixul $z_A=3+i$. Determinați afixul punctului $B$, obținut prin rotația lui $A$ în jurul originii cu unghiul $\frac{\pi}{2}$.
+b) Determinați afixul punctului $C$ pentru care $OACB$ este pătrat.
+c) Ce transformare geometrică duce punctul de afix $z$ în punctul de afix $\left(\sqrt{3}+i\right)z$?
+d) Punctul $P$ are afixul $2i$, iar punctul $Q$ se obține prin rotația lui $P$ în jurul originii cu unghiul $\frac{\pi}{3}$. Determinați afixul lui $Q$ și arătați că triunghiul $OPQ$ este echilateral.
+F. Ridicarea la putere. Formula lui Moivre
+-
+Calculați, folosind formula lui Moivre:
+a) $\left[2\left(\cos\frac{\pi}{12}+i\sin\frac{\pi}{12}\right)\right]^6$;
+b) $\left(\cos\frac{\pi}{8}+i\sin\frac{\pi}{8}\right)^{20}$;
+c) $\left(\cos\frac{2\pi}{9}+i\sin\frac{2\pi}{9}\right)^3\cdot\left(\cos\frac{\pi}{9}+i\sin\frac{\pi}{9}\right)^3$.
+-
+Calculați, scriind mai întâi baza sub formă trigonometrică:
+a) $(1+i)^{12}$;
+b) $\left(1-i\sqrt{3}\right)^6$;
+c) $\left(\sqrt{3}+i\right)^9$;
+d) $\left(\frac{1+i}{\sqrt{2}}\right)^{2027}$.
+-
+Alegerea formei potrivite.
+a) Calculați $(1+i)^{10}$ în două moduri: folosind $(1+i)^2=2i$ și folosind formula lui Moivre. Care cale este mai scurtă?
+b) Calculați $(1+i)^8+(1-i)^8$.
+c) Calculați $\left(\frac{1+i}{1-i}\right)^{2026}$.
+-
+Fie $z=1+i\sqrt{3}$.
+a) Determinați cel mai mic număr natural nenul $n$ pentru care $z^n$ este număr real.
+b) Determinați cel mai mic număr natural nenul $n$ pentru care $z^n$ este număr real pozitiv.
+c) Există $n\in\mathbb{N}^*$ pentru care $z^n$ este pur imaginar? Justificați.
+G. Rădăcinile de ordinul n. Ecuații binome
+-
+Determinați:
+a) rădăcinile de ordinul $2$ ale numărului $-2+2i\sqrt{3}$;
+b) rădăcinile de ordinul $4$ ale numărului $-8+8i\sqrt{3}$;
+c) rădăcinile de ordinul $3$ ale numărului $-1+i$;
+d) rădăcinile de ordinul $6$ ale numărului $-64$.
+-
+Rezolvați ecuațiile binome, reprezentați soluțiile în plan și precizați ce poligon formează imaginile lor:
+a) $z^3=-27$;
+b) $z^4=-16$;
+c) $z^6=1$;
+d) $z^5=1$.
+-
+Rezolvați în $\mathbb{C}$:
+a) ecuația $z^3=1$, în două moduri: descompunând $z^3-1$ în factori și cu formula rădăcinilor de ordinul $n$. Comparați rezultatele;
+b) ecuația $z^6-7z^3-8=0$;
+c) ecuația $(z-1)^3=8$. Cum se obțin imaginile soluțiilor din imaginile soluțiilor ecuației $u^3=8$?
+H. Analiza erorilor
+-
+Fiecare dintre rezolvările de mai jos conține o greșeală. Găsiți greșeala și scrieți rezolvarea corectă.
+a) $|3-4i|=\sqrt{3^2+(-4i)^2}=\sqrt{9-16}=\sqrt{-7}$, deci numărul nu are modul.
+b) $\frac{2+i}{1-i}=\frac{(2+i)(1+i)}{(1-i)(1+i)}$, iar $(1-i)(1+i)=1-i^2=1-1=0$, deci împărțirea nu se poate face.
+c) $(1+i)^2=1^2+i^2=1-1=0$.
+d) Numărul $-2\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)$ are modulul $-2$ și argumentul redus $\frac{\pi}{3}$.
+e) Ecuația $z^4=16$ are în $\mathbb{C}$ soluțiile $2$ și $-2$.
+Pentru cei care vor mai mult
+-
+Fie $z_1,z_2\in\mathbb{C}$ cu $|z_1|=|z_2|=1$ și $z_1z_2\ne -1$. Arătați că numărul $\frac{z_1+z_2}{1+z_1z_2}$ este real.
+-
+Fie $x\in\mathbb{R}$. Calculând $(\cos x+i\sin x)^3$ în două moduri (cu formula lui Moivre și cu formula cubului unei sume), deduceți că
+$$\cos 3x=4\cos^3x-3\cos x\quad\text{și}\quad\sin 3x=3\sin x-4\sin^3x.$$
+-
+Fie $w=\cos\frac{2\pi}{5}+i\sin\frac{2\pi}{5}$.
+a) Arătați că $w^5=1$ și că $1+w+w^2+w^3+w^4=0$.
+b) Deduceți că $\cos\frac{2\pi}{5}+\cos\frac{4\pi}{5}=-\frac{1}{2}$.
+
+--- EN ---
+
+The worksheet reviews the chapter on complex numbers: the algebraic form, powers of i, the conjugate and the modulus, the geometric meaning and quadratic and biquadratic equations in ℂ. Then come the trigonometric form, multiplication as a rotation, De Moivre's formula, n-th roots and a section on finding mistakes.
+
+Q: How do I choose between the algebraic form and the trigonometric form?
+A: Addition and subtraction are easy in algebraic form. Multiplication, division and above all large powers are quicker in trigonometric form: the moduli multiply and the arguments add. For powers of 1 + i it is even shorter to use (1 + i)² = 2i.
+Q: Why are the solutions of a quadratic equation with real coefficients conjugates?
+A: When the discriminant is negative, the formula gives the solutions (−b ± i√(−Δ))/(2a), which differ only in the sign of the imaginary part. So if you know one non-real solution you also know the other, and Viète's formulas still hold: the sum is −b/a and the product is c/a.
+Q: How many n-th roots does a non-zero complex number have?
+A: It has exactly n roots of order n. They all have the same modulus, the n-th root of the modulus, and their arguments differ by multiples of 2π/n. For n ≥ 3 their images are the vertices of a regular polygon with n sides. For example, the equation z⁴ = 16 has four solutions: ±2 and ±2i.
+
+By the end of this worksheet you will be able to:
+- identify the real part, the imaginary part, the conjugate and the modulus of a complex number and work out the powers of $i$;
+- carry out operations with complex numbers in algebraic form and use the properties of the conjugate and of the modulus;
+- interpret addition, subtraction and multiplication by a real number geometrically and describe sets of points in the plane;
+- solve quadratic equations with real coefficients and biquadratic equations in $\mathbb{C}$ and use Viète's formulas;
+- go from the algebraic form to the trigonometric form and back, multiply and divide complex numbers in trigonometric form and interpret the result geometrically;
+- raise to a power with De Moivre's formula, choosing the most suitable form;
+- find the $n$-th roots of a complex number, solve binomial equations and plot the solutions in the plane.
+1. The algebraic form of a complex number
+Definitions
+Every complex number can be written in exactly one way as $z=a+bi$, with $a,b\in\mathbb{R}$ and $i^2=-1$. The number $a=\operatorname{Re}z$ is the real part and $b=\operatorname{Im}z$ is the imaginary part.
+- $z$ is real if $b=0$; $z$ is purely imaginary if $a=0$ and $b\ne 0$.
+- Equality: $a+bi=c+di$ if and only if $a=c$ and $b=d$.
+Powers of $i$ and operations
+- The powers of $i$ repeat every four steps: $i^{4k}=1$, $i^{4k+1}=i$, $i^{4k+2}=-1$, $i^{4k+3}=-i$, $k\in\mathbb{N}$.
+- $(a+bi)\pm(c+di)=(a\pm c)+(b\pm d)i$ and $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$.
+- To divide, multiply the numerator and the denominator by the conjugate of the denominator: $\frac{a+bi}{c+di}=\frac{(a+bi)(c-di)}{c^2+d^2}$.
+2. The conjugate and the modulus
+Definitions and properties
+For $z=a+bi$: $\overline{z}=a-bi$ and $|z|=\sqrt{a^2+b^2}$.
+- $z\cdot\overline{z}=|z|^2$, $z+\overline{z}=2a$, $z-\overline{z}=2bi$.
+- $\overline{z_1\pm z_2}=\overline{z_1}\pm\overline{z_2}$, $\overline{z_1z_2}=\overline{z_1}\cdot\overline{z_2}$, $\overline{\left(\frac{z_1}{z_2}\right)}=\frac{\overline{z_1}}{\overline{z_2}}$, $\overline{z^n}=\left(\overline{z}\right)^n$.
+- $|z_1z_2|=|z_1|\cdot|z_2|$, $\left|\frac{z_1}{z_2}\right|=\frac{|z_1|}{|z_2|}$, $|z^n|=|z|^n$, $|z_1+z_2|\le|z_1|+|z_2|$.
+- $z$ is real if and only if $\overline{z}=z$; $z$ has real part $0$ if and only if $\overline{z}=-z$.
+From $\mathbb{R}$ to $\mathbb{C}$
+- Still true: the properties of addition and multiplication, the special products, the formula for the solutions of a quadratic equation and Viète's formulas.
+- Non-real complex numbers cannot be compared: statements like $z>0$ or $z_1<z_2$ only make sense for real numbers.
+- The modulus is found with $|z|^2=z\cdot\overline{z}$, not with $z^2$.
+3. The geometric interpretation
+Points and vectors
+To the number $z=a+bi$ we attach the point $M(a,b)$, called the image of $z$ ($z$ is the affix of $M$), and the vector $\overrightarrow{OM}$.
+- The image of $\overline{z}$ is the reflection of $M$ in the axis $Ox$, and the image of $-z$ is the reflection of $M$ in $O$.
+- Addition: $z_1+z_2$ is the affix of the fourth vertex of the parallelogram built on the vectors $\overrightarrow{OM_1}$ and $\overrightarrow{OM_2}$ (the parallelogram rule).
+- Subtraction: the vector $\overrightarrow{AB}$ has the affix $z_B-z_A$, so $AB=|z_B-z_A|$. The midpoint of the segment $[AB]$ has the affix $\frac{z_A+z_B}{2}$, and the centroid of triangle $ABC$ has the affix $\frac{z_A+z_B+z_C}{3}$.
+- Multiplication by a real number $k\ne 0$ is the dilation with centre $O$ and ratio $k$.
+Sets of points
+- $|z-z_0|=r$ describes the circle with centre $M_0$ (affix $z_0$) and radius $r$.
+- $|z-z_1|=|z-z_2|$ describes the perpendicular bisector of the segment $[M_1M_2]$.
+4. Quadratic equations in ℂ
+The quadratic equation with real coefficients
+The equation $az^2+bz+c=0$, with $a,b,c\in\mathbb{R}$, $a\ne 0$ and $\Delta=b^2-4ac<0$, has the solutions
+$$z_{1,2}=\frac{-b\pm i\sqrt{-\Delta}}{2a}.$$
+- The solutions are complex conjugates: $z_2=\overline{z_1}$.
+- Viète's formulas still hold: $z_1+z_2=-\frac{b}{a}$, $z_1z_2=\frac{c}{a}$.
+Biquadratic equations. The equation $z^2=w$
+- The biquadratic equation $az^4+bz^2+c=0$: let $z^2=y$, solve $ay^2+by+c=0$, then the equations $z^2=y_1$ and $z^2=y_2$.
+- The equation $z^2=w$: write $z=x+yi$, with $x,y\in\mathbb{R}$, and use the equality of two complex numbers.
+5. The trigonometric form
+Definition
+For $z=a+bi\ne 0$: $z=r(\cos t+i\sin t)$, with $r=|z|>0$ and $t=\arg z\in[0,2\pi)$, where $\cos t=\frac{a}{r}$ and $\sin t=\frac{b}{r}$. Choose the angle $t$ according to the quadrant that contains $M$.
+Multiplication and division
+- $z_1z_2=r_1r_2\bigl(\cos(t_1+t_2)+i\sin(t_1+t_2)\bigr)$ and $\frac{z_1}{z_2}=\frac{r_1}{r_2}\bigl(\cos(t_1-t_2)+i\sin(t_1-t_2)\bigr)$. If the angle you get is not in $[0,2\pi)$, add or subtract multiples of $2\pi$.
+- Multiplying by $\cos t+i\sin t$ is the rotation with centre $O$ through the angle $t$ (anticlockwise). Multiplying by $r(\cos t+i\sin t)$ is this rotation followed by the dilation with centre $O$ and ratio $r$.
+6. De Moivre's formula. The n-th roots
+De Moivre's formula
+$$\bigl[r(\cos t+i\sin t)\bigr]^n=r^n(\cos nt+i\sin nt),\quad n\in\mathbb{N}^*.$$
+The $n$-th roots
+The $n$-th roots of the number $w=r(\cos t+i\sin t)$, that is the solutions of the binomial equation $z^n=w$, are
+$$z_k=\sqrt[n]{r}\left(\cos\frac{t+2k\pi}{n}+i\sin\frac{t+2k\pi}{n}\right),\quad k\in\{0,1,\ldots,n-1\}.$$
+For $n\ge 3$, their images are the vertices of a regular polygon with $n$ sides, inscribed in the circle with centre $O$ and radius $\sqrt[n]{r}$.
+Example 1 (choosing the right form)
+We work out $\left(\sqrt{3}-i\right)^6$. In algebraic form we would have to expand a sixth power. Write the base in trigonometric form: $\sqrt{3}-i=2\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)$, so
+$$\left(\sqrt{3}-i\right)^6=2^6(\cos 11\pi+i\sin 11\pi)=64(\cos\pi+i\sin\pi)=-64.$$
+For powers of $1+i$ it is quicker to use $(1+i)^2=2i$.
+Example 2 (a binomial equation)
+We solve $z^3=8i$. We have $8i=8\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)$, so
+$$z_k=2\left(\cos\frac{\frac{\pi}{2}+2k\pi}{3}+i\sin\frac{\frac{\pi}{2}+2k\pi}{3}\right),\quad k\in\{0,1,2\}.$$
+We get the angles $\frac{\pi}{6}$, $\frac{5\pi}{6}$, $\frac{3\pi}{2}$ and the solutions $z_0=\sqrt{3}+i$, $z_1=-\sqrt{3}+i$, $z_2=-2i$. Their images are the vertices of an equilateral triangle inscribed in the circle with centre $O$ and radius $2$.
+Exercises
+A. The algebraic form. Equality of two complex numbers. Powers of i
+-
+Why we need complex numbers.
+a) Show that the equation $x^2-2x+5=0$ has no real solutions.
+b) Check by calculation that the numbers $1+2i$ and $1-2i$ are solutions of the equation in $\mathbb{C}$.
+c) Which property of the number $i$ did you use in part b)?
+-
+Complete the table.
+$z$
+$\operatorname{Re}z$
+$\operatorname{Im}z$
+$\overline{z}$
+$\lvert z\rvert$
+$3-4i$
+$-5i$
+$7$
+$-\frac{1}{2}+\frac{\sqrt{3}}{2}i$
+$(2+i)^2$
+-
+Work out:
+a) $i^{14}$;
+b) $i^{2027}$;
+c) $i^{4n+3}$, where $n\in\mathbb{N}$;
+d) $i+i^2+i^3+\ldots+i^{10}$;
+e) $i\cdot i^2\cdot i^3\cdot\ldots\cdot i^{10}$.
+-
+Find the real numbers $x$ and $y$ for which:
+a) $(x+2)+(y-1)i=5+3i$;
+b) $(2x-y)+(x+y)i=1+5i$;
+c) $x(1+i)+y(2-i)=4+i$;
+d) $(x+yi)(2-i)=5+5i$.
+-
+Find the real number $m$ for which:
+a) $z=\left(m^2-1\right)+(m+1)i$ is a real number;
+b) $z=\left(m^2-9\right)+(m+3)i$ is purely imaginary;
+c) $w=\frac{m+2i}{1+i}$ is a real number. For which value of $m$ is $w$ purely imaginary?
+-
+Find the complex number $z$ for which:
+a) $2z+3i=4-i$;
+b) $(1+i)z=3-i$;
+c) $iz+2=3i$.
+B. Operations with complex numbers. The conjugate and the modulus
+-
+Work out and write the result in the form $a+bi$, with $a,b\in\mathbb{R}$:
+a) $(3-2i)+(-1+5i)$;
+b) $(2+3i)(4-i)$;
+c) $(1-2i)^2$;
+d) $(1+i)^3$;
+e) $\frac{5}{2-i}$;
+f) $\frac{3+i}{1+2i}$;
+g) $(2+i)(2-i)$;
+h) $\frac{1+i}{1-i}+\frac{1-i}{1+i}$.
+-
+Let $z_1=2-3i$ and $z_2=1+i$. Work out:
+a) $\overline{z_1}+z_2$;
+b) $z_1\cdot\overline{z_2}$;
+c) $|z_1|$, $|z_2|$ and $|z_1z_2|$. Check that $|z_1z_2|=|z_1|\cdot|z_2|$;
+d) $\frac{z_1}{z_2}$ and $\left|\frac{z_1}{z_2}\right|$.
+-
+Find the modulus of the number without bringing it to algebraic form:
+a) $(3+4i)^5$;
+b) $\frac{(1+i)^4}{\left(1-i\sqrt{3}\right)^3}$;
+c) $\frac{(2-i)(3+4i)}{1+2i}$.
+-
+Using the properties of the conjugate, show that:
+a) $(2+i)^6+(2-i)^6$ is a real number;
+b) $(1+i)^{10}-(1-i)^{10}$ is purely imaginary;
+c) for every $z\in\mathbb{C}$, the number $z^2+\left(\overline{z}\right)^2$ is real.
+-
+Find the complex numbers $z$ for which:
+a) $z+2\overline{z}=6-i$;
+b) $|z|+z=8+4i$;
+c) $z\cdot\overline{z}+3\left(z-\overline{z}\right)=13+12i$;
+d) $\overline{z}=z^2$.
+-
+Let $z\in\mathbb{C}$ with $|z|=1$.
+a) Show that $\overline{z}=\frac{1}{z}$.
+b) Deduce that $z+\frac{1}{z}$ is a real number.
+c) Check the result for $z=\frac{3}{5}+\frac{4}{5}i$.
+-
+What stays true from $\mathbb{R}$ to $\mathbb{C}$? Decide whether each statement is true or false. Justify the true statements and give a counterexample for the false ones.
+a) For all $z_1,z_2\in\mathbb{C}$: $(z_1+z_2)^2=z_1^2+2z_1z_2+z_2^2$.
+b) For every $z\in\mathbb{C}$: $z^2\ge 0$.
+c) For every $z\in\mathbb{C}$: $|z|^2=z^2$.
+d) For every $z\in\mathbb{C}$: $|z|^2=z\cdot\overline{z}$.
+e) If $z_1,z_2\in\mathbb{C}$ and $z_1^2+z_2^2=0$, then $z_1=z_2=0$.
+f) For all $z_1,z_2\in\mathbb{C}$: $|z_1+z_2|=|z_1|+|z_2|$.
+C. The geometric interpretation
+-
+In the complex plane consider the points $A$, $B$, $C$ with affixes $z_A=1+2i$, $z_B=4+3i$ and $z_C=2-i$.
+a) Plot the points $A$, $B$, $C$ and the vectors $\overrightarrow{OA}$ and $\overrightarrow{OB}$.
+b) Construct the point $S$ with affix $z_A+z_B$. What kind of quadrilateral is $OASB$?
+c) Find the affix of the vector $\overrightarrow{AB}$ and the length of the segment $[AB]$.
+d) Find the affix of the midpoint $M$ of the segment $[BC]$ and the affix of the centroid $G$ of triangle $ABC$.
+e) Find the affix of the point $D$ for which $ABCD$ is a parallelogram.
+-
+Let $z=2+i$.
+a) Plot on the same axes the images of the numbers $z$, $3z$, $-2z$ and $\frac{1}{2}z$.
+b) What do you notice about the position of these points? Which geometric transformation takes the image of $z$ to the image of $kz$, where $k\in\mathbb{R}^*$?
+c) Work out $|3z|$, $\left|-2z\right|$ and $\left|\frac{1}{2}z\right|$ and compare them with $|z|$.
+-
+The points $A$, $B$, $C$ have the affixes $z_A=1+i$, $z_B=3+5i$ and $z_C=5-i$. Work out the side lengths of triangle $ABC$, state what kind of triangle it is and work out its area.
+-
+Let $z=a+bi$, with $a,b\in\mathbb{R}$, and let $M$ be the image of $z$. Complete the table: write each condition in terms of $a$ and $b$ and describe the set of points $M$.
+Condition
+In terms of $a$ and $b$
+The set of points $M$
+$z$ is a real number
+$z$ is purely imaginary
+$\lvert z\rvert=1$
+$\operatorname{Re}z=\operatorname{Im}z$
+$z\ne 0$ and $\arg z=\frac{\pi}{4}$
+$\lvert z-2i\rvert=\lvert z\rvert$
+-
+Draw in the plane the set of points $M$ with affix $z$ for which:
+a) $|z-1-i|=2$;
+b) $|z-2|=|z+2i|$;
+c) $1\le|z|\le 2$;
+d) $|z-3|\le|z|$.
+D. Quadratic equations in ℂ. Biquadratic equations. Viète's formulas
+-
+Solve in $\mathbb{C}$ the equations:
+a) $z^2+9=0$;
+b) $z^2-4z+13=0$;
+c) $z^2+z+1=0$;
+d) $2z^2-2z+5=0$;
+e) $z^2-2\sqrt{2}\,z+3=0$.
+-
+Find the complex numbers $z$ for which:
+a) $z^2=-2i$;
+b) $z^2=3+4i$;
+c) $z^2=-5+12i$.
+-
+Solve in $\mathbb{C}$ the biquadratic equations:
+a) $z^4+5z^2+4=0$;
+b) $z^4-3z^2-4=0$;
+c) $z^4+2z^2-3=0$;
+d) $z^4+z^2+1=0$.
+-
+Let $z_1$ and $z_2$ be the solutions of the equation $z^2-2z+5=0$. Without solving the equation, work out:
+a) $z_1+z_2$ and $z_1z_2$;
+b) $z_1^2+z_2^2$;
+c) $\frac{1}{z_1}+\frac{1}{z_2}$;
+d) $|z_1|$ and $|z_2|$ (use the fact that the solutions are conjugates);
+e) $z_1^3+z_2^3$.
+-
+Equations with given solutions.
+a) Write a quadratic equation with real coefficients that has the solution $z_1=3-2i$.
+b) Find the real numbers $a$ and $b$ for which $z=1+i$ is a solution of the equation $z^2+az+b=0$. What is the other solution?
+-
+Let $\varepsilon$ be a solution of the equation $z^2+z+1=0$.
+a) Show that $\varepsilon^3=1$ and $\overline{\varepsilon}=\varepsilon^2$.
+b) Work out $\varepsilon^{2027}+\frac{1}{\varepsilon^{2027}}$.
+c) Work out $(1+\varepsilon)\left(1+\varepsilon^2\right)$.
+E. The trigonometric form. Multiplication and division
+-
+Write in trigonometric form the numbers:
+a) $z_1=-6$;
+b) $z_2=3i$;
+c) $z_3=1-i$;
+d) $z_4=-\sqrt{3}+i$;
+e) $z_5=-2-2i\sqrt{3}$;
+f) $z_6=\frac{4i}{1+i\sqrt{3}}$.
+-
+Write in algebraic form the numbers:
+a) $4\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)$;
+b) $\sqrt{2}\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)$;
+c) $6\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)$;
+d) $5\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)$.
+-
+Decide whether the expression is the trigonometric form of the number. If it is not, write the correct trigonometric form.
+a) $2\left(\cos\frac{\pi}{9}-i\sin\frac{\pi}{9}\right)$;
+b) $-3\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)$;
+c) $\cos\frac{\pi}{5}+i\sin\frac{\pi}{5}$;
+d) $\sin\frac{\pi}{10}+i\cos\frac{\pi}{10}$.
+-
+Let $z_1=6\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right)$ and $z_2=2\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)$. Work out in trigonometric form, then in algebraic form:
+a) $z_1z_2$;
+b) $\frac{z_1}{z_2}$;
+c) $\frac{z_2}{z_1}$.
+-
+Let $z_1=1+i\sqrt{3}$ and $z_2=1-i$.
+a) Write $z_1$ and $z_2$ in trigonometric form.
+b) Work out $\frac{z_1}{z_2}$ in two ways: in algebraic form and in trigonometric form.
+c) By comparing the results, deduce the values of $\cos\frac{7\pi}{12}$ and $\sin\frac{7\pi}{12}$.
+-
+Rotations and dilations.
+a) The point $A$ has the affix $z_A=3+i$. Find the affix of the point $B$ obtained by rotating $A$ about the origin through the angle $\frac{\pi}{2}$.
+b) Find the affix of the point $C$ for which $OACB$ is a square.
+c) Which geometric transformation takes the point with affix $z$ to the point with affix $\left(\sqrt{3}+i\right)z$?
+d) The point $P$ has the affix $2i$, and the point $Q$ is obtained by rotating $P$ about the origin through the angle $\frac{\pi}{3}$. Find the affix of $Q$ and show that triangle $OPQ$ is equilateral.
+F. Raising to a power. De Moivre's formula
+-
+Using De Moivre's formula, work out:
+a) $\left[2\left(\cos\frac{\pi}{12}+i\sin\frac{\pi}{12}\right)\right]^6$;
+b) $\left(\cos\frac{\pi}{8}+i\sin\frac{\pi}{8}\right)^{20}$;
+c) $\left(\cos\frac{2\pi}{9}+i\sin\frac{2\pi}{9}\right)^3\cdot\left(\cos\frac{\pi}{9}+i\sin\frac{\pi}{9}\right)^3$.
+-
+Work out, writing the base in trigonometric form first:
+a) $(1+i)^{12}$;
+b) $\left(1-i\sqrt{3}\right)^6$;
+c) $\left(\sqrt{3}+i\right)^9$;
+d) $\left(\frac{1+i}{\sqrt{2}}\right)^{2027}$.
+-
+Choosing the right form.
+a) Work out $(1+i)^{10}$ in two ways: using $(1+i)^2=2i$ and using De Moivre's formula. Which way is shorter?
+b) Work out $(1+i)^8+(1-i)^8$.
+c) Work out $\left(\frac{1+i}{1-i}\right)^{2026}$.
+-
+Let $z=1+i\sqrt{3}$.
+a) Find the smallest non-zero natural number $n$ for which $z^n$ is a real number.
+b) Find the smallest non-zero natural number $n$ for which $z^n$ is a positive real number.
+c) Is there an $n\in\mathbb{N}^*$ for which $z^n$ is purely imaginary? Justify your answer.
+G. The n-th roots. Binomial equations
+-
+Find:
+a) the square roots (roots of order $2$) of the number $-2+2i\sqrt{3}$;
+b) the roots of order $4$ of the number $-8+8i\sqrt{3}$;
+c) the cube roots (roots of order $3$) of the number $-1+i$;
+d) the roots of order $6$ of the number $-64$.
+-
+Solve the binomial equations, plot the solutions in the plane and state which polygon their images form:
+a) $z^3=-27$;
+b) $z^4=-16$;
+c) $z^6=1$;
+d) $z^5=1$.
+-
+Solve in $\mathbb{C}$:
+a) the equation $z^3=1$, in two ways: by factorising $z^3-1$ and with the formula for the $n$-th roots. Compare the results;
+b) the equation $z^6-7z^3-8=0$;
+c) the equation $(z-1)^3=8$. How do you get the images of the solutions from the images of the solutions of the equation $u^3=8$?
+H. Error analysis
+-
+Each of the solutions below contains a mistake. Find the mistake and write the correct solution.
+a) $|3-4i|=\sqrt{3^2+(-4i)^2}=\sqrt{9-16}=\sqrt{-7}$, so the number has no modulus.
+b) $\frac{2+i}{1-i}=\frac{(2+i)(1+i)}{(1-i)(1+i)}$, and $(1-i)(1+i)=1-i^2=1-1=0$, so the division cannot be done.
+c) $(1+i)^2=1^2+i^2=1-1=0$.
+d) The number $-2\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)$ has modulus $-2$ and principal argument $\frac{\pi}{3}$.
+e) The equation $z^4=16$ has the solutions $2$ and $-2$ in $\mathbb{C}$.
+For those who want more
+-
+Let $z_1,z_2\in\mathbb{C}$ with $|z_1|=|z_2|=1$ and $z_1z_2\ne -1$. Show that the number $\frac{z_1+z_2}{1+z_1z_2}$ is real.
+-
+Let $x\in\mathbb{R}$. By working out $(\cos x+i\sin x)^3$ in two ways (with De Moivre's formula and with the formula for the cube of a sum), deduce that
+$$\cos 3x=4\cos^3x-3\cos x\quad\text{and}\quad\sin 3x=3\sin x-4\sin^3x.$$
+-
+Let $w=\cos\frac{2\pi}{5}+i\sin\frac{2\pi}{5}$.
+a) Show that $w^5=1$ and that $1+w+w^2+w^3+w^4=0$.
+b) Deduce that $\cos\frac{2\pi}{5}+\cos\frac{4\pi}{5}=-\frac{1}{2}$.
+
+---
+
 ### Fișă de lucru: forma trigonometrică a numerelor complexe
 - Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-lucru-forma-trigonometrica-numere-complexe-1039
 - Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-forma-trigonometrica-numere-complexe-1039

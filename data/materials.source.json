@@ -3561,8 +3561,96 @@
         "version": 1,
         "checks": 42
       }
+    },
+    {
+      "slug": "fisa-recapitulativa-numere-complexe",
+      "uid": "1043",
+      "topic": "numere-complexe",
+      "kind": "fisa-recapitulativa",
+      "alsoKind": "teorie",
+      "title": {
+        "ro": "Fișă recapitulativă: numere complexe",
+        "en": "Review worksheet: complex numbers"
+      },
+      "published": "2026-12-02",
+      "description": {
+        "ro": "Fișă recapitulativă pentru clasa a X-a: forma algebrică, conjugat și modul, ecuații în ℂ, forma trigonometrică, Moivre și rădăcini, 41 de probleme.",
+        "en": "Grade 10 review worksheet: algebraic form, conjugate and modulus, equations in ℂ, trigonometric form, De Moivre and n-th roots, 41 problems."
+      },
+      "pdf": "materiale/pdf/fisa-recapitulativa-numere-complexe-1043.pdf",
+      "youtube": null,
+      "import": {
+        "date": "2026-12-02",
+        "workflow": 5,
+        "pdf": "source"
+      },
+      "summary": {
+        "ro": "Fișa recapitulează capitolul despre numere complexe: forma algebrică, puterile lui i, conjugatul și modulul, interpretarea geometrică și ecuațiile de gradul al doilea și bipătrate în ℂ. Urmează forma trigonometrică, înmulțirea ca rotație, formula lui Moivre, rădăcinile de ordinul n și o secțiune de analiză a erorilor.",
+        "en": "The worksheet reviews the chapter on complex numbers: the algebraic form, powers of i, the conjugate and the modulus, the geometric meaning and quadratic and biquadratic equations in ℂ. Then come the trigonometric form, multiplication as a rotation, De Moivre's formula, n-th roots and a section on finding mistakes."
+      },
+      "faq": [
+        {
+          "q": {
+            "ro": "Cum aleg între forma algebrică și forma trigonometrică?",
+            "en": "How do I choose between the algebraic form and the trigonometric form?"
+          },
+          "a": {
+            "ro": "Adunarea și scăderea se fac ușor în forma algebrică. Înmulțirea, împărțirea și mai ales puterile mari se fac mai repede în forma trigonometrică: modulele se înmulțesc, iar argumentele se adună. Pentru puterile lui 1 + i este și mai scurt să folosești (1 + i)² = 2i.",
+            "en": "Addition and subtraction are easy in algebraic form. Multiplication, division and above all large powers are quicker in trigonometric form: the moduli multiply and the arguments add. For powers of 1 + i it is even shorter to use (1 + i)² = 2i."
+          }
+        },
+        {
+          "q": {
+            "ro": "De ce soluțiile unei ecuații de gradul al doilea cu coeficienți reali sunt conjugate?",
+            "en": "Why are the solutions of a quadratic equation with real coefficients conjugates?"
+          },
+          "a": {
+            "ro": "Când discriminantul este negativ, formula dă soluțiile (−b ± i√(−Δ))/(2a), care diferă doar prin semnul părții imaginare. De aceea, dacă știi o soluție nereală, o știi și pe cealaltă, iar relațiile lui Viète rămân valabile: suma este −b/a, iar produsul c/a.",
+            "en": "When the discriminant is negative, the formula gives the solutions (−b ± i√(−Δ))/(2a), which differ only in the sign of the imaginary part. So if you know one non-real solution you also know the other, and Viète's formulas still hold: the sum is −b/a and the product is c/a."
+          }
+        },
+        {
+          "q": {
+            "ro": "Câte rădăcini de ordinul n are un număr complex nenul?",
+            "en": "How many n-th roots does a non-zero complex number have?"
+          },
+          "a": {
+            "ro": "Are exact n rădăcini de ordinul n. Toate au același modul, rădăcina de ordinul n a modulului, iar argumentele lor diferă prin multipli de 2π/n. Pentru n ≥ 3, imaginile lor sunt vârfurile unui poligon regulat cu n laturi. De exemplu, ecuația z⁴ = 16 are patru soluții: ±2 și ±2i.",
+            "en": "It has exactly n roots of order n. They all have the same modulus, the n-th root of the modulus, and their arguments differ by multiples of 2π/n. For n ≥ 3 their images are the vertices of a regular polygon with n sides. For example, the equation z⁴ = 16 has four solutions: ±2 and ±2i."
+          }
+        }
+      ],
+      "keywords": {
+        "ro": [
+          "numere complexe",
+          "forma algebrică",
+          "conjugatul unui număr complex",
+          "modulul unui număr complex",
+          "forma trigonometrică",
+          "formula lui Moivre",
+          "rădăcinile de ordinul n",
+          "ecuații binome",
+          "clasa a 10-a",
+          "clasa a X-a"
+        ],
+        "en": [
+          "complex numbers",
+          "algebraic form",
+          "complex conjugate",
+          "modulus of a complex number",
+          "trigonometric form",
+          "De Moivre's formula",
+          "n-th roots",
+          "binomial equations",
+          "grade 10"
+        ]
+      },
+      "results": {
+        "version": 1,
+        "checks": 121
+      }
     }
   ],
-  "nextUid": 1043,
+  "nextUid": 1044,
   "retired": []
 }
