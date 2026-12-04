@@ -69,7 +69,7 @@ export const BING_SITE_VERIFICATION = '79E7F21C210EE6E1F04FDB1E5956620C';
 // Ahrefs Web Analytics: the project's data-key from the install snippet in
 // Ahrefs (Web Analytics, project settings). Cookieless visitor counts. Empty
 // means no script on any page. The admin page never loads it.
-export const AHREFS_ANALYTICS_KEY = 'cIXUnuR3QqdGrBrNjoIEzw';
+export const AHREFS_ANALYTICS_KEY = '';
 
 // The Ahrefs Web Analytics <script> for a key, or '' when there is no key.
 export function analyticsTag(key) {
