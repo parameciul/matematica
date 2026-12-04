@@ -20,7 +20,7 @@
 
   function searchForm(activeGroup) {
     const form = el('form', 'search-form');
-    form.action = 'cautare.html';
+    form.action = 'cautare';
     form.setAttribute('role', 'search');
     form.setAttribute('aria-label', t('search.title'));
     const label = el('label', 'sr-only', t('search.label'));

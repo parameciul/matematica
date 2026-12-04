@@ -438,8 +438,8 @@ for (const [i, m] of materials.entries()) {
   if (m.kind === 'quiz') {
     if (!/^<!doctype html>/i.test(html.trimStart())) fail(`${page}: must start with <!doctype html>`);
     if (!html.includes('<html lang="ro"')) fail(`${page}: must have <html lang="ro">`);
-    const back = topic ? `href="../clasa-${topic.grade}.html"` : null;
-    if (!back || !html.includes(back)) fail(`${page}: must link back to ../clasa-<grade>.html`);
+    const back = topic ? `href="../clasa-${topic.grade}"` : null;
+    if (!back || !html.includes(back)) fail(`${page}: must link back to ../clasa-<grade>`);
     if (!html.includes('<!-- seo -->') || !html.includes('<!-- /seo -->')) {
       fail(`${page}: must contain the <!-- seo --> block written by tools/build_pages.mjs`);
     }
@@ -874,14 +874,28 @@ for (const f of files.filter((x) => extname(x) === '.html')) {
   if (/<<h[1-6]\b/.test(read(f))) fail(`${f}: has a doubled "<" before a heading tag ("<<h2")`);
 }
 
-// 7. Internal links in static HTML point to files that exist
+// 7. Internal links in static HTML point to files that exist. Page links use
+// the clean URL ('clasa-9', '../', 'materiale/x'): Cloudflare Pages answers
+// a '.html' URL with a 308 redirect, so a '.html' page link is an error.
+// A clean link resolves to '<path>.html', or to '<path>/index.html' when it
+// ends in '/' or is './'.
+function cleanLinkTarget(path) {
+  if (path === '.' || path === './' || path.endsWith('/')) return `${path.replace(/\/?$/, '/')}index.html`;
+  if (extname(path)) return path;
+  return `${path}.html`;
+}
 for (const f of files.filter((x) => extname(x) === '.html')) {
   const src = read(f);
-  for (const m of src.matchAll(/(?:href|src)\s*=\s*"([^"]+)"/g)) {
+  for (const m of src.matchAll(/(?:href|src|action)\s*=\s*"([^"]+)"/g)) {
     const url = m[1];
     if (/^(https?:|mailto:|tel:|#|data:)/.test(url) || url.includes('${')) continue;
     const path = url.split(/[?#]/)[0];
-    if (path && !existsSync(join(ROOT, dirname(f), path))) fail(`${f}: link to missing file "${url}"`);
+    if (!path) continue;
+    if (/\.html$/.test(path)) {
+      fail(`${f}: page link "${url}" ends in .html; link the clean URL (Cloudflare redirects .html)`);
+      continue;
+    }
+    if (!existsSync(join(ROOT, dirname(f), cleanLinkTarget(path)))) fail(`${f}: link to missing file "${url}"`);
   }
 }
 
@@ -925,8 +939,8 @@ for (const f of ['despre.html', 'en/despre.html']) {
 for (const f of files.filter((x) => x.endsWith('.html') && !x.startsWith(`${ADMIN_FOLDER}/`))) {
   const src = read(f);
   if (!src.includes('<head')) continue;
-  if (src.includes('id="site-footer"') && !src.includes('despre.html')) {
-    fail(`${f}: footer must link to despre.html`);
+  if (src.includes('id="site-footer"') && !/href="(?:\.\.\/)*despre"/.test(src)) {
+    fail(`${f}: footer must link to despre`);
   }
 }
 // llms.txt is the answer-engine index: it must name visible materials.

@@ -60,12 +60,12 @@
   function materialUrl(material) {
     const kind = typeof material === 'string' ? '' : material.kind;
     const name = typeof material === 'string' ? material : Catalog.nameOf(material);
-    if (kind === 'quiz') return `${root}materiale/${name}.html`;
-    return `${pageRoot}materiale/${name}.html`;
+    if (kind === 'quiz') return `${root}materiale/${name}`;
+    return `${pageRoot}materiale/${name}`;
   }
 
   function gradeUrl(grade, topicId) {
-    return `${pageRoot}clasa-${grade}.html${topicId ? `#${topicId}` : ''}`;
+    return `${pageRoot}clasa-${grade}${topicId ? `#${topicId}` : ''}`;
   }
 
   // Extra words that find a kind in search: its name and its group name, in both languages.

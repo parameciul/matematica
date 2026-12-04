@@ -44,11 +44,11 @@ Content is sorted per grade, never per school class (9R2, 6E2). Topics hold mate
 - `python -m pytest tools -q`: tests for the Python tools.
 - `node tools/build_pages.mjs`: regenerate after any change to the data or to a file in `assets/` (pages link assets as `?v=<content hash>`). `--check` lists stale files.
 - `node tools/material.mjs list`: what exists. It marks `supersedes` pairs, so a re-imported copy waiting for its old one to be deleted is easy to spot.
-- Local preview: `python -m http.server 8000`, then open http://localhost:8000/. Claude Code: use the `site` server from `.claude/launch.json`. Do not open the HTML files from disk: `fetch` of `data/materials.json` fails on `file://`.
+- Local preview: `python tools/serve.py`, then open http://localhost:8000/. It serves clean URLs (`clasa-9` → `clasa-9.html`) like Cloudflare; plain `python -m http.server` gives 404 on every page link. Claude Code: use the `site` server from `.claude/launch.json`. Do not open the HTML files from disk: `fetch` of `data/materials.json` fails on `file://`.
 
 ## Rules (the validator fails on these)
 
-- All `href`/`src` are relative. Never start them with `/`. The site must work at any base path. The one exception: `SITE_URL` absolute URLs (canonical, `og:*`, hreflang, sitemap, JSON-LD).
+- All `href`/`src` are relative. Never start them with `/`. Page links use the clean URL (`clasa-9`, `materiale/<name>`, `./`, `../`), never `.html`: Cloudflare answers `.html` with a 308 redirect. The site must work at any base path. The one exception: `SITE_URL` absolute URLs (canonical, `og:*`, hreflang, sitemap, JSON-LD).
 - Ids use lowercase letters, digits and dashes only. No diacritics. Never hand-write a heading `id` like `s1` or `s2-1`: the generator assigns those for the Cuprins (table of contents) and `readArticle` strips them back out.
 - Romanian uses comma-below `ș ț Ș Ț`. Never use cedilla `ş ţ`.
 - In HTML, write `&lt;`, `&gt;` and `&amp;`, also inside formulas. Formulas: `$...$` inline, `$$...$$` on their own line (KaTeX).
@@ -62,7 +62,7 @@ Content is sorted per grade, never per school class (9R2, 6E2). Topics hold mate
   - class names (`IX-a R2`), class codes (`6E2`), school weeks (`S2:`), exact dates (`16.09.2026`);
   - answer headings (răspunsuri și indicații, barem de evaluare, indicații de rezolvare).
 - Never write `<digit><capital><digit>` next to each other in SVG path data (`14.5A8.5`, `1.6M6.9`). The class-code rule reads path data as text and sees a class code like `9R2`. Put a space before the command letter.
-- A quiz is a full standalone HTML page with `<html lang="ro">`, `"pdf": null` and a link back to `../clasa-<grade>.html`.
+- A quiz is a full standalone HTML page with `<html lang="ro">`, `"pdf": null` and a link back to `../clasa-<grade>`.
 
 ## SEO rules
 

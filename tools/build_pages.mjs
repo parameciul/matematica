@@ -433,13 +433,16 @@ function renderHead(opts) {
   return lines.join('\n  ');
 }
 
-// Relative href from the folder containing fromFile to toFile.
+// Relative clean-URL href from the folder containing fromFile to toFile
+// (see Shell.pageHref: no '.html', 'index.html' becomes its folder).
 export function relHref(fromFile, toFile) {
   const from = fromFile.split('/').slice(0, -1);
   const to = toFile.split('/');
   while (from.length && to.length && from[0] === to[0]) { from.shift(); to.shift(); }
-  return [...from.map(() => '..'), ...to].join('/');
+  return Shell.pageHref([...from.map(() => '..'), ...to].join('/'));
 }
+
+const pageHref = Shell.pageHref;
 
 function headerFor({ lang, dict, pageRoot, selfFile, altFile }) {
   return Shell.headerHtml({
@@ -466,7 +469,7 @@ function countLabel(dict, lang, n) {
 function materialRow({ material, topic, lang, dict, matBase, root, showGrade, showTopic }) {
   const group = Catalog.groupOf(material.kind);
   const name = Catalog.nameOf(material);
-  const href = material.kind === 'quiz' ? `${root}materiale/${name}.html` : `${matBase}${name}.html`;
+  const href = material.kind === 'quiz' ? `${root}materiale/${name}` : `${matBase}${name}`;
   const title = material.title[lang] || material.title.ro;
   const gradeBadge = lang === 'ro' ? Catalog.ROMAN[topic.grade] : topic.grade;
   const badges = `${showGrade ? `<span class="m-grade m-grade-${group}">${gradeBadge}</span>` : ''}` +
@@ -551,7 +554,7 @@ function renderHome({ data, lang, dict, assetBase, pageRoot, selfFile, altFile }
     const updated = s.latest
       ? `<span class="tile-updated" data-updated="${g}">${esc(dict['common.updated'].replace('{date}', Catalog.formatDate(s.latest, lang)))}</span>`
       : `<span class="tile-updated" data-updated="${g}"></span>`;
-    return `<li><a class="tile" href="${pageRoot}clasa-${g}.html"><span class="num" aria-hidden="true">${g}</span>` +
+    return `<li><a class="tile" href="${pageRoot}clasa-${g}"><span class="num" aria-hidden="true">${g}</span>` +
       `<span class="tile-name" data-grade-name="${g}">${esc(gradeNameOf(g, lang))}</span>` +
       `<span class="tile-count" data-count="${g}">${esc(countLabel(dict, lang, s.count))}</span>${updated}</a></li>`;
   }).join('\n          ');
@@ -618,7 +621,10 @@ function renderGradePage({ data, grade, lang, dict, assetBase, pageRoot, selfFil
   const name = gradeNameOf(grade, lang);
   const numName = gradeNumericOf(grade, lang);
   const fill = (s) => String(s).replace('{gradeNum}', numName).replace('{grade}', name);
-  const title = fill(dict['seo.grade.title']);
+  // Same rule as material titles: the brand stays only when the whole title fits.
+  const fullTitle = fill(dict['seo.grade.title']);
+  const bare = fullTitle.endsWith(BRAND) ? fullTitle.slice(0, -BRAND.length) : fullTitle;
+  const title = [...fullTitle].length <= TITLE_FIT ? fullTitle : bare;
   // Per-grade intro (audit F3): unique body text naming the year's chapters.
   // Falls back to the generic template when the grades block has no entry.
   const gradeIntro = data.grades && data.grades[String(grade)] && data.grades[String(grade)].intro;
@@ -732,9 +738,9 @@ function renderMaterialPage({ data, material, topic, lang, dict, assetBase, page
   const materialTitle = material.title[lang] || material.title.ro;
 
   const crumbs = `<nav class="crumbs" aria-label="${esc(dict['material.crumbs'])}"><ol>` +
-    `<li><a href="${pageRoot}index.html">${esc(dict['common.home'])}</a></li>` +
-    `<li><a href="${pageRoot}clasa-${topic.grade}.html">${esc(gradeName)}</a></li>` +
-    `<li><a href="${pageRoot}clasa-${topic.grade}.html#${topic.id}">${esc(topicTitle)}</a></li>` +
+    `<li><a href="${pageHref(`${pageRoot}index.html`)}">${esc(dict['common.home'])}</a></li>` +
+    `<li><a href="${pageRoot}clasa-${topic.grade}">${esc(gradeName)}</a></li>` +
+    `<li><a href="${pageRoot}clasa-${topic.grade}#${topic.id}">${esc(topicTitle)}</a></li>` +
     `</ol></nav>`;
   const pdfNote = (material.pdf && lang !== 'ro')
     ? ` <span class="note">${esc(dict['material.pdfNote'])}</span>`
@@ -749,7 +755,7 @@ function renderMaterialPage({ data, material, topic, lang, dict, assetBase, page
   const pubParts = dict['material.published'].split('{date}');
   const byParts = (dict['material.by'] || 'de {author}').split('{author}');
   const updParts = (dict['material.updated'] || '').split('{date}');
-  const aboutHref = `${pageRoot}despre.html`;
+  const aboutHref = `${pageRoot}despre`;
   const updatedMeta = material.updated
     ? ` · ${esc(updParts[0] || '')}<time datetime="${material.updated}">${esc(Catalog.formatDate(material.updated, lang, 'long'))}</time>${esc(updParts[1] || '')}`
     : '';
@@ -814,7 +820,7 @@ function renderMaterialPage({ data, material, topic, lang, dict, assetBase, page
 
   let note = '';
   if (!filled && lang !== 'ro') {
-    const roHref = `../../materiale/${Catalog.nameOf(material)}.html`;
+    const roHref = `../../materiale/${Catalog.nameOf(material)}`;
     note = `<p class="note">${esc(dict['material.fallback'])} <a href="${roHref}">${esc(dict['material.readRomanian'])}</a></p>`;
   }
 
@@ -826,7 +832,7 @@ function renderMaterialPage({ data, material, topic, lang, dict, assetBase, page
   const relatedHeading = dict['material.related'];
   const relatedBlock = `<aside class="related" id="material-related">` +
     `${others.length ? `<h2>${esc(relatedHeading)}</h2>\n        <ul class="material-list">\n        ${relatedRows}\n        </ul>\n        ` : ''}` +
-    `<p><a class="more" href="${pageRoot}clasa-${topic.grade}.html">${esc(dict['material.allGrade'].replace('{grade}', gradeName))}</a></p></aside>`;
+    `<p><a class="more" href="${pageRoot}clasa-${topic.grade}">${esc(dict['material.allGrade'].replace('{grade}', gradeName))}</a></p></aside>`;
 
   const checkNote = material.results
     ? `\n      <div class="check-bar"><p class="note" id="check-note">${esc(dict['check.note'])}</p><button class="chip" type="button" id="check-reset" hidden>${esc(dict['check.reset'])}</button></div>`
@@ -881,12 +887,8 @@ function renderMaterialPage({ data, material, topic, lang, dict, assetBase, page
   };
   if (keywords && keywords.length) learningResource.keywords = keywords.join(', ');
   if (summaryText) learningResource.abstract = summaryText;
-  // Voice assistants and answer engines read the answer-first box first.
-  const speakableSelectors = [];
-  if (summaryText) speakableSelectors.push('.rezumat');
-  if (faqItems.length) speakableSelectors.push('.faq');
-  if (!speakableSelectors.length) speakableSelectors.push('.material-body');
-  learningResource.speakable = { '@type': 'SpeakableSpecification', cssSelector: speakableSelectors };
+  // No `speakable` here: schema.org allows it only on WebPage and Article,
+  // so on a LearningResource it is a validation error.
   if (material.pdf) {
     learningResource.encoding = {
       '@type': 'MediaObject',
@@ -1185,10 +1187,10 @@ export function renderLlmsFull({ data, root }) {
 }
 
 // clasa.html stays as a small noindex page: old links in class groups keep
-// working by forwarding ?c=N&tip=...#topic to clasa-N.html?tip=...#topic.
+// working by forwarding ?c=N&tip=...#topic to clasa-N?tip=...#topic.
 export function renderClasaForwarder() {
   const links = [5, 6, 7, 8, 9, 10, 11, 12]
-    .map((g) => `<li><a href="clasa-${g}.html">Clasa a ${Catalog.ROMAN[g]}-a / Grade ${g}</a></li>`)
+    .map((g) => `<li><a href="clasa-${g}">Clasa a ${Catalog.ROMAN[g]}-a / Grade ${g}</a></li>`)
     .join('\n      ');
   return `<!doctype html>
 <html lang="ro">
@@ -1205,9 +1207,9 @@ export function renderClasaForwarder() {
     (function () {
       var params = new URLSearchParams(window.location.search);
       var c = Number(params.get('c'));
-      var target = 'index.html';
+      var target = './';
       if (Number.isInteger(c) && c >= 5 && c <= 12) {
-        target = 'clasa-' + c + '.html';
+        target = 'clasa-' + c;
         var rest = new URLSearchParams(params);
         rest.delete('c');
         var query = rest.toString();
@@ -1661,7 +1663,7 @@ ${jsonLd({
   } else {
     out = out.replace(/<title>[\s\S]*?<\/title>\s*<meta name="description"[^>]*>/, () => block);
   }
-  out = out.replace(/\.\.\/clasa\.html\?c=\d+/g, `../clasa-${topic.grade}.html`);
+  out = out.replace(/\.\.\/clasa(?:\.html\?c=\d+|-\d+\.html)/g, `../clasa-${topic.grade}`);
   return out;
 }
 

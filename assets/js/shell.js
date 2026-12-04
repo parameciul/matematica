@@ -33,6 +33,18 @@
       .replace(/"/g, '&quot;');
   }
 
+  // Internal page links use the clean URL the host serves (Cloudflare Pages
+  // answers 'clasa-9.html' with a 308 to 'clasa-9'), so a link never goes
+  // through a redirect and always matches the canonical URL.
+  // 'clasa-9.html#t' -> 'clasa-9#t', '../index.html' -> '../', 'index.html' -> './'.
+  function pageHref(href) {
+    const m = String(href).match(/^([^?#]*)(.*)$/);
+    let path = m[1];
+    if (/(^|\/)index\.html$/.test(path)) path = path.slice(0, -'index.html'.length) || './';
+    else path = path.replace(/\.html$/, '');
+    return path + m[2];
+  }
+
   // opts: { pageRoot, lang, selfHref, altHref, dict, grades: [{ n, name }] }
   // pageRoot points at the folder with the same-language pages ('' or '../').
   // selfHref is this page, altHref the same page in the other language. dict is I18N[lang].
@@ -42,7 +54,7 @@
     const dict = opts.dict || {};
     const text = (key) => dict[key] || key;
     const grades = (opts.grades || []).map((g) => (
-      `<a href="${pageRoot}clasa-${g.n}.html" data-grade-link="${g.n}"${g.n === 9 ? ' class="gap"' : ''} aria-label="${escapeHtml(g.name)}">${g.n}</a>`
+      `<a href="${pageHref(`${pageRoot}clasa-${g.n}.html`)}" data-grade-link="${g.n}"${g.n === 9 ? ' class="gap"' : ''} aria-label="${escapeHtml(g.name)}">${g.n}</a>`
     )).join('');
     // hreflang on the switch promises a translated page. With no pair (href="#")
     // it is left out, like the head hreflang links.
@@ -56,7 +68,7 @@
     const langSwitch = roLink(lang === 'ro') + enLink(lang === 'en');
     return (
       `<div class="wrap header-bar">` +
-      `<a class="brand" href="${pageRoot}index.html">` +
+      `<a class="brand" href="${pageHref(`${pageRoot}index.html`)}">` +
       BRAND_MARK +
       `<span class="brand-text">` +
       `<span class="brand-name" data-i18n="site.title">${escapeHtml(text('site.title'))}</span>` +
@@ -67,7 +79,7 @@
       `<span class="grade-nav-label" aria-hidden="true" data-i18n="nav.gradesLabel">${escapeHtml(text('nav.gradesLabel'))}</span>` +
       grades +
       `</nav>` +
-      `<form class="search" id="site-search" role="search" action="${pageRoot}cautare.html">` +
+      `<form class="search" id="site-search" role="search" action="${pageHref(`${pageRoot}cautare.html`)}">` +
       `<label class="sr-only" for="site-search-input" data-i18n="search.label">${escapeHtml(text('search.label'))}</label>` +
       SEARCH_ICON +
       `<input id="site-search-input" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="${escapeHtml(text('search.placeholder'))}">` +
@@ -103,14 +115,14 @@
     return (
       `<div class="wrap">` +
       `<p>© <span data-year>${year}</span> Laura Miron. <span data-i18n="footer.text">${escapeHtml(text('footer.text'))}</span>` +
-      ` · <a href="${pageRoot}despre.html" data-i18n="footer.about">${escapeHtml(text('footer.about'))}</a>` +
+      ` · <a href="${pageHref(`${pageRoot}despre.html`)}" data-i18n="footer.about">${escapeHtml(text('footer.about'))}</a>` +
       ` · <a href="https://mqgrader.ro/" data-i18n="footer.mqgrader">${escapeHtml(text('footer.mqgrader'))}</a>` +
       ` · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>` +
       `</div>`
     );
   }
 
-  const api = { headerHtml, footerHtml, escapeHtml };
+  const api = { headerHtml, footerHtml, escapeHtml, pageHref };
   if (typeof module === 'object' && module.exports) module.exports = api;
   if (typeof window !== 'undefined') window.Shell = api;
 })();

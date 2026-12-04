@@ -854,7 +854,7 @@ test('a quiz page with a link back to the site passes', () => {
 test('a quiz page without a link back fails', () => {
   expectFailure(
     withSite((dir) => makeQuiz(dir, '<p>quiz</p>')),
-    /must link back to \.\.\/clasa-<grade>\.html/,
+    /must link back to \.\.\/clasa-<grade>/,
   );
 });
 
@@ -926,8 +926,15 @@ test('translation key used but never defined fails', () => {
 
 test('link to a missing page fails', () => {
   expectFailure(
-    withSite((dir) => editFile(dir, 'index.html', (s) => s.replace('href="clasa-5.html"', 'href="clas-5.html"'))),
-    /link to missing file "clas-5\.html"/,
+    withSite((dir) => editFile(dir, 'index.html', (s) => s.replace('href="clasa-5"', 'href="clas-5"'))),
+    /link to missing file "clas-5"/,
+  );
+});
+
+test('a page link that ends in .html fails (Cloudflare answers it with a redirect)', () => {
+  expectFailure(
+    withSite((dir) => editFile(dir, 'index.html', (s) => s.replace('href="clasa-5"', 'href="clasa-5.html"'))),
+    /page link "clasa-5\.html" ends in \.html/,
   );
 });
 

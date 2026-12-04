@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
+import Shell from '../assets/js/shell.js';
 import {
   buildSite, writeSite, canonicalFor, materialPageTitle, relHref, SITE_URL,
   stripClipSlots, insertClipSlots, countHeadings, readArticle,
@@ -110,12 +111,60 @@ test('canonical URLs have no .html', () => {
   assert.equal(canonicalFor('en/materiale/x.html'), `${SITE_URL}en/materiale/x`);
 });
 
-test('relHref stays relative from any folder', () => {
-  assert.equal(relHref('index.html', 'en/index.html'), 'en/index.html');
-  assert.equal(relHref('en/index.html', 'index.html'), '../index.html');
-  assert.equal(relHref('materiale/x.html', 'en/materiale/x.html'), '../en/materiale/x.html');
-  assert.equal(relHref('en/materiale/x.html', 'materiale/x.html'), '../../materiale/x.html');
-  assert.equal(relHref('en/materiale/x.html', 'en/materiale/x.html'), 'x.html');
+test('relHref stays relative from any folder and links the clean URL', () => {
+  assert.equal(relHref('index.html', 'en/index.html'), 'en/');
+  assert.equal(relHref('en/index.html', 'index.html'), '../');
+  assert.equal(relHref('index.html', 'index.html'), './');
+  assert.equal(relHref('materiale/x.html', 'en/materiale/x.html'), '../en/materiale/x');
+  assert.equal(relHref('en/materiale/x.html', 'materiale/x.html'), '../../materiale/x');
+  assert.equal(relHref('en/materiale/x.html', 'en/materiale/x.html'), 'x');
+});
+
+test('Shell.pageHref drops .html and keeps the query and fragment', () => {
+  const { pageHref } = Shell;
+  assert.equal(pageHref('clasa-9.html'), 'clasa-9');
+  assert.equal(pageHref('../clasa-9.html#multimi'), '../clasa-9#multimi');
+  assert.equal(pageHref('cautare.html?q=x&c=9'), 'cautare?q=x&c=9');
+  assert.equal(pageHref('index.html'), './');
+  assert.equal(pageHref('../../index.html'), '../../');
+  assert.equal(pageHref('en/index.html#top'), 'en/#top');
+  assert.equal(pageHref('materiale/pdf/x.pdf'), 'materiale/pdf/x.pdf');
+  assert.equal(pageHref('myindex.html'), 'myindex');
+});
+
+test('generated pages link no page through a .html URL', (t) => {
+  const site = buildSite(makeRoot(t, { pages: stdPages() }));
+  for (const [file, html] of site) {
+    if (!file.endsWith('.html')) continue;
+    for (const m of html.matchAll(/(?:href|action)="([^"]+)"/g)) {
+      if (/^(https?:|mailto:|#|data:)/.test(m[1])) continue;
+      assert.doesNotMatch(m[1].split(/[?#]/)[0], /\.html$/, `${file}: ${m[1]}`);
+    }
+  }
+  assert.match(site.get(`materiale/${mname('quiz-recap')}.html`), /<a href="\.\.\/clasa-6">back<\/a>/);
+  assert.match(site.get('index.html'), /<a class="brand" href="\.\/">/);
+  assert.match(site.get('en/clasa-9.html'), /href="\.\.\/clasa-9"/);
+});
+
+test('the quiz back link to a grade page becomes the clean URL', (t) => {
+  const pages = stdPages();
+  pages[`materiale/${mname('quiz-recap')}.html`] = pages[`materiale/${mname('quiz-recap')}.html`].replace('../clasa.html?c=6', '../clasa-6.html');
+  const site = buildSite(makeRoot(t, { pages }));
+  assert.match(site.get(`materiale/${mname('quiz-recap')}.html`), /<a href="\.\.\/clasa-6">back<\/a>/);
+});
+
+test('grade titles drop the brand when the whole title is too long', (t) => {
+  const site = buildSite(makeRoot(t, { pages: stdPages() }));
+  const title = (f) => site.get(f).match(/<title>([^<]*)<\/title>/)[1];
+  assert.equal(title('clasa-8.html'), 'Matematică clasa a 8-a (Clasa a VIII-a): materiale gratuite');
+  assert.equal(title('en/clasa-8.html'), 'Math materials for Grade 8 | Laura Miron');
+});
+
+test('LearningResource carries no speakable (not a schema.org property of it)', (t) => {
+  const site = buildSite(makeRoot(t, { pages: stdPages() }));
+  const lr = ldBlocks(site.get(`materiale/${mname('teorie-reale')}.html`)).find((b) => b['@type'] === 'LearningResource');
+  assert.ok(lr);
+  assert.equal(lr.speakable, undefined);
 });
 
 test('material titles add the grade, unless the title already names a class', () => {
@@ -451,7 +500,7 @@ test('the quiz keeps its body and gets the seo block plus the grade back-link', 
   const site = buildSite(dir);
   const quiz = site.get(`materiale/${mname('quiz-recap')}.html`);
   assert.match(quiz, /<!-- seo -->/);
-  assert.match(quiz, /<a href="\.\.\/clasa-6\.html">back<\/a>/);
+  assert.match(quiz, /<a href="\.\.\/clasa-6">back<\/a>/);
   assert.doesNotMatch(quiz, /clasa\.html\?c=/);
   assert.match(site.get('sitemap.xml'), new RegExp(`<loc>${SITE_URL}materiale/quiz-recap-1003</loc>`));
   assert.ok(!site.has(`en/materiale/${mname('quiz-recap')}.html`));

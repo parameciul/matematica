@@ -86,7 +86,7 @@
 
   /* bara de sus */
   .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
-  .brand { display: flex; align-items: center; gap: 12px; font-family: var(--f-display); font-weight: 800; font-size: 1.4rem; }
+  .brand { margin: 0; line-height: inherit; display: flex; align-items: center; gap: 12px; font-family: var(--f-display); font-weight: 800; font-size: 1.4rem; }
   .brand .cls {
     font-family: var(--f-body); font-weight: 700; font-size: .78rem; letter-spacing: .09em; text-transform: uppercase;
     color: var(--panel); background: var(--ink); padding: 3px 9px; border-radius: 4px;
@@ -216,8 +216,8 @@
 <body>
 <div class="app">
   <header class="bar">
-    <a class="back" href="../clasa-6.html">← Înapoi la site</a>
-    <div class="brand"><span class="cls">Clasa a VI-a</span>Mulțimi pe echipe</div>
+    <a class="back" href="../clasa-6">← Înapoi la site</a>
+    <h1 class="brand"><span class="cls">Clasa a VI-a</span>Mulțimi pe echipe</h1>
     <div class="rounds" role="tablist" aria-label="Runde" id="rounds"></div>
     <div class="dots" id="dots" aria-label="Întrebările rundei"></div>
   </header>
@@ -361,7 +361,7 @@
       sheet.innerHTML = `
         <div class="qnum" aria-hidden="true">✓</div>
         <p class="eyebrow">${r.name} · ${r.topic} · încheiată</p>
-        <h1 class="qtext">Clasamentul după ${r.name.toLowerCase()}</h1>
+        <h2 class="qtext">Clasamentul după ${r.name.toLowerCase()}</h2>
         <ol class="rank">${order.map((t, k) => `<li><span class="place">${k + 1}.</span><span>${escapeHtml(t.name)}</span><span class="pts">${showScore(t.score)} p</span></li>`).join('')}</ol>
         <div class="controls">
           <button class="btn" type="button" id="btn-prev">Înapoi la ultima întrebare</button>
@@ -374,7 +374,7 @@
     sheet.innerHTML = `
       <div class="qnum" aria-hidden="true">${state.idx + 1}.</div>
       <p class="eyebrow">${r.name} · ${r.topic} · întrebarea ${state.idx + 1} din ${r.qs.length}</p>
-      <h1 class="qtext">${q.q}</h1>
+      <h2 class="qtext">${q.q}</h2>
       <ol class="answers">${q.a.map((a, i) => `
         <li class="ans${i === q.c ? ' correct' : ''}"><span class="chip" aria-hidden="true">${'ABCD'[i]}</span><span>${a}</span>${state.revealed && i === q.c ? '<span class="tag">corect</span>' : ''}</li>`).join('')}
       </ol>

@@ -133,7 +133,7 @@
     if (query) params.set('q', query);
     if (grade) params.set('c', String(grade));
     const rest = params.toString();
-    return `${Site.pageRoot}cautare.html${rest ? `?${rest}` : ''}`;
+    return `${Site.pageRoot}cautare${rest ? `?${rest}` : ''}`;
   }
 
   function setActive(index) {

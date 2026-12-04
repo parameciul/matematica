@@ -104,7 +104,7 @@
       ? `<a class="m-title" href="${esc(window.Site.materialUrl(m))}" target="_blank" rel="noopener">${esc(title)}</a>`
       : `<span class="m-title">${esc(title)}</span>`;
     var resultsHtml = m.results
-      ? `<span class="admin-results"><span class="badge badge-fise">Rezultate: ${esc(String(m.results.checks))}</span> <a href="rezultate.html?uid=${esc(uid)}">Vezi rezultatele</a></span>`
+      ? `<span class="admin-results"><span class="badge badge-fise">Rezultate: ${esc(String(m.results.checks))}</span> <a href="rezultate?uid=${esc(uid)}">Vezi rezultatele</a></span>`
       : '';
     return `<li class="m-row admin-row" data-uid="${esc(uid)}">`
       + '<div class="admin-item">'
