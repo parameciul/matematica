@@ -3649,8 +3649,99 @@
         "version": 1,
         "checks": 121
       }
+    },
+    {
+      "slug": "fisa-recapitulativa-siruri-progresii",
+      "uid": "1044",
+      "topic": "siruri-progresii",
+      "kind": "fisa-recapitulativa",
+      "alsoKind": "teorie",
+      "title": {
+        "ro": "Fișă recapitulativă: șiruri și progresii",
+        "en": "Review worksheet: sequences and progressions"
+      },
+      "published": "2026-12-04",
+      "description": {
+        "ro": "Fișă recapitulativă pentru clasa a IX-a: șiruri, progresii aritmetice și geometrice, sume, aⁿ − bⁿ și probleme cu ambele progresii.",
+        "en": "Grade 9 review worksheet: sequences, arithmetic and geometric progressions, sums, aⁿ − bⁿ and problems that combine both progressions."
+      },
+      "pdf": "materiale/pdf/fisa-recapitulativa-siruri-progresii-1044.pdf",
+      "youtube": null,
+      "import": {
+        "date": "2026-12-04",
+        "workflow": 5,
+        "pdf": "source"
+      },
+      "summary": {
+        "ro": "Fișa recapitulează capitolul de șiruri și progresii: moduri de definire a unui șir, progresii aritmetice și geometrice față în față, suma primilor n termeni și formula pentru aⁿ − bⁿ. Urmează 40 de probleme, multe cu ambele progresii împreună, modelări din viața reală, analiza erorilor și o listă de autoevaluare.",
+        "en": "The worksheet reviews the chapter on sequences and progressions: ways of defining a sequence, arithmetic and geometric progressions side by side, the sum of the first n terms and the formula for aⁿ − bⁿ. Then come 40 problems, many with both progressions together, real-life models, error analysis and a self-assessment checklist."
+      },
+      "faq": [
+        {
+          "q": {
+            "ro": "Cum îmi dau seama dacă o situație reală se modelează cu o progresie aritmetică sau geometrică?",
+            "en": "How can I tell whether a real situation is modelled by an arithmetic or a geometric progression?"
+          },
+          "a": {
+            "ro": "Te uiți cum se schimbă mărimea de la un pas la altul. Dacă se adaugă sau se scade mereu aceeași valoare, de exemplu 250 de lei pe an, este o progresie aritmetică. Dacă se înmulțește mereu cu același factor, de exemplu o scădere cu 20% din valoarea curentă, adică înmulțirea cu 0,8, este o progresie geometrică.",
+            "en": "Look at how the quantity changes from one step to the next. If the same amount is always added or taken away, for example 250 lei a year, it is an arithmetic progression. If it is always multiplied by the same factor, for example a 20% drop of the current value, that is multiplying by 0.8, it is a geometric progression."
+          }
+        },
+        {
+          "q": {
+            "ro": "Cum rezolv o problemă în care apar împreună o progresie aritmetică și una geometrică?",
+            "en": "How do I solve a problem in which an arithmetic and a geometric progression appear together?"
+          },
+          "a": {
+            "ro": "Scrii câte o condiție pentru fiecare progresie: 2b = a + c pentru trei numere în progresie aritmetică și b² = a·c pentru trei numere în progresie geometrică. Notezi convenabil necunoscutele, de exemplu x − r, x, x + r, și rezolvi sistemul obținut. La final verifici că niciun termen al progresiei geometrice nu este 0.",
+            "en": "Write one condition for each progression: 2b = a + c for three numbers in arithmetic progression and b² = a·c for three numbers in geometric progression. Choose convenient unknowns, for example x − r, x, x + r, and solve the system you get. At the end, check that no term of the geometric progression is 0."
+          }
+        },
+        {
+          "q": {
+            "ro": "De ce trebuie verificate toate rapoartele, nu doar primele două, când spun că numerele sunt în progresie?",
+            "en": "Why must I check all the ratios, not only the first two, to say that numbers form a progression?"
+          },
+          "a": {
+            "ro": "Pentru n ≥ 3 numere, condiția este ca toate diferențele (sau toate rapoartele) dintre termenii vecini să fie egale. O valoare a necunoscutei găsită din primii trei termeni poate să nu verifice condiția pentru ultimii. De exemplu, la patru numere obții adesea două valori, dintre care numai una convine.",
+            "en": "For n ≥ 3 numbers, the condition is that all the differences (or all the ratios) between neighbouring terms are equal. A value of the unknown found from the first three terms may fail the condition for the last ones. For example, with four numbers you often get two values, of which only one is valid."
+          }
+        }
+      ],
+      "keywords": {
+        "ro": [
+          "fișă recapitulativă șiruri",
+          "progresii aritmetice",
+          "progresii geometrice",
+          "termenul general",
+          "suma primilor n termeni",
+          "formula a la n minus b la n",
+          "șiruri recurente",
+          "inducție matematică",
+          "progresii aritmetice și geometrice împreună",
+          "clasa a 9-a",
+          "clasa a IX-a"
+        ],
+        "en": [
+          "sequences review worksheet",
+          "arithmetic progressions",
+          "geometric progressions",
+          "general term",
+          "sum of the first n terms",
+          "a to the n minus b to the n",
+          "recursive sequences",
+          "mathematical induction",
+          "arithmetic and geometric progressions together",
+          "grade 9"
+        ]
+      },
+      "visibleFrom": "2026-12-09T16:00:00+02:00",
+      "results": {
+        "version": 1,
+        "checks": 84
+      }
     }
   ],
-  "nextUid": 1044,
+  "nextUid": 1045,
   "retired": []
 }

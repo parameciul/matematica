@@ -576,6 +576,8 @@ test('apply writes everything or nothing', (t) => {
 test('reveal shows due materials with the Romania date of their time', (t) => {
   const dir = makeRoot(t);
   const uid = readData(dir).materials[0].uid;
+  // The copy holds the real data: show real materials already scheduled before the test's times first.
+  assert.equal(run(dir, ['reveal', '--now', '2030-01-01T00:00:00Z']).code, 0);
   assert.equal(run(dir, ['set', uid, '--visible-from', '2030-01-15 08:00']).code, 0);
   assert.equal(readData(dir).materials[0].visibleFrom, '2030-01-15T08:00:00+02:00');
   const early = run(dir, ['reveal', '--now', '2030-01-01T00:00:00Z']);

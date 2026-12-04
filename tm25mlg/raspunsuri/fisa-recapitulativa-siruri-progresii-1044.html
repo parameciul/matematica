@@ -1,0 +1,151 @@
+<h3>Descriptori de performanță</h3>
+<ul>
+  <li><strong>Nivel de bază (suficient):</strong> calculează termeni ai unui șir dat prin formulă sau prin recurență; recunoaște o progresie și îi află rația; aplică direct formulele termenului general și ale sumei; verifică dacă trei numere date sunt în progresie (ex. 1, 2, 5, 6, 11, 15, 16, 21).</li>
+  <li><strong>Nivel consolidat (bine):</strong> determină o progresie din două informații; rezolvă ecuații care provin din condiția a trei sau mai multe numere în progresie și elimină soluțiile care nu convin; află $a_n$ din $S_n$ și numărul de termeni ai unei sume; folosește formula $a^n-b^n$; modelează o situație reală și ia o decizie justificată; găsește erorile tipice (ex. 3, 4, 7–10, 12–14, 17–19, 22–24, 30–37).</li>
+  <li><strong>Nivel avansat (foarte bine):</strong> combină o progresie aritmetică cu una geometrică în sisteme cu mai multe necunoscute; reduce un șir recurent la o progresie; demonstrează proprietăți generale (ex. 20, 25–29, 38–40).</li>
+</ul>
+<h3>A. Șiruri. Moduri de definire</h3>
+<p><strong>1.</strong> a) $a_1=4$, $a_2=2$, $a_3=2$, $a_4=4$, $a_5=8$.</p>
+<p>b) $n^2-5n+8=4\Leftrightarrow n^2-5n+4=0\Leftrightarrow n\in\{1;\ 4\}$. Termenii de rang $1$ și $4$.</p>
+<p>c) $n^2-5n+8=50\Leftrightarrow n^2-5n-42=0$, cu $\Delta=25+168=193$, care nu este pătrat perfect. Ecuația nu are soluții naturale, deci $50$ nu este termen al șirului.</p>
+<p><strong>2.</strong> a) $a_n=4n+1$.  b) $a_n=n(n+1)$.  c) $a_n=3\cdot(-2)^{n-1}$.  d) $a_n=\frac{1+(-1)^{n+1}}{2}$ (sau: $a_n=1$ pentru $n$ impar, $a_n=0$ pentru $n$ par).</p>
+<p>e) $t_n=2+\frac{n-1}{2}=\frac{n+3}{2}$ ore (progresie aritmetică cu rația $\frac{1}{2}$).</p>
+<p>f) Dobânda anuală este $40$ de lei: $s_n=1000+40n$ lei (progresie aritmetică).</p>
+<p>g) În fiecare an suma se înmulțește cu $1{,}04$: $c_n=1000\cdot{1{,}04}^n$ lei (progresie geometrică).</p>
+<p><strong>3.</strong> a) $x_1=3$, $x_{n+1}=x_n+2$ (fiecare triunghi nou adaugă $2$ bețe). Termenul general: $x_n=2n+1$. Pentru $50$ de triunghiuri: $101$ bețe.</p>
+<p>b) Din $5=2a+b$ și $11=5a+b$ rezultă $a=2$, $b=1$: $x_1=2$, $x_{n+1}=2x_n+1$. Verificare: $2\cdot 11+1=23$, $2\cdot 23+1=47$.</p>
+<p>c) $x_1=x_2=1$, $x_{n+2}=x_{n+1}+x_n$, pentru $n\ge 1$ (șirul lui Fibonacci).</p>
+<p><strong>4.</strong> a) $1;\ 4;\ 9;\ 16;\ 25$.</p>
+<p>b) Al $(n+1)$-lea număr impar este $2n+1$, deci $x_{n+1}=x_n+2n+1$.</p>
+<p>c) $x_n=n^2$. Inducție: $x_1=1=1^2$. Dacă $x_k=k^2$, atunci $x_{k+1}=k^2+2k+1=(k+1)^2$. (Altfel: $1;\ 3;\ \ldots;\ 2n-1$ este progresie aritmetică, iar suma este $\frac{(1+2n-1)n}{2}=n^2$.)</p>
+<h3>B. Progresii aritmetice</h3>
+<p><strong>5.</strong> a) Diferența a două zile consecutive este mereu $500$: progresie aritmetică cu $a_1=3000$, $r=500$.</p>
+<p>b) $a_n=3000+500(n-1)=500n+2500$.</p>
+<p>c) $500n+2500=10\,000\Leftrightarrow n=15$: în ziua a $15$-a.</p>
+<p>d) $S_{15}=\frac{(3000+10\,000)\cdot 15}{2}=97\,500$ de pași.</p>
+<p><strong>6.</strong> a) $a_{10}=a_3+7r$, deci $28=7+7r$, $r=3$; $a_1=a_3-2r=1$; $a_n=3n-2$.</p>
+<p>b) $a_{25}=73$; $S_{20}=\frac{(1+58)\cdot 20}{2}=590$.</p>
+<p>c) $3n-2=2026\Leftrightarrow n=676$, deci $2026=a_{676}$. $3n-2=2027\Leftrightarrow 3n=2029$, iar $2029$ nu se divide cu $3$, deci $2027$ nu este termen.</p>
+<p><strong>7.</strong> $2(3x-2)=(x+1)+(x^2+1)\Leftrightarrow x^2-5x+6=0\Leftrightarrow x\in\{2;\ 3\}$.</p>
+<ul>
+  <li>$x=2$: numerele $3;\ 4;\ 5$, cu rația $1$.</li>
+  <li>$x=3$: numerele $4;\ 7;\ 10$, cu rația $3$.</li>
+</ul>
+<p><strong>8.</strong> a) $(a^2+1)-(a+1)^2=-2a$ și $(a-1)^2-(a^2+1)=-2a$. Diferențele sunt egale, deci numerele sunt în progresie aritmetică, cu rația $-2a$.</p>
+<p>b) Condiția pentru primii trei: $2(x+1)=(x-1)+(x^2+1)\Leftrightarrow x^2-x-2=0\Leftrightarrow x\in\{-1;\ 2\}$. Condiția pentru ultimii trei trebuie verificată și ea:</p>
+<ul>
+  <li>$x=-1$: numerele $-2;\ 0;\ 2;\ -2$; diferențele $2;\ 2;\ -4$ nu sunt egale, deci $x=-1$ nu convine;</li>
+  <li>$x=2$: numerele $1;\ 3;\ 5;\ 7$, cu rația $2$.</li>
+</ul>
+<p>Răspuns: $x=2$.</p>
+<p><strong>9.</strong> $S_n=\frac{\left(2\cdot 18+(n-1)\cdot 3\right)n}{2}=585\Leftrightarrow n^2+11n-390=0$. $\Delta=121+1560=1681=41^2$, deci $n=15$ (cealaltă soluție, $-26$, nu convine). Amfiteatrul are $15$ rânduri, iar ultimul rând are $18+14\cdot 3=60$ de locuri.</p>
+<p><strong>10.</strong> a) $a_{10}=40+9\cdot 5=85$ de copaci.</p>
+<p>b) $S_{10}=\frac{(40+85)\cdot 10}{2}=625$ de copaci.</p>
+<p>c) Cu rația $8$: $S_n=40n+4n(n-1)$. $S_8=544&lt;625$, $S_9=648\ge 625$. Echipa ar ajunge la același total după $9$ zile.</p>
+<p>d) Cu rația $d$: $S_{10}=400+45d\ge 1000\Leftrightarrow d\ge\frac{40}{3}\approx 13{,}3$. Cel mai mic număr natural este $d=14$ (cu $13$ s-ar planta doar $985$ de copaci, cu $14$ se plantează $1030$).</p>
+<h3>C. Progresii geometrice</h3>
+<p><strong>11.</strong> a) $b_5=b_2\cdot q^3\Rightarrow q^3=8\Rightarrow q=2$; $b_1=6$; $b_n=6\cdot 2^{n-1}=3\cdot 2^n$.</p>
+<p>b) $b_8=768$; $S_8=6\cdot(2^8-1)=1530$.</p>
+<p>c) $3\cdot 2^n=3072\Leftrightarrow 2^n=1024=2^{10}$, deci $3072=b_{10}$.</p>
+<p><strong>12.</strong> $b_2+b_4=q(b_1+b_3)$, deci $-20=10q$ și $q=-2$. Apoi $b_1(1+q^2)=10\Rightarrow b_1=2$. Progresia: $2;\ -4;\ 8;\ -16;\ \ldots$, $b_n=2\cdot(-2)^{n-1}$. $S_6=2\cdot\frac{(-2)^6-1}{-2-1}=-42$. Rația este negativă, termenii își schimbă semnul, deci progresia nu este monotonă.</p>
+<p><strong>13.</strong> $(x+2)^2=(x-2)(5x-2)\Leftrightarrow 4x^2-16x=0\Leftrightarrow x\in\{0;\ 4\}$.</p>
+<ul>
+  <li>$x=4$: numerele $2;\ 6;\ 18$, cu rația $3$.</li>
+  <li>$x=0$: numerele $-2;\ 2;\ -2$, cu rația $-1$. Niciun termen nu este $0$, deci și această valoare convine.</li>
+</ul>
+<p><strong>14.</strong> a) $(2-\sqrt{3})(2+\sqrt{3})=4-3=1=1^2$, iar numerele sunt nenule. Rația: $q=\frac{1}{2-\sqrt{3}}=2+\sqrt{3}$.</p>
+<p>b) $-24=3q^3\Rightarrow q^3=-8\Rightarrow q=-2$. Deci $x=-6$, $y=12$ (soluție unică).</p>
+<p>c) $48=3q^4\Rightarrow q^4=16\Rightarrow q=2$ sau $q=-2$.</p>
+<ul>
+  <li>$q=2$: $x=6$, $y=12$, $z=24$;</li>
+  <li>$q=-2$: $x=-6$, $y=12$, $z=-24$.</li>
+</ul>
+<p><strong>15.</strong> a) Fiecare cantitate se obține din cea precedentă prin înmulțire cu $1{,}5$: progresie geometrică cu $b_1=400$ și $q=1{,}5$.</p>
+<p>b) $b_5=400\cdot{1{,}5}^4=2025$ de litri.</p>
+<p>c) Cantitățile zilnice: $400;\ 600;\ 900;\ 1350;\ 2025;\ 3037{,}5$. Pentru prima dată intră mai mult de $3000$ de litri în ziua a $6$-a.</p>
+<h3>D. Suma primilor <em>n</em> termeni. Formula pentru $a^n-b^n$</h3>
+<p><strong>16.</strong> a) Suma are $20$ de termeni ($59=2+19\cdot 3$). Adunând $S=2+5+\ldots+59$ cu $S=59+56+\ldots+2$, fiecare pereche dă $61$: $2S=20\cdot 61$, deci $S=610$.</p>
+<p>b) $25$ de termeni: $\frac{(3+99)\cdot 25}{2}=1275$.</p>
+<p>c) $\frac{3^9-1}{3-1}=9841$.</p>
+<p>d) Progresie geometrică cu $b_1=1$, $q=-2$, $11$ termeni: $\frac{(-2)^{11}-1}{-2-1}=\frac{-2049}{-3}=683$.</p>
+<p>e) $50$ de termeni: $\frac{(100+2)\cdot 50}{2}=2550$.</p>
+<p><strong>17.</strong> a) $a_1=S_1=1$; pentru $n\ge 2$, $a_n=S_n-S_{n-1}=6n-5$ (formula dă și $a_1=1$). Progresie aritmetică cu rația $6$.</p>
+<p>b) $b_1=S_1=2$; pentru $n\ge 2$, $b_n=2^{n+1}-2^n=2^n$ (și $b_1=2^1$). Progresie geometrică cu $b_1=2$ și $q=2$.</p>
+<p>c) $a_1=S_1=2$; pentru $n\ge 2$, $a_n=2n-1$. Termenii: $2;\ 3;\ 5;\ 7;\ \ldots$ Diferențele $1;\ 2;\ 2;\ \ldots$ nu sunt egale, iar $\frac{3}{2}\ne\frac{5}{3}$: șirul nu este nici progresie aritmetică, nici progresie geometrică.</p>
+<p><strong>18.</strong> a) $3\cdot(2^n-1)=765\Leftrightarrow 2^n=256=2^8$: $8$ termeni.</p>
+<p>b) $x=3n-2$ este al $n$-lea termen. $\frac{(1+3n-2)n}{2}=117\Leftrightarrow 3n^2-n-234=0$, $\Delta=2809=53^2$, $n=9$. Deci $x=25$.</p>
+<p><strong>19.</strong> a) $1+q+\ldots+q^{n-1}=\frac{q^n-1}{q-1}$, deci $q^n-1=(q-1)(1+q+\ldots+q^{n-1})$. Pentru $q=\frac{a}{b}$ înmulțim cu $b^n=b\cdot b^{n-1}$: $a^n-b^n=(a-b)\left(b^{n-1}+ab^{n-2}+\ldots+a^{n-1}\right)$.</p>
+<p>b) $x^7-1=(x-1)(x^6+x^5+x^4+x^3+x^2+x+1)$; $32-a^5=(2-a)(16+8a+4a^2+2a^3+a^4)$.</p>
+<p>c) Este paranteza din formula pentru $3^8-2^8$, cu $a-b=1$: $3^8-2^8=6561-256=6305$.</p>
+<p>d) $7^n-4^n=(7-4)\cdot(\ldots)=3\cdot(\ldots)$, cu paranteza număr natural.</p>
+<p>e) $2^{20}-1=\left(2^{10}\right)^2-1^2$ se divide cu $2^{10}-1=1023=3\cdot 11\cdot 31$.</p>
+<p>f) $11^{2026}-1=121^{1013}-1^{1013}$ se divide cu $121-1=120$.</p>
+<p><strong>20.</strong> a) $\frac{3^{x+1}-1}{2}=364\Leftrightarrow 3^{x+1}=729=3^6\Leftrightarrow x=5$.</p>
+<p>b) $1+x+x^2+x^3=(1+x)(1+x^2)$. Cum $1+x^2&gt;0$, rămâne $x=-1$. (Sau: pentru $x\ne 1$, ecuația devine $\frac{x^4-1}{x-1}=0$, deci $x^4=1$, $x=-1$; $x=1$ nu verifică.)</p>
+<h3>E. Progresii aritmetice și progresii geometrice împreună</h3>
+<p><strong>21.</strong> a) Diferențele sunt egale cu $-0{,}6$: progresie aritmetică, $a_n=12-0{,}6(n-1)=12{,}6-0{,}6n$, a șasea valoare $9\ \text{m}^3$.</p>
+<p>b) Rapoartele sunt egale cu $1{,}2$: progresie geometrică, $b_n=3125\cdot{1{,}2}^{n-1}$; a cincea valoare $6480$, a șasea $7776$.</p>
+<p>c) Diferențele sunt $1;\ 2;\ 3$, iar rapoartele $\frac{6}{5}\ne\frac{8}{6}$: nicio progresie.</p>
+<p><strong>22.</strong> a) Termenul general este $2^k+(2k-1)$, $k=1;\ \ldots;\ 10$. Suma: $(2+4+\ldots+2^{10})+(1+3+\ldots+19)=2046+100=2146$.</p>
+<p>b) $(1+3+\ldots+(2n-1))+(1+3+\ldots+3^{n-1})=n^2+\frac{3^n-1}{2}$.</p>
+<p><strong>23.</strong> Numerele: $6-r;\ 6;\ 6+r$. Condiția: $8^2=(7-r)(13+r)\Leftrightarrow r^2+6r-27=0\Leftrightarrow r\in\{3;\ -9\}$.</p>
+<ul>
+  <li>$r=3$: numerele $3;\ 6;\ 9$; se obțin $4;\ 8;\ 16$ (rația $2$).</li>
+  <li>$r=-9$: numerele $15;\ 6;\ -3$; se obțin $16;\ 8;\ 4$ (rația $\frac{1}{2}$).</li>
+</ul>
+<p><strong>24.</strong> $a_2=b_2\Rightarrow 2+r=2q\Rightarrow r=2q-2$. $b_3-a_3=8\Rightarrow 2q^2-(2+2r)=8\Rightarrow q^2-2q-3=0\Rightarrow q\in\{3;\ -1\}$.</p>
+<ul>
+  <li>$q=3$, $r=4$: $a_n=4n-2$ ($2;\ 6;\ 10;\ \ldots$) și $b_n=2\cdot 3^{n-1}$ ($2;\ 6;\ 18;\ \ldots$).</li>
+  <li>$q=-1$, $r=-4$: $a_n=6-4n$ ($2;\ -2;\ -6;\ \ldots$) și $b_n=2\cdot(-1)^{n-1}$ ($2;\ -2;\ 2;\ \ldots$).</li>
+</ul>
+<p><strong>25.</strong> a) $a_3^2=a_1a_9\Leftrightarrow(a_1+2r)^2=a_1(a_1+8r)\Leftrightarrow 4r^2=4a_1r\Leftrightarrow r(r-a_1)=0$. Cum $r\ne 0$, $r=a_1$ (și $a_1\ne 0$, termen al unei progresii geometrice).</p>
+<p>b) $a_n=na_1$, deci $a_1;\ a_3;\ a_9$ sunt $a_1;\ 3a_1;\ 9a_1$: rația este $3$.</p>
+<p>c) $\frac{a_1+3a_1+9a_1}{2a_1+4a_1+10a_1}=\frac{13}{16}$.</p>
+<p><strong>26.</strong> Numerele: $a;\ aq;\ aq^2$. Prima condiție: $2(aq+8)=a+aq^2\Leftrightarrow a(q-1)^2=16$. A doua: $(aq+8)^2=a(aq^2+64)\Leftrightarrow aq+4=4a\Leftrightarrow a=\frac{4}{4-q}$. Înlocuind: $(q-1)^2=4(4-q)\Leftrightarrow q^2+2q-15=0\Leftrightarrow q\in\{3;\ -5\}$.</p>
+<ul>
+  <li>$q=3$, $a=4$: numerele $4;\ 12;\ 36$ (apoi $4;\ 20;\ 36$ și $4;\ 20;\ 100$).</li>
+  <li>$q=-5$, $a=\frac{4}{9}$: numerele $\frac{4}{9};\ -\frac{20}{9};\ \frac{100}{9}$ (apoi $\frac{4}{9};\ \frac{52}{9};\ \frac{100}{9}$ și $\frac{4}{9};\ \frac{52}{9};\ \frac{676}{9}$).</li>
+</ul>
+<p><strong>27.</strong> a) $2b=a+c$ și $b^2=ac$. Atunci $(a+c)^2=4b^2=4ac$, deci $(a-c)^2=0$, $a=c$ și $b=\frac{a+c}{2}=a$.</p>
+<p>b) Aplicăm a) oricăror trei termeni consecutivi: $a_{n-1}=a_n=a_{n+1}$ pentru orice $n\ge 2$, deci șirul este constant.</p>
+<p><strong>28.</strong> a) $\frac{b_{n+1}}{b_n}=2^{a_{n+1}-a_n}=2^r$, același pentru orice $n$, iar $b_n&gt;0$. Progresie geometrică cu rația $2^r$.</p>
+<p>b) $b_1=2^2=4$, rația $2^3=8$. $b_1b_2\cdots b_{10}=2^{a_1+a_2+\ldots+a_{10}}=2^{\frac{(2+29)\cdot 10}{2}}=2^{155}$.</p>
+<p><strong>29.</strong> a) $x_2=13$, $x_3=37$, $x_4=109$. $y_{n+1}=x_{n+1}-1=3x_n-3=3y_n$, deci $(y_n)$ este progresie geometrică cu $y_1=4$ și $q=3$. $x_n=4\cdot 3^{n-1}+1$. Suma: $4\cdot\frac{3^n-1}{2}+n=2\left(3^n-1\right)+n$.</p>
+<p>b) $x_2-x_1=2$, $x_3-x_2=2^2$, …, $x_n-x_{n-1}=2^{n-1}$. Adunând: $x_n=1+2+2^2+\ldots+2^{n-1}=2^n-1$.</p>
+<h3>F. Modelarea unor situații reale</h3>
+<p><strong>30.</strong> a) Aceeași valoare pierdută în fiecare an: progresie aritmetică cu rația $-250$; valoarea după $n$ ani: $2500-250n$ lei (modelul are sens pentru $n\le 10$).</p>
+<p>b) Același procent din valoarea curentă: valoarea se înmulțește în fiecare an cu $0{,}8$; progresie geometrică; $3000\cdot{0{,}8}^n$ lei.</p>
+<p>c) Costul crește cu aceeași sumă în fiecare lună: progresie aritmetică, $25+40n$ lei.</p>
+<p>d) Valorile sunt $V;\ 0{,}9V;\ 0{,}7V;\ 0{,}4V$. Pierderile anuale ($0{,}1V$, $0{,}2V$, $0{,}3V$) nu sunt egale, iar rapoartele $0{,}9$, $\frac{7}{9}$, $\frac{4}{7}$ nu sunt egale: nicio progresie.</p>
+<p>e) Valorile: $2400$; $1920$; $1536$; $1228{,}80$; $983{,}04$ lei. Valoarea scade sub $1000$ de lei după $5$ ani.</p>
+<p><strong>31.</strong> a) Primul canal: $1000\cdot 2^n$; al doilea: $6400\cdot{1{,}5}^n$.</p>
+<p>b) După $6$ luni: $64\,000$ și $72\,900$; după $7$ luni: $128\,000$ și $109\,350$. Primul canal îl depășește pe al doilea după $7$ luni.</p>
+<p>c) Nu: după $24$ de luni, primul canal ar avea $1000\cdot 2^{24}$, adică peste $16$ miliarde de abonați, de două ori populația Pământului. Creșterea exponențială nu poate continua mult timp; numărul abonaților se apropie de o limită.</p>
+<p><strong>32.</strong> a) Cazurile noi formează o progresie geometrică cu $b_1=2$ și $q=3$: $2;\ 6;\ 18;\ 54;\ 162$. În ziua a $5$-a apar $162$ de cazuri noi. Total: $2\cdot\frac{3^5-1}{2}=242$.</p>
+<p>b) Cu $q=2$: total $2\cdot\left(2^5-1\right)=62$. Se evită $242-62=180$ de îmbolnăviri.</p>
+<p>c) Totalul după $n$ zile este $3^n-1$: după $5$ zile $242$, după $6$ zile $728&gt;600$. Modelul nu mai poate fi folosit după aproximativ $5$ zile: numărul elevilor este limitat, iar unii elevi s-au vindecat sau nu se mai pot îmbolnăvi.</p>
+<p><strong>33.</strong> a) După ce scoatem $1$ litru, rămân $9$ litri de soluție, cu $\frac{9}{10}$ din cantitatea de sare. Adăugăm apă până la $10$ litri, deci concentrația se înmulțește cu $0{,}9$. Concentrațiile: $36\%$, $32{,}4\%$, $29{,}16\%$.</p>
+<p>b) $c_n=40\cdot{0{,}9}^n$ (procente).</p>
+<p>c) $c_6\approx 40\cdot 0{,}53=21{,}2\%$, $c_7\approx 40\cdot 0{,}48=19{,}2\%$. Concentrația scade sub $20\%$ după $7$ operații.</p>
+<p><strong>34.</strong> a) Suprafața se dublează în fiecare zi, deci cu o zi înainte de a fi plin lacul era acoperit pe jumătate: ziua a $29$-a. Un sfert: ziua a $28$-a.</p>
+<p>b) $\frac{1}{2^5}=\frac{1}{32}$ din lac.</p>
+<p>c) Elevul a raționat ca la o creștere liniară (jumătate din timp, jumătate din suprafață). Creșterea este exponențială: în ziua a $15$-a era acoperită doar $\frac{1}{2^{15}}=\frac{1}{32\,768}$ din lac.</p>
+<p><strong>35.</strong> a) Ultimul rând are $20+29\cdot 2=78$ de pavele. Total: $\frac{(20+78)\cdot 30}{2}=1470$ de pavele.</p>
+<p>b) $1470\cdot 1{,}05=1543{,}5$, deci sunt necesare cel puțin $1544$ de pavele. $15$ paleți ($1500$ de bucăți) nu ajung, deci trebuie cumpărați $16$ paleți.</p>
+<p><strong>36.</strong> a) $240-4\cdot 15=180$ de minute (3 ore).</p>
+<p>b) $240-15(n-1)\le 120\Leftrightarrow n-1\ge 8\Leftrightarrow n\ge 9$: în săptămâna a $9$-a.</p>
+<p>c) $240-5d\le 120\Leftrightarrow d\ge 24$: cel puțin $24$ de minute pe săptămână.</p>
+<h3>G. Analiza erorilor</h3>
+<p><strong>37.</strong> a) Rația este $\frac{6}{2}=3$, nu $6-2=4$, iar termenul general se scrie cu putere: $b_n=2\cdot 3^{n-1}$. Elevul a tratat progresia geometrică ca pe una aritmetică.</p>
+<p>b) Suma are $11$ termeni ($2^0;\ 2^1;\ \ldots;\ 2^{10}$): $1+2+\ldots+2^{10}=2^{11}-1=2047$.</p>
+<p>c) Pentru $x=0$ toate numerele sunt $0$, iar o progresie geometrică are termenii nenuli. Afirmația corectă: pentru orice $x\ne 0$.</p>
+<p>d) $a_{10}=a_1+9r=2+27=29$ (de la $a_1$ la $a_{10}$ sunt $9$ pași).</p>
+<p>e) Prețul se înmulțește cu $1{,}1$, apoi cu $0{,}9$: $1{,}1\cdot 0{,}9=0{,}99$. Prețul final este cu $1\%$ mai mic decât cel inițial. Cele $10\%$ se calculează din valori diferite.</p>
+<h3>Pentru cei care vor mai mult</h3>
+<p><strong>38.</strong> a) Înaintea grupei a $n$-a sunt $1+2+\ldots+(n-1)=\frac{n(n-1)}{2}$ numere impare. Primul număr din grupa a $n$-a este al $\left(\frac{n(n-1)}{2}+1\right)$-lea număr impar, adică $2\cdot\frac{n(n-1)}{2}+1=n^2-n+1$.</p>
+<p>b) Grupa are $n$ termeni în progresie aritmetică cu rația $2$, de la $n^2-n+1$ la $n^2+n-1$. Suma: $\frac{\left(n^2-n+1+n^2+n-1\right)n}{2}=n^3$.</p>
+<p>c) Primele $n$ grupe conțin primele $\frac{n(n+1)}{2}$ numere impare, a căror sumă este $\left(\frac{n(n+1)}{2}\right)^2$ (ex. 4). Pe de altă parte, suma este $1^3+2^3+\ldots+n^3$.</p>
+<p><strong>39.</strong> $2S_n=1\cdot 2+2\cdot 2^2+\ldots+(n-1)\cdot 2^{n-1}+n\cdot 2^n$. Scăzând: $2S_n-S_n=n\cdot 2^n-\left(1+2+2^2+\ldots+2^{n-1}\right)=n\cdot 2^n-\left(2^n-1\right)$, deci $S_n=(n-1)\cdot 2^n+1$.</p>
+<p><strong>40.</strong> a) Înălțimile după fiecare atingere: $6$ m, $3{,}6$ m, $2{,}16$ m. După a treia atingere urcă $2{,}16$ m.</p>
+<p>b) Coboară $10$ m, apoi urcă și coboară de fiecare dată: $10+2(6+3{,}6+2{,}16+1{,}296)=36{,}112$ m.</p>
+<p>c) Până la a $n$-a atingere distanța este $10+2\cdot 6\cdot\frac{1-{0{,}6}^{n-1}}{1-0{,}6}=10+30\left(1-{0{,}6}^{n-1}\right)&lt;10+30=40$ m.</p>
