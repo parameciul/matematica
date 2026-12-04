@@ -66,6 +66,17 @@ const PROFILES = ['https://www.youtube.com/@MatematicaLauraMiron'];
 export const GOOGLE_SITE_VERIFICATION = 'lwpe3phdRnlGTaxwvpfcxbuygEudOHDa7i_hl_1wQQc';
 export const BING_SITE_VERIFICATION = '79E7F21C210EE6E1F04FDB1E5956620C';
 
+// Ahrefs Web Analytics: the project's data-key from the install snippet in
+// Ahrefs (Web Analytics, project settings). Cookieless visitor counts. Empty
+// means no script on any page. The admin page never loads it.
+export const AHREFS_ANALYTICS_KEY = '';
+
+// The Ahrefs Web Analytics <script> for a key, or '' when there is no key.
+export function analyticsTag(key) {
+  if (!key) return '';
+  return `<script async src="https://analytics.ahrefs.com/analytics.js" data-key="${esc(key)}"></script>`;
+}
+
 export function esc(text) {
   return Shell.escapeHtml(text);
 }
@@ -429,6 +440,7 @@ function renderHead(opts) {
   for (const src of opts.pageScripts || []) {
     lines.push(`<script defer src="${base}${src}${assetQuery(src)}"></script>`);
   }
+  if (AHREFS_ANALYTICS_KEY) lines.push(analyticsTag(AHREFS_ANALYTICS_KEY));
   for (const block of opts.jsonLdBlocks || []) lines.push(jsonLd(block));
   return lines.join('\n  ');
 }
@@ -1619,7 +1631,7 @@ ${robots}
 <meta name="twitter:image" content="${OG_IMAGE}">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfcfe">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1d2925">
-<link rel="manifest" href="../site.webmanifest">
+<link rel="manifest" href="../site.webmanifest">${AHREFS_ANALYTICS_KEY ? '\n' + analyticsTag(AHREFS_ANALYTICS_KEY) : ''}
   ${jsonLd({
     '@context': 'https://schema.org',
     '@type': 'LearningResource',

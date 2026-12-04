@@ -13,6 +13,7 @@ import {
   stripClipSlots, insertClipSlots, countHeadings, readArticle,
   parseClipSection, compareClipSections, subheadingCounts,
   headingToc, addHeadingIds, stripHeadingIds, tocNavHtml,
+  analyticsTag, AHREFS_ANALYTICS_KEY,
 } from '../tools/build_pages.mjs';
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -102,6 +103,28 @@ function ldBlocks(page) {
 
 test('the site lives on lauramiron.mqgrader.ro', () => {
   assert.equal(SITE_URL, 'https://lauramiron.mqgrader.ro/');
+});
+
+test('analyticsTag: no key gives no script; a key gives one escaped async Ahrefs script', () => {
+  assert.equal(analyticsTag(''), '');
+  assert.equal(analyticsTag(undefined), '');
+  assert.equal(analyticsTag('abc123'),
+    '<script async src="https://analytics.ahrefs.com/analytics.js" data-key="abc123"></script>');
+  assert.match(analyticsTag('a"b<c'), /data-key="a&quot;b&lt;c"/);
+});
+
+test('public pages carry the Ahrefs script exactly when the key is set; admin pages never', (t) => {
+  const site = buildSite(makeRoot(t, { pages: stdPages() }));
+  let checked = 0;
+  for (const [file, html] of site) {
+    if (!file.endsWith('.html') || !html.includes('<head')) continue;
+    const n = (html.match(/analytics\.ahrefs\.com\/analytics\.js/g) || []).length;
+    // The admin page and the clasa redirect page count no visits.
+    const isAdmin = file.startsWith('tm25mlg/') || file === 'clasa.html';
+    assert.equal(n, AHREFS_ANALYTICS_KEY && !isAdmin && /<link rel="canonical"/.test(html) ? 1 : 0, file);
+    checked++;
+  }
+  assert.ok(checked > 0);
 });
 
 test('canonical URLs have no .html', () => {
