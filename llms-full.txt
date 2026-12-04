@@ -2296,6 +2296,578 @@ b) Calculate the length of segment $AC$ and the distance from point $O$ to the l
 
 ## Clasa a IX-a / Grade 9
 
+### Fișă recapitulativă: șiruri și progresii
+- Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-recapitulativa-siruri-progresii-1044
+- Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-recapitulativa-siruri-progresii-1044
+- Author: Laura Miron. License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Published: 2026-12-04. Updated: 2026-12-04.
+- Fișă recapitulativă pentru clasa a IX-a: șiruri, progresii aritmetice și geometrice, sume, aⁿ − bⁿ și probleme cu ambele progresii.
+- Rezumat: Fișa recapitulează capitolul de șiruri și progresii: moduri de definire a unui șir, progresii aritmetice și geometrice față în față, suma primilor n termeni și formula pentru aⁿ − bⁿ. Urmează 40 de probleme, multe cu ambele progresii împreună, modelări din viața reală, analiza erorilor și o listă de autoevaluare.
+- Întrebări frecvente:
+  - Q: Cum îmi dau seama dacă o situație reală se modelează cu o progresie aritmetică sau geometrică?
+  - A: Te uiți cum se schimbă mărimea de la un pas la altul. Dacă se adaugă sau se scade mereu aceeași valoare, de exemplu 250 de lei pe an, este o progresie aritmetică. Dacă se înmulțește mereu cu același factor, de exemplu o scădere cu 20% din valoarea curentă, adică înmulțirea cu 0,8, este o progresie geometrică.
+  - Q: Cum rezolv o problemă în care apar împreună o progresie aritmetică și una geometrică?
+  - A: Scrii câte o condiție pentru fiecare progresie: 2b = a + c pentru trei numere în progresie aritmetică și b² = a·c pentru trei numere în progresie geometrică. Notezi convenabil necunoscutele, de exemplu x − r, x, x + r, și rezolvi sistemul obținut. La final verifici că niciun termen al progresiei geometrice nu este 0.
+  - Q: De ce trebuie verificate toate rapoartele, nu doar primele două, când spun că numerele sunt în progresie?
+  - A: Pentru n ≥ 3 numere, condiția este ca toate diferențele (sau toate rapoartele) dintre termenii vecini să fie egale. O valoare a necunoscutei găsită din primii trei termeni poate să nu verifice condiția pentru ultimii. De exemplu, la patru numere obții adesea două valori, dintre care numai una convine.
+
+La finalul fișei vei ști să:
+- definești un șir în moduri diferite (descriptiv, prin formula termenului general, prin recurență) și treci de la un mod la altul;
+- recunoști o progresie aritmetică sau geometrică, îi afli rația și calculezi termeni de rang dat;
+- determini o progresie din două informații și verifici dacă trei sau mai multe numere sunt în progresie;
+- calculezi suma primilor $n$ termeni și folosești formula pentru $a^n-b^n$, inclusiv la divizibilitate;
+- rezolvi probleme în care apar împreună o progresie aritmetică și una geometrică;
+- alegi modelul potrivit (creștere cu aceeași valoare sau cu același factor) pentru o situație reală și iei o decizie argumentată.
+Teorie pe scurt
+Șiruri
+Un șir de numere reale $(a_n)_{n\ge 1}$ asociază fiecărui număr natural nenul $n$ un număr real $a_n$, numit termenul de rang $n$. Un șir se poate defini:
+- descriptiv, printr-o proprietate a termenilor (de exemplu, $a_n$ este al $n$-lea număr prim);
+- prin formula termenului general (de exemplu, $a_n=n^2+1$);
+- prin recurență: se dau primul termen (sau primii termeni) și o relație care exprimă un termen cu ajutorul celor dinaintea lui (de exemplu, $x_1=1$, $x_{n+1}=2x_n+1$).
+O formulă intuită din primii termeni ai unui șir recurent se demonstrează prin inducție matematică.
+Dacă $S_n=a_1+a_2+\ldots+a_n$, atunci $a_1=S_1$ și $a_n=S_n-S_{n-1}$, pentru $n\ge 2$.
+Progresia aritmetică și progresia geometrică
+Progresie aritmetică
+Progresie geometrică
+Definiție
+$a_{n+1}=a_n+r$ (se adună rația)
+$b_{n+1}=b_n\cdot q$, termeni nenuli (se înmulțește cu rația)
+Termenul general
+$a_n=a_1+(n-1)r$; $a_n=a_k+(n-k)r$
+$b_n=b_1\cdot q^{n-1}$; $b_n=b_k\cdot q^{n-k}$
+Trei termeni consecutivi
+$2a_n=a_{n-1}+a_{n+1}$
+$b_n^2=b_{n-1}\cdot b_{n+1}$
+$n\ge 3$ numere $x_1;\ \ldots;\ x_n$, în această ordine
+$x_2-x_1=x_3-x_2=\ldots=x_n-x_{n-1}$
+$\frac{x_2}{x_1}=\frac{x_3}{x_2}=\ldots=\frac{x_n}{x_{n-1}}$
+Suma primilor $n$ termeni
+$S_n=\frac{(a_1+a_n)\cdot n}{2}$
+$S_n=b_1\cdot\frac{q^n-1}{q-1}$ ($q\ne 1$); $S_n=nb_1$ ($q=1$)
+Monotonie
+$r>0$: strict crescătoare; $r<0$: strict descrescătoare; $r=0$: constantă
+$b_1>0$: $q>1$ strict crescătoare, $0<q<1$ strict descrescătoare ($b_1<0$: invers); $q=1$: constantă; $q<0$: nu este monotonă
+Tipul creșterii
+liniară: aceeași valoare adăugată la fiecare pas
+exponențială: același factor la fiecare pas
+Formula pentru $a^n-b^n$
+Din suma progresiei geometrice $1;\ q;\ \ldots;\ q^{n-1}$ rezultă $q^n-1=(q-1)\left(1+q+\ldots+q^{n-1}\right)$. Punând $q=\frac{a}{b}$ și înmulțind cu $b^n$, obținem, pentru orice $n\ge 2$,
+$$a^n-b^n=(a-b)\left(a^{n-1}+a^{n-2}b+\ldots+ab^{n-2}+b^{n-1}\right).$$
+Dacă $a$ și $b$ sunt numere întregi, atunci $a^n-b^n$ se divide cu $a-b$.
+De reținut
+- Diferența a doi termeni consecutivi este constantă: progresie aritmetică. Raportul a doi termeni consecutivi este constant: progresie geometrică. Verificăm pentru toți termenii, nu doar pentru primii doi.
+- O creștere cu $p\%$ înseamnă înmulțirea cu $1+\frac{p}{100}$. O scădere cu $p\%$ înseamnă înmulțirea cu $1-\frac{p}{100}$.
+- Trei numere în progresie aritmetică le notăm convenabil $x-r;\ x;\ x+r$, iar trei numere în progresie geometrică, $\frac{x}{q};\ x;\ xq$.
+- La o progresie geometrică, o valoare a necunoscutei care face un termen egal cu $0$ nu convine.
+Exemplu: progresii împreună
+Aflăm numerele reale $x$ și $y$ pentru care numerele $3;\ x;\ y$ sunt în progresie aritmetică, iar numerele $x;\ y;\ 25$ sunt în progresie geometrică.
+Din prima condiție, $2x=3+y$, deci $y=2x-3$. Din a doua, $y^2=25x$, deci $(2x-3)^2=25x$, adică $4x^2-37x+9=0$. Avem $\Delta=1369-144=1225=35^2$, deci $x=9$ sau $x=\frac{1}{4}$.
+Pentru $x=9$: $y=15$; numerele $3;\ 9;\ 15$ (rația $6$) și $9;\ 15;\ 25$ (rația $\frac{5}{3}$).
+Pentru $x=\frac{1}{4}$: $y=-\frac{5}{2}$; numerele $3;\ \frac{1}{4};\ -\frac{5}{2}$ (rația $-\frac{11}{4}$) și $\frac{1}{4};\ -\frac{5}{2};\ 25$ (rația $-10$). Niciun termen al progresiei geometrice nu este $0$, deci ambele perechi convin.
+Exerciții
+A. Șiruri. Moduri de definire
+-
+Se consideră șirul $(a_n)_{n\ge 1}$, $a_n=n^2-5n+8$.
+a) Calculați $a_1$, $a_2$, $a_3$, $a_4$ și $a_5$.
+b) Aflați rangurile termenilor egali cu $4$.
+c) Este numărul $50$ termen al șirului? Justificați.
+-
+Scrieți o formulă pentru termenul general, $n\ge 1$:
+a) $5;\ 9;\ 13;\ 17;\ \ldots$
+b) $2;\ 6;\ 12;\ 20;\ 30;\ \ldots$
+c) $3;\ -6;\ 12;\ -24;\ \ldots$
+d) $1;\ 0;\ 1;\ 0;\ \ldots$
+e) Matei se pregătește pentru olimpiadă. În prima săptămână învață $2$ ore, iar în fiecare săptămână care urmează învață cu o jumătate de oră mai mult. Notați cu $t_n$ numărul de ore din săptămâna $n$.
+f) Ioana depune $1000$ de lei la o bancă, cu dobândă simplă de $4\%$ pe an. Notați cu $s_n$ suma de după $n$ ani.
+g) Aceeași sumă este depusă cu dobândă compusă de $4\%$ pe an. Notați cu $c_n$ suma de după $n$ ani.
+-
+Găsiți o relație de recurență pentru fiecare șir.
+a) Din bețe de chibrit se construiesc triunghiuri așezate în linie, fiecare având o latură comună cu cel dinaintea lui. Pentru $1$ triunghi sunt necesare $3$ bețe, pentru $2$ triunghiuri $5$ bețe, pentru $3$ triunghiuri $7$ bețe. Notați cu $x_n$ numărul de bețe pentru $n$ triunghiuri. Scrieți relația de recurență și termenul general. Câte bețe sunt necesare pentru $50$ de triunghiuri?
+b) $2;\ 5;\ 11;\ 23;\ 47;\ \ldots$ (o relație de forma $x_{n+1}=a\cdot x_n+b$).
+c) $1;\ 1;\ 2;\ 3;\ 5;\ 8;\ 13;\ \ldots$ (fiecare termen, începând cu al treilea, se obține din cei doi dinaintea lui).
+-
+Același șir, definit în trei moduri. Fie $x_n$ suma primelor $n$ numere naturale impare.
+a) Calculați $x_1$, $x_2$, $x_3$, $x_4$ și $x_5$.
+b) Arătați că $x_{n+1}=x_n+2n+1$, pentru orice $n\ge 1$.
+c) Intuiți formula termenului general și demonstrați-o prin inducție matematică.
+B. Progresii aritmetice
+-
+Într-un program de fitness, Radu face $3000$ de pași în prima zi, $3500$ în a doua, $4000$ în a treia și așa mai departe.
+a) Explicați de ce numerele de pași formează o progresie aritmetică. Precizați rația.
+b) Scrieți termenul general.
+c) În ce zi face Radu $10\,000$ de pași?
+d) Câți pași face, în total, în primele $15$ zile?
+-
+Într-o progresie aritmetică, $a_3=7$ și $a_{10}=28$.
+a) Aflați $a_1$, rația și termenul general.
+b) Calculați $a_{25}$ și $S_{20}$.
+c) Este $2026$ termen al progresiei? Dar $2027$? Justificați.
+-
+Aflați numărul real $x$ pentru care numerele $x+1;\ 3x-2;\ x^2+1$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice. Pentru fiecare valoare găsită, scrieți numerele și rația.
+-
+Condiția ca $n$ numere să fie în progresie aritmetică.
+a) Arătați că, pentru orice număr real $a$, numerele $(a+1)^2;\ a^2+1;\ (a-1)^2$ sunt, în această ordine, în progresie aritmetică. Precizați rația.
+b) Determinați numărul real $x$ pentru care numerele $x-1;\ x+1;\ x^2+1;\ 3x+1$ sunt, în această ordine, în progresie aritmetică.
+-
+Un amfiteatru are $18$ locuri în primul rând, iar fiecare rând următor are cu $3$ locuri mai mult decât rândul din fața lui. În total, amfiteatrul are $585$ de locuri. Câte rânduri are? Câte locuri are ultimul rând?
+-
+Într-o campanie de plantare, o echipă de voluntari plantează $40$ de copaci în prima zi, iar în fiecare zi care urmează plantează cu $5$ copaci mai mult decât în ziua precedentă.
+a) Câți copaci plantează în ziua a $10$-a?
+b) Câți copaci plantează, în total, în primele $10$ zile?
+c) Dacă echipa ar planta în fiecare zi cu $8$ copaci mai mult decât în ziua precedentă (tot cu $40$ în prima zi), după câte zile ar ajunge la cel puțin același total?
+d) Echipa vrea să planteze cel puțin $1000$ de copaci în $10$ zile, începând tot cu $40$ în prima zi. Cu cel puțin câți copaci trebuie să crească, de la o zi la alta, numărul copacilor plantați (același număr natural în fiecare zi)?
+C. Progresii geometrice
+-
+Într-o progresie geometrică, $b_2=12$ și $b_5=96$.
+a) Aflați $b_1$, rația și termenul general.
+b) Calculați $b_8$ și $S_8$.
+c) Este $3072$ termen al progresiei? Dacă da, aflați-i rangul.
+-
+Determinați progresia geometrică $(b_n)_{n\ge 1}$ pentru care $b_1+b_3=10$ și $b_2+b_4=-20$. Calculați $S_6$. Este progresia monotonă?
+-
+Aflați numărul real $x$ pentru care numerele $x-2;\ x+2;\ 5x-2$ sunt, în această ordine, termeni consecutivi ai unei progresii geometrice. Pentru fiecare valoare găsită, scrieți numerele și rația.
+-
+Condiția ca $n$ numere să fie în progresie geometrică.
+a) Arătați că numerele $2-\sqrt{3};\ 1;\ 2+\sqrt{3}$ sunt, în această ordine, în progresie geometrică. Precizați rația.
+b) Determinați numerele reale $x$ și $y$ pentru care $3;\ x;\ y;\ -24$ sunt, în această ordine, în progresie geometrică.
+c) Determinați numerele reale $x$, $y$ și $z$ pentru care $3;\ x;\ y;\ z;\ 48$ sunt, în această ordine, în progresie geometrică. Găsiți toate posibilitățile.
+-
+Un rezervor se umple cu apă. În prima zi intră în el $400$ de litri, iar în fiecare zi care urmează intră cu $50\%$ mai multă apă decât în ziua precedentă.
+a) Explicați de ce cantitățile zilnice formează o progresie geometrică. Precizați rația.
+b) Câți litri intră în rezervor în ziua a $5$-a?
+c) În ce zi intră în rezervor, pentru prima dată, mai mult de $3000$ de litri?
+D. Suma primilor $n$ termeni. Formula pentru $a^n-b^n$
+-
+Calculați sumele:
+a) $S=2+5+8+\ldots+59$, scriind suma de două ori, o dată în ordine crescătoare și o dată în ordine descrescătoare, și adunând termenii aflați unul sub altul;
+b) $3+7+11+\ldots+99$;
+c) $1+3+3^2+\ldots+3^8$;
+d) $1-2+4-8+\ldots+2^{10}$;
+e) $100+98+96+\ldots+2$.
+-
+Suma primilor $n$ termeni ai unui șir este $S_n$. Aflați termenul general și stabiliți dacă șirul este o progresie aritmetică sau geometrică:
+a) $S_n=3n^2-2n$;
+b) $S_n=2^{n+1}-2$;
+c) $S_n=n^2+1$.
+-
+Câți termeni?
+a) Câți termeni ai progresiei geometrice $3;\ 6;\ 12;\ \ldots$ trebuie adunați, începând cu primul, pentru a obține suma $765$?
+b) Rezolvați ecuația $1+4+7+\ldots+x=117$, în care termenii din membrul stâng sunt termeni consecutivi ai unei progresii aritmetice.
+-
+Formula pentru $a^n-b^n$.
+a) Pornind de la suma $1+q+q^2+\ldots+q^{n-1}$, cu $q=\frac{a}{b}$ ($b\ne 0$, $a\ne b$), deduceți formula $a^n-b^n=(a-b)\left(a^{n-1}+a^{n-2}b+\ldots+b^{n-1}\right)$.
+b) Scrieți ca produs: $x^7-1$ și $32-a^5$.
+c) Calculați $3^7+3^6\cdot 2+3^5\cdot 2^2+\ldots+3\cdot 2^6+2^7$.
+d) Arătați că $7^n-4^n$ se divide cu $3$, pentru orice număr natural nenul $n$.
+e) Arătați că $2^{20}-1$ se divide cu $1023$ și deduceți că se divide cu $11$ și cu $31$.
+f) Arătați că $11^{2026}-1$ se divide cu $120$.
+-
+Rezolvați ecuațiile:
+a) $1+3+3^2+\ldots+3^x=364$, unde $x$ este număr natural;
+b) $1+x+x^2+x^3=0$, unde $x$ este număr real.
+E. Progresii aritmetice și progresii geometrice împreună
+-
+Mai jos sunt primele patru valori din trei serii de date. Pentru fiecare serie, stabiliți dacă valorile sunt termenii unei progresii aritmetice, ai unei progresii geometrice sau niciuna. Pentru progresii, precizați rația, scrieți termenul general și calculați a șasea valoare.
+a) Consumul lunar de apă al unei familii, în $\text{m}^3$: $12;\ 11{,}4;\ 10{,}8;\ 10{,}2$.
+b) Numărul de păsări dintr-o colonie, numărate în fiecare primăvară: $3125;\ 3750;\ 4500;\ 5400$.
+c) Distanța alergată de un sportiv în primele zile de antrenament, în km: $5;\ 6;\ 8;\ 11$.
+-
+Sume în care apar ambele tipuri de progresii.
+a) Calculați $(2+1)+(4+3)+(8+5)+\ldots+\left(2^{10}+19\right)$.
+b) Fie $c_n=(2n-1)+3^{n-1}$, $n\ge 1$. Calculați $c_1+c_2+\ldots+c_n$.
+-
+Trei numere sunt în progresie aritmetică, iar suma lor este $18$. Dacă adunăm $1$ la primul număr, $2$ la al doilea și $7$ la al treilea, obținem, în această ordine, trei numere în progresie geometrică. Aflați numerele. Găsiți toate posibilitățile.
+-
+O progresie aritmetică $(a_n)_{n\ge 1}$ și o progresie geometrică $(b_n)_{n\ge 1}$ au $a_1=b_1=2$ și $a_2=b_2$. Al treilea termen al progresiei geometrice este cu $8$ mai mare decât al treilea termen al progresiei aritmetice. Determinați cele două progresii.
+-
+Progresia aritmetică $(a_n)_{n\ge 1}$ are rația $r\ne 0$, iar $a_1;\ a_3;\ a_9$ sunt, în această ordine, termeni consecutivi ai unei progresii geometrice.
+a) Arătați că $r=a_1$.
+b) Aflați rația progresiei geometrice.
+c) Calculați $\frac{a_1+a_3+a_9}{a_2+a_4+a_{10}}$.
+-
+Trei numere sunt în progresie geometrică. Dacă mărim al doilea număr cu $8$, obținem trei numere în progresie aritmetică. Dacă, apoi, mărim al treilea număr cu $64$, obținem din nou trei numere în progresie geometrică. Aflați numerele.
+-
+Progresie aritmetică și geometrică în același timp.
+a) Numerele reale nenule $a;\ b;\ c$ sunt, în această ordine, atât în progresie aritmetică, cât și în progresie geometrică. Arătați că $a=b=c$.
+b) Deduceți că un șir care este în același timp progresie aritmetică și progresie geometrică este constant.
+-
+Fie $(a_n)_{n\ge 1}$ o progresie aritmetică cu rația $r$ și $b_n=2^{a_n}$, $n\ge 1$.
+a) Arătați că $(b_n)_{n\ge 1}$ este o progresie geometrică și aflați-i rația.
+b) Pentru $a_n=3n-1$, calculați $b_1$, rația progresiei $(b_n)$ și produsul $b_1\cdot b_2\cdot\ldots\cdot b_{10}$, scris ca putere a lui $2$.
+-
+Șiruri recurente care se reduc la progresii.
+a) Șirul $(x_n)_{n\ge 1}$ are $x_1=5$ și $x_{n+1}=3x_n-2$, pentru $n\ge 1$. Calculați $x_2$, $x_3$, $x_4$. Arătați că șirul $y_n=x_n-1$ este o progresie geometrică, apoi aflați $x_n$ și suma $x_1+x_2+\ldots+x_n$.
+b) Șirul $(x_n)_{n\ge 1}$ are $x_1=1$ și $x_{n+1}=x_n+2^n$, pentru $n\ge 1$. Scriind relația pentru $n=1;\ 2;\ \ldots;\ n-1$ și adunând, aflați termenul general.
+F. Modelarea unor situații reale
+-
+Alegerea modelului. Pentru fiecare situație, stabiliți dacă se potrivește o progresie aritmetică, o progresie geometrică sau niciuna. Justificați și, pentru progresii, scrieți valoarea după $n$ ani (sau luni).
+a) O mașină de spălat care a costat $2500$ de lei pierde în fiecare an $250$ de lei din valoare.
+b) Un telefon care a costat $3000$ de lei pierde în fiecare an $20\%$ din valoarea pe care o are la începutul anului.
+c) Un abonament costă $40$ de lei pe lună, la care se adaugă o taxă de activare de $25$ de lei, plătită o singură dată. Ne interesează costul total după $n$ luni.
+d) Un utilaj pierde $10\%$ din valoarea inițială în primul an, $20\%$ în al doilea, $30\%$ în al treilea.
+e) După câți ani valoarea telefonului de la b) scade sub $1000$ de lei?
+-
+Două canale online au acum $1000$, respectiv $6400$ de abonați. Se estimează că numărul abonaților primului canal se dublează în fiecare lună, iar numărul abonaților celui de-al doilea crește cu $50\%$ în fiecare lună.
+a) Scrieți numărul abonaților fiecărui canal după $n$ luni.
+b) După câte luni primul canal are, pentru prima dată, mai mulți abonați decât al doilea?
+c) Credeți că estimarea rămâne valabilă și după $2$ ani? Argumentați.
+-
+Într-o școală cu $600$ de elevi, în prima zi a unei epidemii de gripă sunt $2$ elevi bolnavi. În modelul nostru, fiecare elev care se îmbolnăvește într-o zi îmbolnăvește, în medie, $3$ colegi noi în ziua următoare.
+a) Câte cazuri noi apar în ziua a $5$-a? Câte cazuri sunt, în total, în primele $5$ zile?
+b) Prin aerisire și purtarea măștii, fiecare elev bolnav îmbolnăvește, în medie, doar $2$ colegi. Câte cazuri sunt, în total, în primele $5$ zile? Câte îmbolnăviri se evită?
+c) În prima variantă, după câte zile numărul total de cazuri ar depăși numărul elevilor din școală? Ce arată acest lucru despre limitele modelului?
+-
+Într-un vas sunt $10$ litri de soluție de sare cu concentrația de $40\%$. Se scoate $1$ litru de soluție și se înlocuiește cu $1$ litru de apă distilată, apoi operația se repetă.
+a) Arătați că, după fiecare operație, concentrația se înmulțește cu $0{,}9$. Calculați concentrația după $1$, $2$ și $3$ operații.
+b) Scrieți concentrația după $n$ operații.
+c) Știind că ${0{,}9}^6\approx 0{,}53$ și ${0{,}9}^7\approx 0{,}48$, aflați după câte operații concentrația scade, pentru prima dată, sub $20\%$.
+-
+Pe un lac, suprafața acoperită de nuferi se dublează în fiecare zi. În ziua a $30$-a, lacul este acoperit complet.
+a) În ce zi era acoperită jumătate din lac? Dar un sfert?
+b) Ce parte din lac era acoperită în ziua a $25$-a?
+c) Un elev spune: „Lacul era acoperit pe jumătate în ziua a $15$-a.” Explicați greșeala de raționament.
+-
+Pentru o alee se folosesc pavele așezate pe $30$ de rânduri. Primul rând are $20$ de pavele, iar fiecare rând următor are cu $2$ pavele mai mult decât cel dinaintea lui.
+a) Câte pavele sunt necesare pentru alee?
+b) Pavelele se vând pe paleți de câte $100$ de bucăți. Constructorul cumpără cu $5\%$ mai multe pavele decât sunt necesare, pentru cele care se sparg la tăiere. Câți paleți trebuie cumpărați?
+-
+Un elev petrece $240$ de minute pe zi pe telefon. Își propune să reducă acest timp: în fiecare săptămână, timpul zilnic să fie cu $15$ minute mai mic decât în săptămâna precedentă.
+a) Cât timp pe zi petrece pe telefon în săptămâna a $5$-a?
+b) Obiectivul lui este cel mult $2$ ore pe zi. În ce săptămână atinge obiectivul?
+c) Ar vrea să atingă obiectivul în săptămâna a $6$-a. Cu cel puțin câte minute trebuie să scadă timpul zilnic de la o săptămână la alta?
+G. Analiza erorilor
+-
+Fiecare dintre afirmațiile de mai jos conține o greșeală. Găsiți greșeala și scrieți varianta corectă.
+a) „Progresia geometrică $2;\ 6;\ 18;\ \ldots$ are rația $4$, deci $b_n=2+4(n-1)$.”
+b) „$1+2+2^2+\ldots+2^{10}=2^{10}-1$.”
+c) „Numerele $x;\ 3x;\ 9x$ sunt în progresie geometrică pentru orice număr real $x$, pentru că $(3x)^2=x\cdot 9x$.”
+d) „Progresia aritmetică are $a_1=2$ și $r=3$, deci $a_{10}=2+10\cdot 3=32$.”
+e) „Dacă prețul unui produs crește cu $10\%$, apoi scade cu $10\%$, produsul ajunge din nou la prețul inițial.”
+Pentru cei care vor mai mult
+-
+Numerele naturale impare se grupează astfel: $(1);\ (3;\ 5);\ (7;\ 9;\ 11);\ (13;\ 15;\ 17;\ 19);\ \ldots$ Grupa a $n$-a conține $n$ numere.
+a) Arătați că primul număr din grupa a $n$-a este $n^2-n+1$.
+b) Arătați că suma numerelor din grupa a $n$-a este $n^3$.
+c) Deduceți că $1^3+2^3+\ldots+n^3=\left(\frac{n(n+1)}{2}\right)^2$.
+-
+Fie $S_n=1+2\cdot 2+3\cdot 2^2+\ldots+n\cdot 2^{n-1}$. Coeficienții $1;\ 2;\ 3;\ \ldots$ formează o progresie aritmetică, iar puterile lui $2$, o progresie geometrică. Calculând $2S_n-S_n$, arătați că $S_n=(n-1)\cdot 2^n+1$.
+-
+O minge este lăsată să cadă de la înălțimea de $10$ m. După fiecare atingere a solului, ea urcă până la $\frac{3}{5}$ din înălțimea de la care a căzut.
+a) Până la ce înălțime urcă mingea după a treia atingere a solului?
+b) Ce distanță a parcurs mingea (în coborâre și în urcare) până atinge solul a cincea oară?
+c) Arătați că, oricât de mult ar sări mingea, distanța totală parcursă este mai mică de $40$ m.
+Lista de verificare (autoevaluare)
+Bifați după ce rezolvați fișa. La rândurile cu „Încă nu”, reluați exercițiile indicate.
+Pot să…
+Exerciții
+Da
+Încă nu
+scriu termenul general al unui șir dat descriptiv sau prin primii termeni
+2, 21
+găsesc o relație de recurență și demonstrez prin inducție o formulă intuită
+3, 4, 29
+recunosc o progresie aritmetică sau geometrică și îi aflu rația
+5, 15, 21, 30
+determin o progresie din două informații
+6, 11, 12
+verific dacă trei sau mai multe numere sunt în progresie
+7, 8, 13, 14
+calculez suma primilor $n$ termeni și aflu numărul de termeni
+9, 16, 17, 18
+folosesc formula pentru $a^n-b^n$ în calcule și la divizibilitate
+19, 20
+rezolv probleme cu o progresie aritmetică și una geometrică
+22–28
+aleg modelul potrivit pentru o situație reală și iau o decizie
+10, 30–36
+găsesc și explic o greșeală de raționament
+34 c, 37
+
+--- EN ---
+
+The worksheet reviews the chapter on sequences and progressions: ways of defining a sequence, arithmetic and geometric progressions side by side, the sum of the first n terms and the formula for aⁿ − bⁿ. Then come 40 problems, many with both progressions together, real-life models, error analysis and a self-assessment checklist.
+
+Q: How can I tell whether a real situation is modelled by an arithmetic or a geometric progression?
+A: Look at how the quantity changes from one step to the next. If the same amount is always added or taken away, for example 250 lei a year, it is an arithmetic progression. If it is always multiplied by the same factor, for example a 20% drop of the current value, that is multiplying by 0.8, it is a geometric progression.
+Q: How do I solve a problem in which an arithmetic and a geometric progression appear together?
+A: Write one condition for each progression: 2b = a + c for three numbers in arithmetic progression and b² = a·c for three numbers in geometric progression. Choose convenient unknowns, for example x − r, x, x + r, and solve the system you get. At the end, check that no term of the geometric progression is 0.
+Q: Why must I check all the ratios, not only the first two, to say that numbers form a progression?
+A: For n ≥ 3 numbers, the condition is that all the differences (or all the ratios) between neighbouring terms are equal. A value of the unknown found from the first three terms may fail the condition for the last ones. For example, with four numbers you often get two values, of which only one is valid.
+
+By the end of this worksheet you will be able to:
+- define a sequence in different ways (in words, by the formula of the general term, by a recurrence relation) and switch from one way to another;
+- recognise an arithmetic or a geometric progression, find its common difference or common ratio and compute terms of a given rank;
+- determine a progression from two pieces of information and check whether three or more numbers form a progression;
+- compute the sum of the first $n$ terms and use the formula for $a^n-b^n$, also for divisibility;
+- solve problems in which an arithmetic and a geometric progression appear together;
+- choose the right model (growth by the same amount or by the same factor) for a real situation and make a reasoned decision.
+Theory in brief
+Sequences
+A sequence of real numbers $(a_n)_{n\ge 1}$ assigns to each non-zero natural number $n$ a real number $a_n$, called the term of rank $n$. A sequence can be defined:
+- in words, by a property of its terms (for example, $a_n$ is the $n$-th prime number);
+- by the formula of the general term (for example, $a_n=n^2+1$);
+- by a recurrence relation: the first term (or the first terms) is given, together with a relation that expresses a term through the terms before it (for example, $x_1=1$, $x_{n+1}=2x_n+1$).
+A formula guessed from the first terms of a recursive sequence is proved by mathematical induction.
+If $S_n=a_1+a_2+\ldots+a_n$, then $a_1=S_1$ and $a_n=S_n-S_{n-1}$, for $n\ge 2$.
+Arithmetic and geometric progressions
+Arithmetic progression
+Geometric progression
+Definition
+$a_{n+1}=a_n+r$ (you add the common difference)
+$b_{n+1}=b_n\cdot q$, non-zero terms (you multiply by the common ratio)
+General term
+$a_n=a_1+(n-1)r$; $a_n=a_k+(n-k)r$
+$b_n=b_1\cdot q^{n-1}$; $b_n=b_k\cdot q^{n-k}$
+Three consecutive terms
+$2a_n=a_{n-1}+a_{n+1}$
+$b_n^2=b_{n-1}\cdot b_{n+1}$
+$n\ge 3$ numbers $x_1;\ \ldots;\ x_n$, in this order
+$x_2-x_1=x_3-x_2=\ldots=x_n-x_{n-1}$
+$\frac{x_2}{x_1}=\frac{x_3}{x_2}=\ldots=\frac{x_n}{x_{n-1}}$
+Sum of the first $n$ terms
+$S_n=\frac{(a_1+a_n)\cdot n}{2}$
+$S_n=b_1\cdot\frac{q^n-1}{q-1}$ ($q\ne 1$); $S_n=nb_1$ ($q=1$)
+Monotonicity
+$r>0$: strictly increasing; $r<0$: strictly decreasing; $r=0$: constant
+$b_1>0$: $q>1$ strictly increasing, $0<q<1$ strictly decreasing ($b_1<0$: the other way round); $q=1$: constant; $q<0$: not monotonic
+Type of growth
+linear: the same amount added at each step
+exponential: the same factor at each step
+The formula for $a^n-b^n$
+From the sum of the geometric progression $1;\ q;\ \ldots;\ q^{n-1}$ we get $q^n-1=(q-1)\left(1+q+\ldots+q^{n-1}\right)$. Setting $q=\frac{a}{b}$ and multiplying by $b^n$, we obtain, for every $n\ge 2$,
+$$a^n-b^n=(a-b)\left(a^{n-1}+a^{n-2}b+\ldots+ab^{n-2}+b^{n-1}\right).$$
+If $a$ and $b$ are integers, then $a^n-b^n$ is divisible by $a-b$.
+Remember
+- The difference of two consecutive terms is constant: arithmetic progression. The ratio of two consecutive terms is constant: geometric progression. Check it for all the terms, not only for the first two.
+- An increase by $p\%$ means multiplying by $1+\frac{p}{100}$. A decrease by $p\%$ means multiplying by $1-\frac{p}{100}$.
+- Three numbers in arithmetic progression are conveniently written $x-r;\ x;\ x+r$, and three numbers in geometric progression $\frac{x}{q};\ x;\ xq$.
+- In a geometric progression, a value of the unknown that makes a term equal to $0$ is not valid.
+Example: progressions together
+We find the real numbers $x$ and $y$ for which the numbers $3;\ x;\ y$ are in arithmetic progression and the numbers $x;\ y;\ 25$ are in geometric progression.
+From the first condition, $2x=3+y$, so $y=2x-3$. From the second, $y^2=25x$, so $(2x-3)^2=25x$, that is $4x^2-37x+9=0$. We have $\Delta=1369-144=1225=35^2$, so $x=9$ or $x=\frac{1}{4}$.
+For $x=9$: $y=15$; the numbers $3;\ 9;\ 15$ (common difference $6$) and $9;\ 15;\ 25$ (common ratio $\frac{5}{3}$).
+For $x=\frac{1}{4}$: $y=-\frac{5}{2}$; the numbers $3;\ \frac{1}{4};\ -\frac{5}{2}$ (common difference $-\frac{11}{4}$) and $\frac{1}{4};\ -\frac{5}{2};\ 25$ (common ratio $-10$). No term of the geometric progression is $0$, so both pairs are valid.
+Exercises
+A. Sequences. Ways of defining a sequence
+-
+Consider the sequence $(a_n)_{n\ge 1}$, $a_n=n^2-5n+8$.
+a) Compute $a_1$, $a_2$, $a_3$, $a_4$ and $a_5$.
+b) Find the ranks of the terms equal to $4$.
+c) Is the number $50$ a term of the sequence? Justify your answer.
+-
+Write a formula for the general term, $n\ge 1$:
+a) $5;\ 9;\ 13;\ 17;\ \ldots$
+b) $2;\ 6;\ 12;\ 20;\ 30;\ \ldots$
+c) $3;\ -6;\ 12;\ -24;\ \ldots$
+d) $1;\ 0;\ 1;\ 0;\ \ldots$
+e) Matei is preparing for the olympiad. In the first week he studies for $2$ hours, and in each following week he studies half an hour more. Let $t_n$ be the number of hours in week $n$.
+f) Ioana deposits $1000$ lei in a bank, at a simple interest of $4\%$ per year. Let $s_n$ be the amount after $n$ years.
+g) The same amount is deposited at a compound interest of $4\%$ per year. Let $c_n$ be the amount after $n$ years.
+-
+Find a recurrence relation for each sequence.
+a) Triangles are built in a row out of matchsticks, each sharing a side with the one before it. $1$ triangle needs $3$ matchsticks, $2$ triangles need $5$ matchsticks, $3$ triangles need $7$ matchsticks. Let $x_n$ be the number of matchsticks for $n$ triangles. Write the recurrence relation and the general term. How many matchsticks are needed for $50$ triangles?
+b) $2;\ 5;\ 11;\ 23;\ 47;\ \ldots$ (a relation of the form $x_{n+1}=a\cdot x_n+b$).
+c) $1;\ 1;\ 2;\ 3;\ 5;\ 8;\ 13;\ \ldots$ (each term, from the third one on, is obtained from the two terms before it).
+-
+The same sequence, defined in three ways. Let $x_n$ be the sum of the first $n$ odd natural numbers.
+a) Compute $x_1$, $x_2$, $x_3$, $x_4$ and $x_5$.
+b) Show that $x_{n+1}=x_n+2n+1$, for every $n\ge 1$.
+c) Guess the formula of the general term and prove it by mathematical induction.
+B. Arithmetic progressions
+-
+In a fitness programme, Radu walks $3000$ steps on the first day, $3500$ on the second, $4000$ on the third, and so on.
+a) Explain why the numbers of steps form an arithmetic progression. State the common difference.
+b) Write the general term.
+c) On which day does Radu walk $10\,000$ steps?
+d) How many steps does he walk in total in the first $15$ days?
+-
+In an arithmetic progression, $a_3=7$ and $a_{10}=28$.
+a) Find $a_1$, the common difference and the general term.
+b) Compute $a_{25}$ and $S_{20}$.
+c) Is $2026$ a term of the progression? What about $2027$? Justify your answer.
+-
+Find the real number $x$ for which the numbers $x+1;\ 3x-2;\ x^2+1$ are, in this order, consecutive terms of an arithmetic progression. For each value found, write the numbers and the common difference.
+-
+The condition for $n$ numbers to be in arithmetic progression.
+a) Show that, for every real number $a$, the numbers $(a+1)^2;\ a^2+1;\ (a-1)^2$ are, in this order, in arithmetic progression. State the common difference.
+b) Find the real number $x$ for which the numbers $x-1;\ x+1;\ x^2+1;\ 3x+1$ are, in this order, in arithmetic progression.
+-
+A lecture hall has $18$ seats in the first row, and each following row has $3$ seats more than the row in front of it. In total, the hall has $585$ seats. How many rows does it have? How many seats are there in the last row?
+-
+In a tree-planting campaign, a team of volunteers plants $40$ trees on the first day, and on each following day it plants $5$ trees more than on the day before.
+a) How many trees does the team plant on day $10$?
+b) How many trees does it plant in total in the first $10$ days?
+c) If the team planted $8$ trees more each day than on the day before (still $40$ on the first day), after how many days would it reach at least the same total?
+d) The team wants to plant at least $1000$ trees in $10$ days, still starting with $40$ on the first day. By at least how many trees must the daily number grow from one day to the next (the same natural number every day)?
+C. Geometric progressions
+-
+In a geometric progression, $b_2=12$ and $b_5=96$.
+a) Find $b_1$, the common ratio and the general term.
+b) Compute $b_8$ and $S_8$.
+c) Is $3072$ a term of the progression? If so, find its rank.
+-
+Find the geometric progression $(b_n)_{n\ge 1}$ for which $b_1+b_3=10$ and $b_2+b_4=-20$. Compute $S_6$. Is the progression monotonic?
+-
+Find the real number $x$ for which the numbers $x-2;\ x+2;\ 5x-2$ are, in this order, consecutive terms of a geometric progression. For each value found, write the numbers and the common ratio.
+-
+The condition for $n$ numbers to be in geometric progression.
+a) Show that the numbers $2-\sqrt{3};\ 1;\ 2+\sqrt{3}$ are, in this order, in geometric progression. State the common ratio.
+b) Find the real numbers $x$ and $y$ for which $3;\ x;\ y;\ -24$ are, in this order, in geometric progression.
+c) Find the real numbers $x$, $y$ and $z$ for which $3;\ x;\ y;\ z;\ 48$ are, in this order, in geometric progression. Find all the possibilities.
+-
+A tank is being filled with water. On the first day $400$ litres flow into it, and on each following day $50\%$ more water flows in than on the day before.
+a) Explain why the daily amounts form a geometric progression. State the common ratio.
+b) How many litres flow into the tank on day $5$?
+c) On which day do more than $3000$ litres flow into the tank for the first time?
+D. The sum of the first $n$ terms. The formula for $a^n-b^n$
+-
+Compute the sums:
+a) $S=2+5+8+\ldots+59$, by writing the sum twice, once in increasing and once in decreasing order, and adding the terms placed one under the other;
+b) $3+7+11+\ldots+99$;
+c) $1+3+3^2+\ldots+3^8$;
+d) $1-2+4-8+\ldots+2^{10}$;
+e) $100+98+96+\ldots+2$.
+-
+The sum of the first $n$ terms of a sequence is $S_n$. Find the general term and decide whether the sequence is an arithmetic or a geometric progression:
+a) $S_n=3n^2-2n$;
+b) $S_n=2^{n+1}-2$;
+c) $S_n=n^2+1$.
+-
+How many terms?
+a) How many terms of the geometric progression $3;\ 6;\ 12;\ \ldots$ must be added, starting with the first one, to get the sum $765$?
+b) Solve the equation $1+4+7+\ldots+x=117$, in which the terms on the left-hand side are consecutive terms of an arithmetic progression.
+-
+The formula for $a^n-b^n$.
+a) Starting from the sum $1+q+q^2+\ldots+q^{n-1}$, with $q=\frac{a}{b}$ ($b\ne 0$, $a\ne b$), derive the formula $a^n-b^n=(a-b)\left(a^{n-1}+a^{n-2}b+\ldots+b^{n-1}\right)$.
+b) Write as a product: $x^7-1$ and $32-a^5$.
+c) Compute $3^7+3^6\cdot 2+3^5\cdot 2^2+\ldots+3\cdot 2^6+2^7$.
+d) Show that $7^n-4^n$ is divisible by $3$, for every non-zero natural number $n$.
+e) Show that $2^{20}-1$ is divisible by $1023$ and deduce that it is divisible by $11$ and by $31$.
+f) Show that $11^{2026}-1$ is divisible by $120$.
+-
+Solve the equations:
+a) $1+3+3^2+\ldots+3^x=364$, where $x$ is a natural number;
+b) $1+x+x^2+x^3=0$, where $x$ is a real number.
+E. Arithmetic and geometric progressions together
+-
+Below are the first four values of three data series. For each series, decide whether the values are terms of an arithmetic progression, of a geometric progression or of neither. For the progressions, state the common difference or ratio, write the general term and compute the sixth value.
+a) A family's monthly water use, in $\text{m}^3$: $12;\ 11{,}4;\ 10{,}8;\ 10{,}2$.
+b) The number of birds in a colony, counted every spring: $3125;\ 3750;\ 4500;\ 5400$.
+c) The distance run by an athlete in the first days of training, in km: $5;\ 6;\ 8;\ 11$.
+-
+Sums in which both kinds of progressions appear.
+a) Compute $(2+1)+(4+3)+(8+5)+\ldots+\left(2^{10}+19\right)$.
+b) Let $c_n=(2n-1)+3^{n-1}$, $n\ge 1$. Compute $c_1+c_2+\ldots+c_n$.
+-
+Three numbers are in arithmetic progression and their sum is $18$. If we add $1$ to the first number, $2$ to the second and $7$ to the third, we get, in this order, three numbers in geometric progression. Find the numbers. Find all the possibilities.
+-
+An arithmetic progression $(a_n)_{n\ge 1}$ and a geometric progression $(b_n)_{n\ge 1}$ have $a_1=b_1=2$ and $a_2=b_2$. The third term of the geometric progression is $8$ more than the third term of the arithmetic progression. Find the two progressions.
+-
+The arithmetic progression $(a_n)_{n\ge 1}$ has the common difference $r\ne 0$, and $a_1;\ a_3;\ a_9$ are, in this order, consecutive terms of a geometric progression.
+a) Show that $r=a_1$.
+b) Find the common ratio of the geometric progression.
+c) Compute $\frac{a_1+a_3+a_9}{a_2+a_4+a_{10}}$.
+-
+Three numbers are in geometric progression. If we increase the second number by $8$, we get three numbers in arithmetic progression. If we then increase the third number by $64$, we again get three numbers in geometric progression. Find the numbers.
+-
+Arithmetic and geometric progression at the same time.
+a) The non-zero real numbers $a;\ b;\ c$ are, in this order, both in arithmetic progression and in geometric progression. Show that $a=b=c$.
+b) Deduce that a sequence which is both an arithmetic and a geometric progression is constant.
+-
+Let $(a_n)_{n\ge 1}$ be an arithmetic progression with common difference $r$, and $b_n=2^{a_n}$, $n\ge 1$.
+a) Show that $(b_n)_{n\ge 1}$ is a geometric progression and find its common ratio.
+b) For $a_n=3n-1$, compute $b_1$, the common ratio of $(b_n)$ and the product $b_1\cdot b_2\cdot\ldots\cdot b_{10}$, written as a power of $2$.
+-
+Recursive sequences that reduce to progressions.
+a) The sequence $(x_n)_{n\ge 1}$ has $x_1=5$ and $x_{n+1}=3x_n-2$, for $n\ge 1$. Compute $x_2$, $x_3$, $x_4$. Show that the sequence $y_n=x_n-1$ is a geometric progression, then find $x_n$ and the sum $x_1+x_2+\ldots+x_n$.
+b) The sequence $(x_n)_{n\ge 1}$ has $x_1=1$ and $x_{n+1}=x_n+2^n$, for $n\ge 1$. By writing the relation for $n=1;\ 2;\ \ldots;\ n-1$ and adding, find the general term.
+F. Modelling real situations
+-
+Choosing the model. For each situation, decide whether an arithmetic progression, a geometric progression or neither fits. Justify your answer and, for the progressions, write the value after $n$ years (or months).
+a) A washing machine that cost $2500$ lei loses $250$ lei of its value every year.
+b) A phone that cost $3000$ lei loses every year $20\%$ of the value it has at the start of the year.
+c) A subscription costs $40$ lei a month, plus an activation fee of $25$ lei, paid only once. We are interested in the total cost after $n$ months.
+d) A machine loses $10\%$ of its initial value in the first year, $20\%$ in the second, $30\%$ in the third.
+e) After how many years does the value of the phone in b) fall below $1000$ lei?
+-
+Two online channels now have $1000$ and $6400$ subscribers. It is estimated that the number of subscribers of the first channel doubles every month, while the number of subscribers of the second grows by $50\%$ every month.
+a) Write the number of subscribers of each channel after $n$ months.
+b) After how many months does the first channel have more subscribers than the second for the first time?
+c) Do you think the estimate still holds after $2$ years? Give reasons.
+-
+In a school with $600$ students, on the first day of a flu outbreak $2$ students are ill. In our model, each student who falls ill on a day infects, on average, $3$ new classmates on the following day.
+a) How many new cases appear on day $5$? How many cases are there in total in the first $5$ days?
+b) Thanks to airing the rooms and wearing masks, each ill student infects, on average, only $2$ classmates. How many cases are there in total in the first $5$ days? How many infections are avoided?
+c) In the first version, after how many days would the total number of cases exceed the number of students in the school? What does this show about the limits of the model?
+-
+A container holds $10$ litres of salt solution with a concentration of $40\%$. $1$ litre of solution is taken out and replaced with $1$ litre of distilled water, then the operation is repeated.
+a) Show that after each operation the concentration is multiplied by $0{,}9$. Compute the concentration after $1$, $2$ and $3$ operations.
+b) Write the concentration after $n$ operations.
+c) Knowing that ${0{,}9}^6\approx 0{,}53$ and ${0{,}9}^7\approx 0{,}48$, find after how many operations the concentration falls below $20\%$ for the first time.
+-
+On a lake, the area covered by water lilies doubles every day. On day $30$, the lake is completely covered.
+a) On which day was half of the lake covered? And a quarter?
+b) What part of the lake was covered on day $25$?
+c) A student says: "The lake was half covered on day $15$." Explain the mistake in the reasoning.
+-
+A path is paved with paving stones laid in $30$ rows. The first row has $20$ paving stones, and each following row has $2$ more than the row before it.
+a) How many paving stones are needed for the path?
+b) The paving stones are sold on pallets of $100$ pieces. The builder buys $5\%$ more paving stones than needed, for those that break when cut. How many pallets must be bought?
+-
+A student spends $240$ minutes a day on the phone. He plans to cut this time: each week, the daily time should be $15$ minutes less than in the previous week.
+a) How much time a day does he spend on the phone in week $5$?
+b) His goal is at most $2$ hours a day. In which week does he reach the goal?
+c) He would like to reach the goal in week $6$. By at least how many minutes must the daily time drop from one week to the next?
+G. Error analysis
+-
+Each of the statements below contains a mistake. Find the mistake and write the correct version.
+a) "The geometric progression $2;\ 6;\ 18;\ \ldots$ has the common ratio $4$, so $b_n=2+4(n-1)$."
+b) "$1+2+2^2+\ldots+2^{10}=2^{10}-1$."
+c) "The numbers $x;\ 3x;\ 9x$ are in geometric progression for every real number $x$, because $(3x)^2=x\cdot 9x$."
+d) "The arithmetic progression has $a_1=2$ and $r=3$, so $a_{10}=2+10\cdot 3=32$."
+e) "If the price of a product goes up by $10\%$ and then down by $10\%$, the product is back at its initial price."
+For those who want more
+-
+The odd natural numbers are grouped like this: $(1);\ (3;\ 5);\ (7;\ 9;\ 11);\ (13;\ 15;\ 17;\ 19);\ \ldots$ Group $n$ contains $n$ numbers.
+a) Show that the first number in group $n$ is $n^2-n+1$.
+b) Show that the sum of the numbers in group $n$ is $n^3$.
+c) Deduce that $1^3+2^3+\ldots+n^3=\left(\frac{n(n+1)}{2}\right)^2$.
+-
+Let $S_n=1+2\cdot 2+3\cdot 2^2+\ldots+n\cdot 2^{n-1}$. The coefficients $1;\ 2;\ 3;\ \ldots$ form an arithmetic progression, and the powers of $2$ a geometric progression. By computing $2S_n-S_n$, show that $S_n=(n-1)\cdot 2^n+1$.
+-
+A ball is dropped from a height of $10$ m. After each bounce on the ground, it rises to $\frac{3}{5}$ of the height it fell from.
+a) How high does the ball rise after the third bounce?
+b) What distance has the ball travelled (down and up) by the time it hits the ground for the fifth time?
+c) Show that, however long the ball keeps bouncing, the total distance travelled is less than $40$ m.
+Checklist (self-assessment)
+Tick the boxes after you solve the worksheet. For the rows marked "Not yet", go back to the exercises listed.
+I can…
+Exercises
+Yes
+Not yet
+write the general term of a sequence given in words or by its first terms
+2, 21
+find a recurrence relation and prove a guessed formula by induction
+3, 4, 29
+recognise an arithmetic or a geometric progression and find its common difference or ratio
+5, 15, 21, 30
+determine a progression from two pieces of information
+6, 11, 12
+check whether three or more numbers are in progression
+7, 8, 13, 14
+compute the sum of the first $n$ terms and find the number of terms
+9, 16, 17, 18
+use the formula for $a^n-b^n$ in calculations and for divisibility
+19, 20
+solve problems with an arithmetic and a geometric progression
+22–28
+choose the right model for a real situation and make a decision
+10, 30–36
+find and explain a mistake in reasoning
+34 c, 37
+
+---
+
 ### Fișă de lucru: progresii geometrice
 - Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-lucru-progresii-geometrice-1042
 - Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-progresii-geometrice-1042
