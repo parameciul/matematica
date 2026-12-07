@@ -27,6 +27,7 @@
     truefalse: 'adevărat/fals',
     grid: 'tabel',
     options: 'variante',
+    complex: 'număr complex',
   };
 
   var titleEl = document.getElementById('results-title');

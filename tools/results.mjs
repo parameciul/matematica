@@ -260,8 +260,8 @@ export function checkItems(items) {
       // N required answers, one box each; every accept entry is one of them.
       if (!Number.isInteger(item.solutions) || item.solutions < 2 || item.solutions > 6) {
         problems.push(`${where}: solutions must be a whole number from 2 to 6`);
-      } else if (!['number', 'list', 'set', 'interval', 'text'].includes(item.kind)) {
-        problems.push(`${where}: solutions only works with kind number, list, set, interval or text`);
+      } else if (!['number', 'list', 'set', 'interval', 'text', 'complex'].includes(item.kind)) {
+        problems.push(`${where}: solutions only works with kind number, list, set, interval, text or complex`);
       } else if (Array.isArray(item.accept) && item.accept.length !== item.solutions) {
         problems.push(`${where}: solutions is ${item.solutions} but accept holds ${item.accept.length} answers (one per solution)`);
       }

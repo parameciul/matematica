@@ -55,58 +55,58 @@
       "show": "$i^2=-1$"
     },
     "3a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$i^{14}=i^2=-1$",
       "accept": [
         "-1; 0"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "3b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$2027=4\\cdot 506+3$, $i^{2027}=-i$",
       "accept": [
         "0; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "3c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$i^{4n+3}=-i$",
       "accept": [
         "0; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "3d": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$i^9+i^{10}=-1+i$",
       "accept": [
         "-1; 1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "3e": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$i^{55}=-i$",
       "accept": [
         "0; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "4a": {
@@ -187,146 +187,146 @@
       }
     },
     "6a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z=2-2i$",
       "accept": [
         "2; -2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "6b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z=\\frac{3-i}{1+i}=1-2i$",
       "accept": [
         "1; -2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "6c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z=\\frac{-2+3i}{i}=3+2i$",
       "accept": [
         "3; 2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "7a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$2+3i$",
       "accept": [
         "2; 3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "7b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$11+10i$",
       "accept": [
         "11; 10"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "7c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$-3-4i$",
       "accept": [
         "-3; -4"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "7d": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$(1+i)^3=2i(1+i)=-2+2i$",
       "accept": [
         "-2; 2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "7e": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$2+i$",
       "accept": [
         "2; 1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "7f": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$1-i$",
       "accept": [
         "1; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "7g": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$5$",
       "accept": [
         "5; 0"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "7h": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$i+(-i)=0$",
       "accept": [
         "0; 0"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "8a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$3+4i$",
       "accept": [
         "3; 4"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "8b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$-1-5i$",
       "accept": [
         "-1; -5"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "8c": {
@@ -388,29 +388,29 @@
       "show": "$\\overline{z^2+\\overline{z}^2}=\\overline{z}^2+z^2$"
     },
     "11a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$3a-bi=6-i$: $z=2+i$",
       "accept": [
         "2; 1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "11b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$b=4$, $\\sqrt{a^2+16}=8-a$: $z=3+4i$",
       "accept": [
         "3; 4"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "11c": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$b=2$, $a=\\pm 3$: $z\\in\\{3+2i,\\,-3+2i\\}$",
       "accept": [
@@ -418,12 +418,12 @@
         "-3; 2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "11d": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 4,
       "show": "$0$, $1$, $-\\frac{1}{2}\\pm\\frac{\\sqrt{3}}{2}i$",
       "accept": [
@@ -433,8 +433,8 @@
         "-1/2; -√3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "12a": {
@@ -506,14 +506,14 @@
       "show": "$A(1,2)$, $B(4,3)$, $C(2,-1)$"
     },
     "14b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_S=5+5i$; $OASB$ este paralelogram",
       "accept": [
         "5; 5"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "14c": {
@@ -539,14 +539,14 @@
       }
     },
     "14e": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_D=z_A+z_C-z_B=-1-2i$",
       "accept": [
         "-1; -2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "15a": {
@@ -591,7 +591,7 @@
       "show": "semiplanul închis $x\\ge\\frac{3}{2}$"
     },
     "19a": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$\\pm 3i$",
       "accept": [
@@ -599,12 +599,12 @@
         "0; -3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "19b": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$2\\pm 3i$",
       "accept": [
@@ -612,12 +612,12 @@
         "2; -3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "19c": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$-\\frac{1}{2}\\pm\\frac{\\sqrt{3}}{2}i$",
       "accept": [
@@ -625,12 +625,12 @@
         "-1/2; -√3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "19d": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$\\frac{1}{2}\\pm\\frac{3}{2}i$",
       "accept": [
@@ -638,12 +638,12 @@
         "1/2; -3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "19e": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$\\sqrt{2}\\pm i$",
       "accept": [
@@ -651,12 +651,12 @@
         "√2; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "20a": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$1-i$, $-1+i$",
       "accept": [
@@ -664,12 +664,12 @@
         "-1; 1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "20b": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$\\pm(2+i)$",
       "accept": [
@@ -677,12 +677,12 @@
         "-2; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "20c": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$\\pm(2+3i)$",
       "accept": [
@@ -690,12 +690,12 @@
         "-2; -3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "21a": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 4,
       "show": "$\\pm i$, $\\pm 2i$",
       "accept": [
@@ -705,12 +705,12 @@
         "0; -2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "21b": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 4,
       "show": "$\\pm 2$, $\\pm i$",
       "accept": [
@@ -720,12 +720,12 @@
         "0; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "21c": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 4,
       "show": "$\\pm 1$, $\\pm i\\sqrt{3}$",
       "accept": [
@@ -735,12 +735,12 @@
         "0; -√3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "21d": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 4,
       "show": "$\\pm\\frac{1}{2}\\pm\\frac{\\sqrt{3}}{2}i$",
       "accept": [
@@ -750,8 +750,8 @@
         "-1/2; √3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "22a": {
@@ -905,47 +905,47 @@
       }
     },
     "26a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$-2+2i\\sqrt{3}$",
       "accept": [
         "-2; 2√3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "26b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$-1-i$",
       "accept": [
         "-1; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "26c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$3\\sqrt{3}-3i$",
       "accept": [
         "3√3; -3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "26d": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$-5i$",
       "accept": [
         "0; -5"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "27a": {
@@ -993,36 +993,36 @@
       }
     },
     "28a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$12\\left(\\cos\\frac{7\\pi}{6}+i\\sin\\frac{7\\pi}{6}\\right)=-6\\sqrt{3}-6i$",
       "accept": [
         "-6√3; -6"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "28b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$3\\left(\\cos\\frac{\\pi}{2}+i\\sin\\frac{\\pi}{2}\\right)=3i$",
       "accept": [
         "0; 3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "28c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$\\frac{1}{3}\\left(\\cos\\frac{3\\pi}{2}+i\\sin\\frac{3\\pi}{2}\\right)=-\\frac{1}{3}i$",
       "accept": [
         "0; -1/3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "29a": {
@@ -1037,14 +1037,14 @@
       }
     },
     "29b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$\\frac{1-\\sqrt{3}}{2}+\\frac{1+\\sqrt{3}}{2}i=\\sqrt{2}\\left(\\cos\\frac{7\\pi}{12}+i\\sin\\frac{7\\pi}{12}\\right)$",
       "accept": [
         "(1-√3)/2; (1+√3)/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "29c": {
@@ -1059,25 +1059,25 @@
       }
     },
     "30a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_B=i(3+i)=-1+3i$",
       "accept": [
         "-1; 3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "30b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_C=z_A+z_B=2+4i$",
       "accept": [
         "2; 4"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "30c": {
@@ -1086,102 +1086,102 @@
       "show": "rotația de centru $O$ și unghi $\\frac{\\pi}{6}$, urmată de omotetia de centru $O$ și raport $2$"
     },
     "30d": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_Q=-\\sqrt{3}+i$; $OP=OQ=PQ=2$",
       "accept": [
         "-√3; 1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "31a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$64i$",
       "accept": [
         "0; 64"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "31b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$i$",
       "accept": [
         "0; 1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "31c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$\\cos\\pi+i\\sin\\pi=-1$",
       "accept": [
         "-1; 0"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "32a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$-64$",
       "accept": [
         "-64; 0"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "32b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$64$",
       "accept": [
         "64; 0"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "32c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$-512i$",
       "accept": [
         "0; -512"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "32d": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4}=-\\frac{\\sqrt{2}}{2}+\\frac{\\sqrt{2}}{2}i$",
       "accept": [
         "-√2/2; √2/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "33a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$(2i)^5=32i$",
       "accept": [
         "0; 32"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "33b": {
@@ -1244,7 +1244,7 @@
       "show": "Nu: ar trebui $n=\\frac{3}{2}+3k$, care nu este natural"
     },
     "35a": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 2,
       "show": "$1+i\\sqrt{3}$, $-1-i\\sqrt{3}$",
       "accept": [
@@ -1252,12 +1252,12 @@
         "-1; -√3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "35b": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 4,
       "show": "$\\sqrt{3}+i$, $-1+i\\sqrt{3}$, $-\\sqrt{3}-i$, $1-i\\sqrt{3}$",
       "accept": [
@@ -1267,8 +1267,8 @@
         "1; -√3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "35c": {
@@ -1283,7 +1283,7 @@
       }
     },
     "35d": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 6,
       "show": "$\\pm\\sqrt{3}\\pm i$, $\\pm 2i$",
       "accept": [
@@ -1295,12 +1295,12 @@
         "√3; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "36a": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 3,
       "show": "$\\frac{3}{2}\\pm\\frac{3\\sqrt{3}}{2}i$, $-3$: triunghi echilateral",
       "accept": [
@@ -1309,12 +1309,12 @@
         "3/2; -3√3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "36b": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 4,
       "show": "$\\pm\\sqrt{2}\\pm i\\sqrt{2}$: pătrat",
       "accept": [
@@ -1324,12 +1324,12 @@
         "√2; -√2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "36c": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 6,
       "show": "$\\pm 1$, $\\pm\\frac{1}{2}\\pm\\frac{\\sqrt{3}}{2}i$: hexagon regulat",
       "accept": [
@@ -1341,8 +1341,8 @@
         "1/2; -√3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "36d": {
@@ -1357,7 +1357,7 @@
       }
     },
     "37a": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 3,
       "show": "$1$, $-\\frac{1}{2}\\pm\\frac{\\sqrt{3}}{2}i$",
       "accept": [
@@ -1366,12 +1366,12 @@
         "-1/2; -√3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "37b": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 6,
       "show": "$2$, $-1\\pm i\\sqrt{3}$, $-1$, $\\frac{1}{2}\\pm\\frac{\\sqrt{3}}{2}i$",
       "accept": [
@@ -1383,12 +1383,12 @@
         "1/2; -√3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "37c": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 3,
       "show": "$3$, $\\pm i\\sqrt{3}$; translația cu vectorul de afix $1$",
       "accept": [
@@ -1397,8 +1397,8 @@
         "0; -√3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "38a": {
@@ -1413,25 +1413,25 @@
       }
     },
     "38b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$1-i^2=2$: $\\frac{1}{2}+\\frac{3}{2}i$",
       "accept": [
         "1/2; 3/2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "38c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$(1+i)^2=1+2i+i^2=2i$",
       "accept": [
         "0; 2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "38d": {
@@ -1446,7 +1446,7 @@
       }
     },
     "38e": {
-      "kind": "list",
+      "kind": "complex",
       "solutions": 4,
       "show": "$\\pm 2$, $\\pm 2i$",
       "accept": [
@@ -1456,8 +1456,8 @@
         "0; -2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "41a": {

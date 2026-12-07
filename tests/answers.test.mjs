@@ -204,3 +204,45 @@ test('without solutions a list still accepts either listed order', async () => {
   const item = { kind: 'list', accept: ['5; 9; 13', '13; 9; 5'] };
   assert.equal(await Answers.verify(item, '5; 9; 13'), true);
 });
+
+test('complex: the algebraic form and the older "real; imaginary" form', async () => {
+  const minusOne = { kind: 'complex', accept: ['-1; 0'] };
+  for (const ok of ['-1', '-1+0i', '-1; 0', 'z = -1', '−1', 'i^2', 'i^14']) {
+    assert.equal(await Answers.verify(minusOne, ok), true, ok);
+  }
+  for (const bad of ['1', '-i', '0; -1', '-1; 0; 0', 'abc', 'pi']) {
+    assert.equal(await Answers.verify(minusOne, bad), false, bad);
+  }
+  const minusI = { kind: 'complex', accept: ['0; -1'] };
+  for (const ok of ['-i', '0-i', '-1i', '0; -1', 'i^3']) assert.equal(await Answers.verify(minusI, ok), true, ok);
+  assert.equal(await Answers.verify(minusI, 'i'), false);
+  const z = { kind: 'complex', accept: ['3; 4'] };
+  for (const ok of ['3+4i', '4i+3', '3 + 4 i', '3+i*4', 'z = 3+4i', '(1+2i)^2+6']) assert.equal(await Answers.verify(z, ok), true, ok);
+  assert.equal(await Answers.verify(z, '3-4i'), false);
+});
+
+test('complex: roots, fractions and decimal commas', async () => {
+  const root = { kind: 'complex', accept: ['1; √3'] };
+  for (const ok of ['1+i√3', '1+√3i', '1+√3*i', '1+sqrt(3)i', '1; √3']) assert.equal(await Answers.verify(root, ok), true, ok);
+  const frac = { kind: 'complex', accept: ['1/4; -√3/4'] };
+  assert.equal(await Answers.verify(frac, '1/4-√3/4i'), true);
+  assert.equal(await Answers.verify(frac, '1/4-(√3/4)i'), true);
+  const mixed = { kind: 'complex', accept: ['(1-√3)/2; (1+√3)/2'] };
+  assert.equal(await Answers.verify(mixed, '(1-√3)/2+(1+√3)/2i'), true);
+  assert.equal(await Answers.verify(mixed, '(1-√3+(1+√3)i)/2'), true);
+  const dec = { kind: 'complex', accept: ['0,5; 1,5'] };
+  assert.equal(await Answers.verify(dec, '0,5+1,5i'), true);
+  assert.equal(await Answers.verify(dec, '1/2+3/2i'), true);
+  const division = { kind: 'complex', accept: ['1; -2'] };
+  assert.equal(await Answers.verify(division, '(3-i)/(1+i)'), true);
+});
+
+test('complex: unreadable answers and several solutions', async () => {
+  for (const bad of ['', 'i i +', '1;2;3', '√(-1)', '1/0', '2+3j']) assert.equal(Answers.read('complex', bad).ok, false, bad);
+  assert.ok(Answers.exampleFor('complex').length > 0);
+  assert.equal(Answers.read('complex', Answers.exampleFor('complex')).ok, true);
+  const two = { kind: 'complex', solutions: 2, accept: ['0; 3', '0; -3'] };
+  assert.equal(await Answers.verify(two, '-3i|3i'), true);
+  assert.equal(await Answers.verify(two, '3i|3i'), false);
+  assert.equal(await Answers.verify(two, '3i'), false);
+});

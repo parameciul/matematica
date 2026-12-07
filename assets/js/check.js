@@ -238,7 +238,7 @@
       const example = el('p', 'check-example', t('check.example').replace('{example}', window.Answers.exampleFor(kind)));
       body.appendChild(example);
       const syms = el('div', 'check-syms');
-      SYMBOLS.forEach((s) => {
+      (kind === 'complex' ? ['i', ...SYMBOLS] : SYMBOLS).forEach((s) => {
         const btn = el('button', 'sym', s);
         btn.type = 'button';
         btn.addEventListener('click', () => typeAt(field.current, s));

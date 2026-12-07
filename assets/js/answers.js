@@ -24,7 +24,7 @@
 // Solutions: an item with `solutions: N` needs N different answers (a problem
 // with two solutions, like the triples 5; 9; 13 and 13; 9; 5). See readItem.
 (function () {
-  const KINDS = ['choice', 'truefalse', 'number', 'list', 'set', 'interval', 'text', 'perm', 'grid', 'options'];
+  const KINDS = ['choice', 'truefalse', 'number', 'list', 'set', 'interval', 'text', 'perm', 'grid', 'options', 'complex'];
   const TOL = 1e-9;
 
   function sameValue(a, b) {
@@ -171,6 +171,117 @@
     return parseNumber(src, { decimalComma, allowInf: false });
   }
 
+  // Complex numbers as [re, im] pairs. The same grammar as evalExpr, with
+  // "i" as the imaginary unit and implicit products like 2i, √3i, i√3.
+  function cmul(a, b) { return [a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0]]; }
+  function cdiv(a, b) {
+    const d = b[0] * b[0] + b[1] * b[1];
+    if (d === 0) return null;
+    return [(a[0] * b[0] + a[1] * b[1]) / d, (a[1] * b[0] - a[0] * b[1]) / d];
+  }
+
+  function evalComplex(expr) {
+    const raw = [];
+    const re = /\d+(?:\.\d+)?|sqrt|pi|i|√|\S/g;
+    let m;
+    while ((m = re.exec(expr)) !== null) raw.push(m[0]);
+    // An implicit product between a value end and a value start.
+    const ends = (t) => /^\d/.test(t) || t === ')' || t === 'i' || t === 'pi';
+    const starts = (t) => /^\d/.test(t) || t === '(' || t === 'i' || t === 'pi' || t === '√' || t === 'sqrt';
+    const tokens = [];
+    raw.forEach((t, k) => {
+      if (k > 0 && ends(raw[k - 1]) && starts(t)) tokens.push('*');
+      tokens.push(t);
+    });
+    let pos = 0;
+    const peek = () => tokens[pos];
+    const next = () => tokens[pos++];
+
+    function primary() {
+      const t = next();
+      if (t === undefined) return null;
+      if (t === '(') {
+        const v = expr_();
+        return next() === ')' ? v : null;
+      }
+      if (t === '√' || t === 'sqrt') {
+        let v;
+        if (t === 'sqrt') {
+          if (next() !== '(') return null;
+          v = expr_();
+          if (next() !== ')') return null;
+        } else v = power();
+        if (!v || v[1] !== 0 || v[0] < 0) return null;
+        return [Math.sqrt(v[0]), 0];
+      }
+      if (t === 'i') return [0, 1];
+      if (t === 'pi') return [Math.PI, 0];
+      if (/^\d/.test(t)) return [parseFloat(t), 0];
+      return null;
+    }
+
+    function power() {
+      const base = primary();
+      if (!base) return null;
+      if (peek() !== '^') return base;
+      next();
+      const e = unary();
+      if (!e || e[1] !== 0) return null;
+      if (base[1] === 0) return [Math.pow(base[0], e[0]), 0];
+      const n = e[0];
+      if (!Number.isInteger(n) || Math.abs(n) > 1000) return null;
+      let r = [1, 0];
+      for (let k = 0; k < Math.abs(n); k++) r = cmul(r, base);
+      return n < 0 ? cdiv([1, 0], r) : r;
+    }
+
+    function unary() {
+      if (peek() === '-') { next(); const v = unary(); return v && [-v[0], -v[1]]; }
+      if (peek() === '+') { next(); return unary(); }
+      return power();
+    }
+
+    function factor() {
+      let v = unary();
+      while (v && (peek() === '*' || peek() === '/')) {
+        const op = next();
+        const r = unary();
+        if (!r) return null;
+        v = op === '*' ? cmul(v, r) : cdiv(v, r);
+      }
+      return v;
+    }
+
+    function expr_() {
+      let v = factor();
+      while (v && (peek() === '+' || peek() === '-')) {
+        const op = next();
+        const r = factor();
+        if (!r) return null;
+        v = op === '+' ? [v[0] + r[0], v[1] + r[1]] : [v[0] - r[0], v[1] - r[1]];
+      }
+      return v;
+    }
+
+    const v = expr_();
+    if (!v || pos !== tokens.length || !Number.isFinite(v[0]) || !Number.isFinite(v[1])) return null;
+    return v;
+  }
+
+  // "-1+3i", "z = 2-2i", "i√3", or the older "real part; imaginary part".
+  function readComplex(src) {
+    const text = dropName(src);
+    if (text.includes(';')) {
+      const parts = text.split(';');
+      if (parts.length !== 2) return { ok: false };
+      const a = parseNumber(parts[0], { decimalComma: true });
+      const b = parseNumber(parts[1], { decimalComma: true });
+      return a.ok && b.ok ? { ok: true, values: [a.value, b.value] } : { ok: false };
+    }
+    const v = evalComplex(normalizeOps(text).replace(/,/g, '.'));
+    return v ? { ok: true, values: v } : { ok: false };
+  }
+
   function readListParts(text) {
     const inner = unwrapPoint(dropName(text));
     const stripped = inner.replace(/^\((.*)\)$/, '$1');
@@ -191,6 +302,7 @@
       if (!r.ok) return { ok: false };
       return { ok: true, value: r.value };
     }
+    if (kind === 'complex') return readComplex(src);
     if (kind === 'list') {
       const parts = readListParts(src);
       const values = [];
@@ -304,6 +416,12 @@
           && r.values.every((v, i) => sameValue(v, student.values[i]));
       });
     }
+    if (kind === 'complex') {
+      return list.some((a) => {
+        const r = readComplex(String(a));
+        return r.ok && sameValue(r.values[0], student.values[0]) && sameValue(r.values[1], student.values[1]);
+      });
+    }
     if (kind === 'perm' || kind === 'grid') {
       // Order matters, like a list: the tables stay in the hint's order, the
       // cells of a grid in the order of the page table.
@@ -366,6 +484,7 @@
     switch (kind) {
       case 'number': return '-2/3';
       case 'list': return '4; 2';
+      case 'complex': return '2-3i';
       case 'perm': return '3; 4; 1; 5; 2';
       case 'grid': return '-2/3';
       case 'set': return '{-3; 7}';

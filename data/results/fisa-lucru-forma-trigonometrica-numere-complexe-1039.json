@@ -352,14 +352,14 @@
       }
     },
     "8a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$\\sqrt{2}\\left(\\frac{\\sqrt{2}}{2}+i\\frac{\\sqrt{2}}{2}\\right)=1+i\\ne -1-i$",
       "accept": [
         "1; 1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "8b": {
@@ -374,58 +374,58 @@
       }
     },
     "9a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_1=1+i\\sqrt{3}$",
       "accept": [
         "1; √3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "9b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_2=-2\\sqrt{3}+2i$",
       "accept": [
         "-2√3; 2"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "9c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_3=1-i$",
       "accept": [
         "1; -1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "9d": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_4=-3$",
       "accept": [
         "-3; 0"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "9e": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_5=-3-3i\\sqrt{3}$",
       "accept": [
         "-3; -3√3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "10a": {
@@ -553,36 +553,36 @@
       }
     },
     "13a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$8\\left(\\cos\\frac{\\pi}{2}+i\\sin\\frac{\\pi}{2}\\right)=8i$",
       "accept": [
         "0; 8"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "13b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$2\\left(\\cos\\frac{\\pi}{3}+i\\sin\\frac{\\pi}{3}\\right)=1+i\\sqrt{3}$",
       "accept": [
         "1; √3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "13c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$\\frac{1}{2}\\left(\\cos\\frac{5\\pi}{3}+i\\sin\\frac{5\\pi}{3}\\right)=\\frac{1}{4}-\\frac{\\sqrt{3}}{4}i$",
       "accept": [
         "1/4; -√3/4"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "14a": {
@@ -597,14 +597,14 @@
       }
     },
     "14b": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$\\left(\\sqrt{3}-1\\right)+\\left(\\sqrt{3}+1\\right)i=2\\sqrt{2}\\left(\\cos\\frac{5\\pi}{12}+i\\sin\\frac{5\\pi}{12}\\right)$",
       "accept": [
         "√3-1; √3+1"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "14c": {
@@ -619,14 +619,14 @@
       }
     },
     "15a": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_B=i(3+i)=-1+3i$",
       "accept": [
         "-1; 3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "15b": {
@@ -635,14 +635,14 @@
       "show": "rotația de centru $O$ și unghi $\\frac{\\pi}{4}$ compusă cu omotetia de raport $\\sqrt{2}$; rotația de unghi $\\frac{5\\pi}{3}$ compusă cu omotetia de raport $2$"
     },
     "15c": {
-      "kind": "list",
+      "kind": "complex",
       "show": "$z_Q=2+2i\\sqrt{3}$; $OP=OQ=PQ=4$",
       "accept": [
         "2; 2√3"
       ],
       "hint": {
-        "ro": "partea reală; partea imaginară",
-        "en": "real part; imaginary part"
+        "ro": "numărul complex, în forma $a+bi$",
+        "en": "the complex number, in the form $a+bi$"
       }
     },
     "16a": {
