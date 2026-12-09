@@ -13,6 +13,9 @@
 - Clasa a VI-a: https://lauramiron.mqgrader.ro/clasa-6
 - Grade 6: https://lauramiron.mqgrader.ro/en/clasa-6
 
+### Drepte paralele / Parallel lines
+- [Fișă remedială: paralelism](https://lauramiron.mqgrader.ro/materiale/fisa-remediala-paralelism-1045) ([EN](https://lauramiron.mqgrader.ro/en/materiale/fisa-remediala-paralelism-1045)): Fișă remedială pentru clasa a VI-a: unghiuri formate de două drepte paralele cu o secantă, criterii de paralelism și demonstrații pas cu pas. (fisa-lucru, clasa a 6-a / grade 6, updated 2026-12-09)
+
 ### Mulțimi / Sets
 - [Quiz pe echipe: mulțimi](https://lauramiron.mqgrader.ro/materiale/quiz-multimi-1021): Quiz pe echipe pentru clasa a VI-a despre mulțimi, de proiectat în clasă: elemente, submulțimi, reuniune, intersecție. (quiz, clasa a 6-a / grade 6, updated 2026-10-06)
 

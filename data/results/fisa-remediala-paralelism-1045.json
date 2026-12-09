@@ -1,0 +1,599 @@
+{
+  "uid": "1045",
+  "version": 3,
+  "items": {
+    "1": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "✓",
+          "label": {
+            "ro": "Adevărat",
+            "en": "True"
+          }
+        },
+        {
+          "value": "✗",
+          "label": {
+            "ro": "Fals",
+            "en": "False"
+          }
+        }
+      ],
+      "parts": [
+        {
+          "ro": "Afirmația a)",
+          "en": "Statement a)"
+        },
+        {
+          "ro": "Afirmația b)",
+          "en": "Statement b)"
+        },
+        {
+          "ro": "Afirmația c)",
+          "en": "Statement c)"
+        },
+        {
+          "ro": "Afirmația d)",
+          "en": "Statement d)"
+        },
+        {
+          "ro": "Afirmația e)",
+          "en": "Statement e)"
+        },
+        {
+          "ro": "Afirmația f)",
+          "en": "Statement f)"
+        },
+        {
+          "ro": "Afirmația g)",
+          "en": "Statement g)"
+        },
+        {
+          "ro": "Afirmația h)",
+          "en": "Statement h)"
+        },
+        {
+          "ro": "Afirmația i)",
+          "en": "Statement i)"
+        },
+        {
+          "ro": "Afirmația j)",
+          "en": "Statement j)"
+        }
+      ],
+      "accept": [
+        "✓; ✗; ✓; ✗; ✗; ✓; ✗; ✗; ✗; ✓"
+      ],
+      "show": "a) A; b) F; c) A; d) F; e) F; f) A; g) F; h) F; i) F; j) A"
+    },
+    "2": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "cor",
+          "label": {
+            "ro": "corespondente",
+            "en": "corresponding"
+          }
+        },
+        {
+          "value": "alt int",
+          "label": {
+            "ro": "alterne interne",
+            "en": "alternate interior"
+          }
+        },
+        {
+          "value": "alt ext",
+          "label": {
+            "ro": "alterne externe",
+            "en": "alternate exterior"
+          }
+        },
+        {
+          "value": "int 180°",
+          "label": {
+            "ro": "interne de aceeași parte",
+            "en": "interior on the same side"
+          }
+        },
+        {
+          "value": "ext 180°",
+          "label": {
+            "ro": "externe de aceeași parte",
+            "en": "exterior on the same side"
+          }
+        }
+      ],
+      "parts": [
+        {
+          "ro": "Primul rând de completat",
+          "en": "First row to fill in"
+        },
+        {
+          "ro": "Al doilea rând de completat",
+          "en": "Second row to fill in"
+        },
+        {
+          "ro": "Al treilea rând de completat",
+          "en": "Third row to fill in"
+        },
+        {
+          "ro": "Al patrulea rând de completat",
+          "en": "Fourth row to fill in"
+        },
+        {
+          "ro": "Al cincilea rând de completat",
+          "en": "Fifth row to fill in"
+        },
+        {
+          "ro": "Al șaselea rând de completat",
+          "en": "Sixth row to fill in"
+        },
+        {
+          "ro": "Al șaptelea rând de completat",
+          "en": "Seventh row to fill in"
+        },
+        {
+          "ro": "Al optulea rând de completat",
+          "en": "Eighth row to fill in"
+        },
+        {
+          "ro": "Al nouălea rând de completat",
+          "en": "Ninth row to fill in"
+        },
+        {
+          "ro": "Al zecelea rând de completat",
+          "en": "Tenth row to fill in"
+        },
+        {
+          "ro": "Al unsprezecelea rând de completat",
+          "en": "Eleventh row to fill in"
+        }
+      ],
+      "accept": [
+        "cor; alt int; alt ext; int 180°; alt ext; alt int; ext 180°; int 180°; cor; int 180°; cor"
+      ],
+      "show": "corespondente; alterne interne; alterne externe; interne de aceeași parte; alterne externe; alterne interne; externe de aceeași parte; interne de aceeași parte; corespondente; interne de aceeași parte; corespondente"
+    },
+    "5": {
+      "kind": "list",
+      "accept": [
+        "118; 118; 62; 118"
+      ],
+      "show": "$\\sphericalangle 4=\\sphericalangle 6=\\sphericalangle 8=118^\\circ$, $\\sphericalangle 7=62^\\circ$",
+      "hint": {
+        "ro": "$\\sphericalangle 4$; $\\sphericalangle 6$; $\\sphericalangle 7$; $\\sphericalangle 8$, fără °",
+        "en": "$\\sphericalangle 4$; $\\sphericalangle 6$; $\\sphericalangle 7$; $\\sphericalangle 8$, without °"
+      }
+    },
+    "6": {
+      "kind": "number",
+      "accept": [
+        "520"
+      ],
+      "show": "$4\\cdot 130^\\circ=520^\\circ$",
+      "hint": {
+        "ro": "doar numărul de grade, fără °",
+        "en": "only the number of degrees, without °"
+      }
+    },
+    "7": {
+      "kind": "list",
+      "accept": [
+        "38; 142; 568"
+      ],
+      "show": "patru unghiuri de $38^\\circ$, patru de $142^\\circ$; suma obtuzelor $568^\\circ$",
+      "hint": {
+        "ro": "unghiul ascuțit; unghiul obtuz; suma obtuzelor, fără °",
+        "en": "the acute angle; the obtuse angle; the obtuse sum, without °"
+      }
+    },
+    "8": {
+      "kind": "list",
+      "accept": [
+        "45; 135; 180"
+      ],
+      "show": "$x+3x=180^\\circ$: $45^\\circ$ și $135^\\circ$; suma ascuțitelor $180^\\circ$",
+      "hint": {
+        "ro": "unghiul ascuțit; unghiul obtuz; suma ascuțitelor, fără °",
+        "en": "the acute angle; the obtuse angle; the acute sum, without °"
+      }
+    },
+    "9": {
+      "kind": "list",
+      "accept": [
+        "120; 60"
+      ],
+      "show": "$\\sphericalangle 2=60^\\circ$, $\\sphericalangle 1=120^\\circ$",
+      "hint": {
+        "ro": "$\\sphericalangle 1$; $\\sphericalangle 2$, fără °",
+        "en": "$\\sphericalangle 1$; $\\sphericalangle 2$, without °"
+      }
+    },
+    "11": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "✓",
+          "label": {
+            "ro": "paralele",
+            "en": "parallel"
+          }
+        },
+        {
+          "value": "✗",
+          "label": {
+            "ro": "nu sunt paralele",
+            "en": "not parallel"
+          }
+        }
+      ],
+      "parts": [
+        {
+          "ro": "Cazul a)",
+          "en": "Case a)"
+        },
+        {
+          "ro": "Cazul b)",
+          "en": "Case b)"
+        },
+        {
+          "ro": "Cazul c)",
+          "en": "Case c)"
+        },
+        {
+          "ro": "Cazul d)",
+          "en": "Case d)"
+        },
+        {
+          "ro": "Cazul e)",
+          "en": "Case e)"
+        },
+        {
+          "ro": "Cazul f)",
+          "en": "Case f)"
+        },
+        {
+          "ro": "Cazul g)",
+          "en": "Case g)"
+        }
+      ],
+      "accept": [
+        "✓; ✓; ✗; ✓; ✓; ✗; ✗"
+      ],
+      "show": "a) da; b) da; c) nu; d) da; e) da; f) nu ($181^\\circ$); g) nu"
+    },
+    "13": {
+      "kind": "list",
+      "accept": [
+        "110; 55"
+      ],
+      "show": "$\\sphericalangle NAB=110^\\circ$, $\\sphericalangle NAT=$\\sphericalangle ATB=55^\\circ$",
+      "hint": {
+        "ro": "$\\sphericalangle NAB$; $\\sphericalangle NAT$, fără °",
+        "en": "$\\sphericalangle NAB$; $\\sphericalangle NAT$, without °"
+      }
+    },
+    "15": {
+      "check": false,
+      "why": "proof",
+      "show": "alterne interne; $MA\\parallel d$, $MB\\parallel d$; axioma paralelelor: $A$, $M$, $B$ coliniare"
+    },
+    "17": {
+      "kind": "number",
+      "accept": [
+        "82"
+      ],
+      "show": "$\\sphericalangle AMB=28^\\circ+54^\\circ=82^\\circ$",
+      "hint": {
+        "ro": "doar numărul de grade, fără °",
+        "en": "only the number of degrees, without °"
+      }
+    },
+    "18": {
+      "kind": "number",
+      "accept": [
+        "95"
+      ],
+      "show": "$\\sphericalangle AMB=45^\\circ+50^\\circ=95^\\circ$",
+      "hint": {
+        "ro": "doar numărul de grade, fără °",
+        "en": "only the number of degrees, without °"
+      }
+    },
+    "19": {
+      "kind": "number",
+      "accept": [
+        "64"
+      ],
+      "show": "$\\sphericalangle FMB=100^\\circ-36^\\circ=64^\\circ=\\sphericalangle DBM$",
+      "hint": {
+        "ro": "doar numărul de grade, fără °",
+        "en": "only the number of degrees, without °"
+      }
+    },
+    "3a": {
+      "kind": "number",
+      "accept": [
+        "13"
+      ],
+      "show": "$\\sphericalangle 13$",
+      "hint": {
+        "ro": "numărul unghiului",
+        "en": "the number of the angle"
+      }
+    },
+    "3b": {
+      "kind": "number",
+      "accept": [
+        "16"
+      ],
+      "show": "$\\sphericalangle 16$",
+      "hint": {
+        "ro": "numărul unghiului",
+        "en": "the number of the angle"
+      }
+    },
+    "3c": {
+      "kind": "number",
+      "accept": [
+        "9"
+      ],
+      "show": "$\\sphericalangle 9$",
+      "hint": {
+        "ro": "numărul unghiului",
+        "en": "the number of the angle"
+      }
+    },
+    "3d": {
+      "kind": "number",
+      "accept": [
+        "8"
+      ],
+      "show": "$\\sphericalangle 8$",
+      "hint": {
+        "ro": "numărul unghiului",
+        "en": "the number of the angle"
+      }
+    },
+    "4a": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "cor",
+          "label": {
+            "ro": "corespondente",
+            "en": "corresponding"
+          }
+        },
+        {
+          "value": "alt int",
+          "label": {
+            "ro": "alterne interne",
+            "en": "alternate interior"
+          }
+        },
+        {
+          "value": "alt ext",
+          "label": {
+            "ro": "alterne externe",
+            "en": "alternate exterior"
+          }
+        },
+        {
+          "value": "int 180°",
+          "label": {
+            "ro": "interne de aceeași parte",
+            "en": "interior on the same side"
+          }
+        },
+        {
+          "value": "ext 180°",
+          "label": {
+            "ro": "externe de aceeași parte",
+            "en": "exterior on the same side"
+          }
+        }
+      ],
+      "parts": [
+        {
+          "ro": "Perechea ∢3, ∢5",
+          "en": "Pair ∢3, ∢5"
+        },
+        {
+          "ro": "Perechea ∢1, ∢5",
+          "en": "Pair ∢1, ∢5"
+        },
+        {
+          "ro": "Perechea ∢2, ∢8",
+          "en": "Pair ∢2, ∢8"
+        },
+        {
+          "ro": "Perechea ∢4, ∢5",
+          "en": "Pair ∢4, ∢5"
+        }
+      ],
+      "accept": [
+        "alt int; cor; alt ext; int 180°"
+      ],
+      "show": "alterne interne; corespondente; alterne externe; interne de aceeași parte"
+    },
+    "4b": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "nu",
+          "label": {
+            "ro": "dreptele nu sunt paralele",
+            "en": "the lines are not parallel"
+          }
+        },
+        {
+          "value": "da",
+          "label": {
+            "ro": "dreptele sunt paralele",
+            "en": "the lines are parallel"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "alterne interne cu $62^\\circ\\ne 73^\\circ$: dreptele nu sunt paralele"
+    },
+    "5a": {
+      "check": false,
+      "why": "open",
+      "show": "ascuțite: $\\sphericalangle 1$, $\\sphericalangle 3$, $\\sphericalangle 5$, $\\sphericalangle 7$; obtuze: $\\sphericalangle 2$, $\\sphericalangle 4$, $\\sphericalangle 6$, $\\sphericalangle 8$"
+    },
+    "5b": {
+      "kind": "list",
+      "accept": [
+        "248; 472; 720"
+      ],
+      "show": "$248^\\circ$; $472^\\circ$; $720^\\circ$",
+      "hint": {
+        "ro": "suma ascuțitelor; suma obtuzelor; suma tuturor, fără °",
+        "en": "acute sum; obtuse sum; total, without °"
+      }
+    },
+    "10a": {
+      "kind": "list",
+      "accept": [
+        "80; 100"
+      ],
+      "show": "$\\sphericalangle 1=80^\\circ$, $\\sphericalangle 2=100^\\circ$",
+      "hint": {
+        "ro": "$\\sphericalangle 1$; $\\sphericalangle 2$, fără °",
+        "en": "$\\sphericalangle 1$; $\\sphericalangle 2$, without °"
+      }
+    },
+    "10b": {
+      "kind": "list",
+      "accept": [
+        "40; 40"
+      ],
+      "show": "$\\sphericalangle 1=40^\\circ$, $\\sphericalangle 2=40^\\circ$",
+      "hint": {
+        "ro": "$\\sphericalangle 1$; $\\sphericalangle 2$, fără °",
+        "en": "$\\sphericalangle 1$; $\\sphericalangle 2$, without °"
+      }
+    },
+    "10c": {
+      "kind": "list",
+      "accept": [
+        "108; 72"
+      ],
+      "show": "$\\sphericalangle 1=108^\\circ$, $\\sphericalangle 2=72^\\circ$",
+      "hint": {
+        "ro": "$\\sphericalangle 1$; $\\sphericalangle 2$, fără °",
+        "en": "$\\sphericalangle 1$; $\\sphericalangle 2$, without °"
+      }
+    },
+    "10d": {
+      "kind": "list",
+      "accept": [
+        "52; 52"
+      ],
+      "show": "$\\sphericalangle 1=52^\\circ$, $\\sphericalangle 2=52^\\circ$",
+      "hint": {
+        "ro": "$\\sphericalangle 1$; $\\sphericalangle 2$, fără °",
+        "en": "$\\sphericalangle 1$; $\\sphericalangle 2$, without °"
+      }
+    },
+    "10e": {
+      "kind": "list",
+      "accept": [
+        "144; 36"
+      ],
+      "show": "$\\sphericalangle 1=144^\\circ$, $\\sphericalangle 2=36^\\circ$",
+      "hint": {
+        "ro": "$\\sphericalangle 1$; $\\sphericalangle 2$, fără °",
+        "en": "$\\sphericalangle 1$; $\\sphericalangle 2$, without °"
+      }
+    },
+    "12a": {
+      "kind": "list",
+      "accept": [
+        "58; 24"
+      ],
+      "show": "$\\sphericalangle 2=58^\\circ 24'$",
+      "hint": {
+        "ro": "gradele; minutele",
+        "en": "degrees; minutes"
+      }
+    },
+    "12b": {
+      "kind": "list",
+      "accept": [
+        "111; 36"
+      ],
+      "show": "$\\sphericalangle 2=111^\\circ 36'$",
+      "hint": {
+        "ro": "gradele; minutele",
+        "en": "degrees; minutes"
+      }
+    },
+    "12c": {
+      "kind": "list",
+      "accept": [
+        "76; 13"
+      ],
+      "show": "$\\sphericalangle 2=76^\\circ 13'$",
+      "hint": {
+        "ro": "gradele; minutele",
+        "en": "degrees; minutes"
+      }
+    },
+    "14a": {
+      "kind": "number",
+      "accept": [
+        "63"
+      ],
+      "show": "$\\sphericalangle NAB=126^\\circ$, $\\sphericalangle NAT=63^\\circ$",
+      "hint": {
+        "ro": "doar numărul de grade, fără °",
+        "en": "only the number of degrees, without °"
+      }
+    },
+    "14b": {
+      "check": false,
+      "why": "proof",
+      "show": "$\\sphericalangle ATB=\\sphericalangle NAT=63^\\circ$ (alterne interne) și $\\sphericalangle TAB=63^\\circ$"
+    },
+    "14c": {
+      "kind": "number",
+      "accept": [
+        "54"
+      ],
+      "show": "$\\sphericalangle ABT=\\sphericalangle MAB=54^\\circ$ (alterne interne, secanta $AB$)",
+      "hint": {
+        "ro": "doar numărul de grade, fără °",
+        "en": "only the number of degrees, without °"
+      }
+    },
+    "16a": {
+      "check": false,
+      "why": "proof",
+      "show": "$\\sphericalangle AMP=\\sphericalangle MPR=62^\\circ$, alterne interne, deci $MA\\parallel d$"
+    },
+    "16b": {
+      "check": false,
+      "why": "proof",
+      "show": "$MA\\parallel d$, $MB\\parallel d$ și axioma paralelelor"
+    },
+    "16c": {
+      "kind": "number",
+      "accept": [
+        "78"
+      ],
+      "show": "$\\sphericalangle PMR=180^\\circ-62^\\circ-40^\\circ=78^\\circ$",
+      "hint": {
+        "ro": "doar numărul de grade, fără °",
+        "en": "only the number of degrees, without °"
+      }
+    }
+  }
+}

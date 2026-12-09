@@ -119,6 +119,14 @@
         "ro": "Numere complexe",
         "en": "Complex numbers"
       }
+    },
+    {
+      "id": "drepte-paralele-clasa-a-vi-a",
+      "grade": 6,
+      "title": {
+        "ro": "Drepte paralele",
+        "en": "Parallel lines"
+      }
     }
   ],
   "grades": {
@@ -3685,6 +3693,69 @@
       "results": {
         "version": 1,
         "checks": 84
+      }
+    },
+    {
+      "slug": "fisa-remediala-paralelism",
+      "uid": "1045",
+      "topic": "drepte-paralele-clasa-a-vi-a",
+      "kind": "fisa-lucru",
+      "alsoKind": "teorie",
+      "title": {
+        "ro": "Fișă remedială: paralelism",
+        "en": "Remedial worksheet: parallel lines"
+      },
+      "published": "2026-12-09",
+      "description": {
+        "ro": "Fișă remedială pentru clasa a VI-a: unghiuri formate de două drepte paralele cu o secantă, criterii de paralelism și demonstrații pas cu pas.",
+        "en": "Grade 6 remedial worksheet: angles formed by two parallel lines and a transversal, parallelism criteria and step-by-step proofs."
+      },
+      "pdf": "materiale/pdf/fisa-remediala-paralelism-1045.pdf",
+      "youtube": null,
+      "import": {
+        "date": "2026-12-09",
+        "workflow": 5,
+        "pdf": "source"
+      },
+      "summary": {
+        "ro": "Fișa reia paralelismul pentru clasa a VI-a, pornind de la greșelile frecvente: recunoașterea perechilor de unghiuri, cele opt unghiuri formate de două paralele cu o secantă, calculul a două unghiuri din două relații și criteriile de paralelism. Demonstrațiile au un model rezolvat, un exercițiu de completat și unul de lucrat singur.",
+        "en": "The worksheet revisits parallel lines for grade 6, starting from frequent mistakes: recognising pairs of angles, the eight angles formed by two parallel lines and a transversal, finding two angles from two relations and the parallelism criteria. Each kind of proof has a solved model, a fill-in exercise and one to do alone."
+      },
+      "faq": [
+        {
+          "q": {
+            "ro": "Cum îmi amintesc care perechi de unghiuri sunt egale și care au suma 180°?",
+            "en": "How do I remember which pairs of angles are equal and which add up to 180°?"
+          },
+          "a": {
+            "ro": "Dacă dreptele sunt paralele, unghiurile corespondente, alterne interne și alterne externe sunt congruente. Unghiurile de aceeași parte a secantei, interne sau externe, sunt suplementare, adică au suma 180°. Pe scurt: „corespondente” și „alterne” înseamnă egale, „de aceeași parte” înseamnă sumă 180°.",
+            "en": "If the lines are parallel, corresponding angles, alternate interior angles and alternate exterior angles are congruent. Angles on the same side of the transversal, interior or exterior, are supplementary, so they add up to 180°. In short: “corresponding” and “alternate” mean equal, “same side” means a sum of 180°."
+          }
+        },
+        {
+          "q": {
+            "ro": "Cum arăt că două drepte sunt paralele?",
+            "en": "How do I show that two lines are parallel?"
+          },
+          "a": {
+            "ro": "Găsești o secantă și o pereche de unghiuri formate cu ea. Dacă două unghiuri corespondente sau alterne sunt congruente, sau dacă două unghiuri de aceeași parte a secantei au suma 180°, dreptele sunt paralele. Scrii mereu numele perechii, dreptele și secanta. Faptul că dreptele par să nu se întâlnească pe figură nu este o justificare.",
+            "en": "Find a transversal and a pair of angles formed with it. If two corresponding or alternate angles are congruent, or two angles on the same side of the transversal add up to 180°, the lines are parallel. Always write the name of the pair, the lines and the transversal. Lines that seem not to meet in the drawing are not a justification."
+          }
+        },
+        {
+          "q": {
+            "ro": "Cum demonstrez că trei puncte sunt coliniare cu axioma paralelelor?",
+            "en": "How do I prove that three points are collinear with the parallel postulate?"
+          },
+          "a": {
+            "ro": "Arăți întâi că dreptele MA și MB sunt amândouă paralele cu aceeași dreaptă d, de obicei cu unghiuri alterne interne congruente. Apoi folosești axioma paralelelor: prin punctul M trece o singură paralelă la d. Deci MA și MB coincid, iar A, M și B sunt pe aceeași dreaptă.",
+            "en": "First show that the lines MA and MB are both parallel to the same line d, usually with congruent alternate interior angles. Then use the parallel postulate: through the point M there is only one parallel to d. So MA and MB coincide, and A, M and B lie on the same line."
+          }
+        }
+      ],
+      "results": {
+        "version": 3,
+        "checks": 30
       }
     }
   ]

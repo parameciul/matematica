@@ -5,6 +5,502 @@
 
 ## Clasa a VI-a / Grade 6
 
+### Fișă remedială: paralelism
+- Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-remediala-paralelism-1045
+- Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-remediala-paralelism-1045
+- Author: Laura Miron. License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Published: 2026-12-09. Updated: 2026-12-09.
+- Fișă remedială pentru clasa a VI-a: unghiuri formate de două drepte paralele cu o secantă, criterii de paralelism și demonstrații pas cu pas.
+- Rezumat: Fișa reia paralelismul pentru clasa a VI-a, pornind de la greșelile frecvente: recunoașterea perechilor de unghiuri, cele opt unghiuri formate de două paralele cu o secantă, calculul a două unghiuri din două relații și criteriile de paralelism. Demonstrațiile au un model rezolvat, un exercițiu de completat și unul de lucrat singur.
+- Întrebări frecvente:
+  - Q: Cum îmi amintesc care perechi de unghiuri sunt egale și care au suma 180°?
+  - A: Dacă dreptele sunt paralele, unghiurile corespondente, alterne interne și alterne externe sunt congruente. Unghiurile de aceeași parte a secantei, interne sau externe, sunt suplementare, adică au suma 180°. Pe scurt: „corespondente” și „alterne” înseamnă egale, „de aceeași parte” înseamnă sumă 180°.
+  - Q: Cum arăt că două drepte sunt paralele?
+  - A: Găsești o secantă și o pereche de unghiuri formate cu ea. Dacă două unghiuri corespondente sau alterne sunt congruente, sau dacă două unghiuri de aceeași parte a secantei au suma 180°, dreptele sunt paralele. Scrii mereu numele perechii, dreptele și secanta. Faptul că dreptele par să nu se întâlnească pe figură nu este o justificare.
+  - Q: Cum demonstrez că trei puncte sunt coliniare cu axioma paralelelor?
+  - A: Arăți întâi că dreptele MA și MB sunt amândouă paralele cu aceeași dreaptă d, de obicei cu unghiuri alterne interne congruente. Apoi folosești axioma paralelelor: prin punctul M trece o singură paralelă la d. Deci MA și MB coincid, iar A, M și B sunt pe aceeași dreaptă.
+
+La finalul fișei voi ști să
+- recunosc perechile de unghiuri formate de două drepte cu o secantă, chiar și când se schimbă dreptele și secanta;
+- calculez toate cele opt unghiuri formate de două drepte paralele cu o secantă;
+- aflu două unghiuri din două relații, scăzând relațiile, și verific rezultatul;
+- arăt că două drepte sunt paralele, scriind motivul fiecărei egalități;
+- demonstrez că trei puncte sunt coliniare cu axioma paralelelor;
+- calculez un unghi cu ajutorul unei paralele auxiliare.
+Ce trebuie să știu
+Două drepte $a$ și $b$ tăiate de secanta $c$ formează opt unghiuri, câte patru în jurul fiecărui punct de intersecție. Unghiurile dintre dreptele $a$ și $b$ se numesc interne, iar celelalte, externe.
+Perechea de unghiuri
+Cum o recunosc
+Dacă $a\parallel b$, atunci unghiurile sunt
+corespondente
+unul intern, unul extern, de aceeași parte a secantei
+congruente
+alterne interne
+ambele interne, de o parte și de alta a secantei
+congruente
+alterne externe
+ambele externe, de o parte și de alta a secantei
+congruente
+interne de aceeași parte a secantei
+ambele interne, de aceeași parte a secantei
+suplementare (suma $180^\circ$)
+externe de aceeași parte a secantei
+ambele externe, de aceeași parte a secantei
+suplementare (suma $180^\circ$)
+De reținut
+- Regula scurtă: „corespondente” și „alterne” înseamnă unghiuri egale; „de aceeași parte a secantei” înseamnă unghiuri cu suma $180^\circ$.
+- Perechile de unghiuri au nume și când dreptele nu sunt paralele. Egalitatea sau suma de $180^\circ$ are loc doar dacă dreptele sunt paralele.
+- Criteriul de paralelism: dacă două unghiuri corespondente sau alterne sunt congruente, sau dacă două unghiuri de aceeași parte a secantei au suma $180^\circ$, atunci dreptele sunt paralele.
+- Axioma paralelelor: printr-un punct exterior unei drepte trece o singură paralelă la acea dreaptă.
+- Două drepte paralele cu a treia dreaptă sunt paralele între ele: dacă $a\parallel c$ și $b\parallel c$, atunci $a\parallel b$.
+- Faptul că două drepte „nu au niciun punct comun” nu se poate verifica pe figură. Paralelismul se justifică cu o pereche de unghiuri sau cu axioma paralelelor.
+- Cum scriu o justificare: după fiecare egalitate scriu motivul în paranteză, de exemplu: $\sphericalangle 1=\sphericalangle 2$ (alterne interne, $a\parallel b$, secanta $c$).
+Exerciții
+A. Recunosc perechile de unghiuri
+Metodă
+1) Stabilesc care sunt cele două drepte și care este secanta (dreapta care le taie pe amândouă). 2) Pentru fiecare unghi: este intern (între cele două drepte) sau extern? 3) Cele două unghiuri sunt de aceeași parte a secantei sau de o parte și de alta? Apoi citesc numele perechii din tabel.
+-
+Scrieți A (adevărat) sau F (fals).
+Nr.
+Afirmația
+A / F
+a)
+Două unghiuri corespondente formate de două drepte paralele cu o secantă sunt congruente.
+b)
+Două unghiuri alterne interne formate de două drepte paralele cu o secantă sunt suplementare.
+c)
+Două unghiuri interne de aceeași parte a secantei, formate de două drepte paralele, au suma $180^\circ$.
+d)
+Două unghiuri externe de aceeași parte a secantei, formate de două drepte paralele, sunt congruente.
+e)
+Dacă două unghiuri alterne externe au măsurile $70^\circ$ și $110^\circ$, atunci dreptele sunt paralele.
+f)
+Dacă două unghiuri corespondente au fiecare măsura $47^\circ$, atunci dreptele sunt paralele.
+g)
+Dacă $a\parallel b$, două unghiuri alterne interne pot avea măsurile $107^\circ$ și $73^\circ$.
+h)
+Prin punctul $A$, exterior dreptei $d$, trec două drepte paralele cu $d$.
+i)
+Dacă dreptele $a$ și $b$ nu sunt paralele, ele nu formează cu o secantă unghiuri alterne interne.
+j)
+Dacă $a\parallel c$ și $b\parallel c$, atunci $a\parallel b$.
+-
+În figura de mai jos, dreptele $a$ și $b$ sunt paralele, iar dreptele $c$ și $d$ le intersectează. Completați tabelul. Primul rând este completat ca model.
+Unghiurile
+Cele două drepte
+Secanta
+Numele perechii
+$\sphericalangle 4$ și $\sphericalangle 10$
+$a$ și $b$
+$c$
+alterne interne
+$\sphericalangle 1$ și $\sphericalangle 9$
+$a$ și $b$
+$c$
+$\sphericalangle 3$ și $\sphericalangle 9$
+$a$ și $b$
+$c$
+$\sphericalangle 2$ și $\sphericalangle 12$
+$a$ și $b$
+$c$
+$\sphericalangle 8$ și $\sphericalangle 13$
+$a$ și $b$
+$d$
+$\sphericalangle 6$ și $\sphericalangle 16$
+$a$ și $b$
+$d$
+$\sphericalangle 1$ și $\sphericalangle 7$
+$c$ și $d$
+$a$
+$\sphericalangle 2$ și $\sphericalangle 5$
+$c$ și $d$
+$a$
+$\sphericalangle 1$ și $\sphericalangle 6$
+$c$ și $d$
+$a$
+$\sphericalangle 4$ și $\sphericalangle 8$
+$c$ și $d$
+$a$
+$\sphericalangle 9$ și $\sphericalangle 14$
+$c$ și $d$
+$b$
+$\sphericalangle 12$ și $\sphericalangle 16$
+$c$ și $d$
+$b$
+-
+Folosind figura de la exercițiul 2, completați spațiile punctate.
+a) Unghiul care formează cu $\sphericalangle 7$ o pereche de unghiuri alterne interne, față de dreptele $a$ și $b$ și secanta $d$, este $\sphericalangle$ ……
+b) Unghiul care formează cu $\sphericalangle 8$ o pereche de unghiuri corespondente, față de dreptele $a$ și $b$ și secanta $d$, este $\sphericalangle$ ……
+c) Unghiul care formează cu $\sphericalangle 4$ o pereche de unghiuri interne de aceeași parte a secantei, față de dreptele $a$ și $b$ și secanta $c$, este $\sphericalangle$ ……
+d) Unghiul care formează cu $\sphericalangle 2$ o pereche de unghiuri alterne externe, față de dreptele $c$ și $d$ și secanta $a$, este $\sphericalangle$ ……
+-
+În figura de mai jos, dreptele $a$ și $b$ nu sunt paralele, iar dreapta $c$ le intersectează.
+a) Scrieți numele perechilor: $\sphericalangle 3$ și $\sphericalangle 5$; $\sphericalangle 1$ și $\sphericalangle 5$; $\sphericalangle 2$ și $\sphericalangle 8$; $\sphericalangle 4$ și $\sphericalangle 5$.
+b) Cu raportorul s-a obținut $\sphericalangle 3=62^\circ$ și $\sphericalangle 5=73^\circ$. Ce arată aceste măsuri despre dreptele $a$ și $b$? Justificați.
+B. Cele opt unghiuri formate de două paralele cu o secantă
+-
+În figura de mai jos, dreptele $a$ și $b$ sunt paralele, dreapta $c$ este o secantă, iar $\sphericalangle 1=62^\circ$.
+Completați tabelul. Primele trei rânduri sunt completate ca model.
+Unghiul
+Măsura
+Motivul
+$\sphericalangle 2$
+$118^\circ$
+adiacent suplementar cu $\sphericalangle 1$
+$\sphericalangle 3$
+$62^\circ$
+opus la vârf cu $\sphericalangle 1$
+$\sphericalangle 5$
+$62^\circ$
+corespondent cu $\sphericalangle 1$ ($a\parallel b$, secanta $c$)
+$\sphericalangle 4$
+$\sphericalangle 6$
+$\sphericalangle 7$
+$\sphericalangle 8$
+a) Care dintre cele opt unghiuri sunt ascuțite? Care sunt obtuze?
+b) Calculați suma unghiurilor ascuțite, suma unghiurilor obtuze și suma tuturor celor opt unghiuri.
+-
+Dreptele paralele $a$ și $b$ sunt tăiate de secanta $c$. Unul dintre cele opt unghiuri formate are $50^\circ$. Calculați suma măsurilor tuturor unghiurilor obtuze formate.
+-
+Dreptele paralele $a$ și $b$ sunt tăiate de secanta $c$. Suma a două dintre unghiurile ascuțite formate este $76^\circ$. Aflați măsurile celor opt unghiuri și suma măsurilor unghiurilor obtuze.
+-
+Dreptele paralele $a$ și $b$ sunt tăiate de secanta $c$. Unul dintre unghiurile formate este de trei ori mai mare decât alt unghi format, care nu este congruent cu el. Aflați măsurile celor opt unghiuri și suma măsurilor unghiurilor ascuțite.
+C. Aflu două unghiuri din două relații
+Model
+Dreptele paralele $a$ și $b$ sunt tăiate de secanta $c$. Unghiurile $\sphericalangle 1$ și $\sphericalangle 2$ sunt interne de aceeași parte a secantei, iar $\sphericalangle 1+2\cdot\sphericalangle 2=250^\circ$. Aflăm $\sphericalangle 1$ și $\sphericalangle 2$.
+Pasul 1. Scriu ce știu din paralelism: $\sphericalangle 1+\sphericalangle 2=180^\circ$ (interne de aceeași parte, $a\parallel b$).
+Pasul 2. Scad relațiile: $(\sphericalangle 1+2\cdot\sphericalangle 2)-(\sphericalangle 1+\sphericalangle 2)=250^\circ-180^\circ$, deci $\sphericalangle 2=70^\circ$.
+Pasul 3. $\sphericalangle 1=180^\circ-70^\circ=110^\circ$.
+Pasul 4. Verific în enunț: $110^\circ+2\cdot 70^\circ=110^\circ+140^\circ=250^\circ$. Corect.
+Atenție: $\sphericalangle 1+2\cdot\sphericalangle 2$ nu înseamnă $(\sphericalangle 1+\sphericalangle 2)\cdot 2$. Nu împărțim $250^\circ$ la $3$.
+-
+Dreptele paralele $a$ și $b$ sunt tăiate de secanta $c$. Unghiurile $\sphericalangle 1$ și $\sphericalangle 2$ sunt interne de aceeași parte a secantei, iar $\sphericalangle 1+3\cdot\sphericalangle 2=300^\circ$. Completați.
+a) Pasul 1: $\sphericalangle 1+\sphericalangle 2=$ …… (……………………………, $a\parallel b$).
+b) Pasul 2: scad relațiile: $2\cdot\sphericalangle 2=300^\circ-$ …… $=$ …… , deci $\sphericalangle 2=$ …… .
+c) Pasul 3: $\sphericalangle 1=$ …… .
+d) Pasul 4: verific: …… $+\,3\cdot$ …… $=$ …… .
+-
+Dreptele paralele $a$ și $b$ sunt tăiate de secanta $c$. Aflați măsurile unghiurilor $\sphericalangle 1$ și $\sphericalangle 2$ și verificați rezultatul în enunț.
+a) $\sphericalangle 1$ și $\sphericalangle 2$ sunt externe de aceeași parte a secantei și $2\cdot\sphericalangle 1+\sphericalangle 2=260^\circ$.
+b) $\sphericalangle 1$ și $\sphericalangle 2$ sunt alterne interne și $\sphericalangle 1+4\cdot\sphericalangle 2=200^\circ$.
+c) $\sphericalangle 1$ și $\sphericalangle 2$ sunt interne de aceeași parte a secantei și $\sphericalangle 1-\sphericalangle 2=36^\circ$. (Indicație: aici adunăm relațiile.)
+d) $\sphericalangle 1$ și $\sphericalangle 2$ sunt corespondente și $3\cdot\sphericalangle 1-\sphericalangle 2=104^\circ$.
+e) $\sphericalangle 1$ și $\sphericalangle 2$ sunt interne de aceeași parte a secantei și $\sphericalangle 1=4\cdot\sphericalangle 2$.
+D. Arăt că două drepte sunt paralele
+Model
+Dreptele $a$ și $b$ sunt tăiate de secanta $c$.
+Dacă $\sphericalangle 1$ și $\sphericalangle 2$ sunt alterne interne și $\sphericalangle 1=\sphericalangle 2=47^\circ$, scriem: unghiurile $\sphericalangle 1$ și $\sphericalangle 2$ sunt alterne interne față de dreptele $a$ și $b$ și secanta $c$, iar $\sphericalangle 1=\sphericalangle 2=47^\circ$, deci $a\parallel b$ (criteriul de paralelism).
+Dacă $\sphericalangle 1$ și $\sphericalangle 2$ sunt interne de aceeași parte a secantei, cu $\sphericalangle 1=72^\circ$ și $\sphericalangle 2=108^\circ$, scriem: $\sphericalangle 1+\sphericalangle 2=72^\circ+108^\circ=180^\circ$, iar unghiurile sunt interne de aceeași parte a secantei $c$, deci $a\parallel b$.
+-
+Dreptele $a$ și $b$ sunt tăiate de secanta $c$. Stabiliți dacă dreptele $a$ și $b$ sunt paralele și scrieți justificarea completă, ca în model.
+a) $\sphericalangle 1$ și $\sphericalangle 2$ sunt alterne externe, $\sphericalangle 1=64^\circ$, $\sphericalangle 2=64^\circ$.
+b) $\sphericalangle 1$ și $\sphericalangle 2$ sunt externe de aceeași parte a secantei, $\sphericalangle 1=64^\circ$, $\sphericalangle 2=116^\circ$.
+c) $\sphericalangle 1$ și $\sphericalangle 2$ sunt corespondente, $\sphericalangle 1=55^\circ$, $\sphericalangle 2=125^\circ$.
+d) $\sphericalangle 1$ și $\sphericalangle 2$ sunt alterne interne, $\sphericalangle 1=43^\circ 15'$, $\sphericalangle 2=43^\circ 15'$.
+e) $\sphericalangle 1$ și $\sphericalangle 2$ sunt externe de aceeași parte a secantei, $\sphericalangle 1=81^\circ 27'$, $\sphericalangle 2=98^\circ 33'$.
+f) $\sphericalangle 1$ și $\sphericalangle 2$ sunt interne de aceeași parte a secantei, $\sphericalangle 1=65^\circ 40'$, $\sphericalangle 2=115^\circ 20'$.
+g) $\sphericalangle 1$ și $\sphericalangle 2$ sunt alterne externe, $\sphericalangle 1=70^\circ$, $\sphericalangle 2=20^\circ$.
+-
+Dreptele paralele $a$ și $b$ sunt tăiate de secanta $c$. Calculați $\sphericalangle 2$.
+a) $\sphericalangle 1$ și $\sphericalangle 2$ sunt corespondente, $\sphericalangle 1=58^\circ 24'$.
+b) $\sphericalangle 1$ și $\sphericalangle 2$ sunt externe de aceeași parte a secantei, $\sphericalangle 1=68^\circ 24'$.
+c) $\sphericalangle 1$ și $\sphericalangle 2$ sunt interne de aceeași parte a secantei, $\sphericalangle 1=103^\circ 47'$.
+E. Scriu demonstrația pas cu pas
+Unghiuri adiacente suplementare, bisectoare și unghiuri alterne interne
+Model
+În figura de mai jos, $a\parallel b$, punctele $M$, $A$, $N$ sunt pe dreapta $a$, punctele $B$, $T$ sunt pe dreapta $b$, $\sphericalangle MAB=80^\circ$, iar semidreapta $(AT$ este bisectoarea unghiului $NAB$. a) Calculați $\sphericalangle NAT$. b) Arătați că $\sphericalangle ATB\equiv\sphericalangle TAB$.
+a) Punctele $M$, $A$, $N$ sunt coliniare, deci $\sphericalangle MAB$ și $\sphericalangle NAB$ sunt adiacente suplementare: $\sphericalangle NAB=180^\circ-80^\circ=100^\circ$. Semidreapta $(AT$ este bisectoarea unghiului $NAB$, deci $\sphericalangle NAT=\sphericalangle TAB=100^\circ:2=50^\circ$.
+b) $\sphericalangle ATB=\sphericalangle NAT=50^\circ$ (alterne interne, $a\parallel b$, secanta $AT$). Din a), $\sphericalangle TAB=50^\circ$. Deci $\sphericalangle ATB\equiv\sphericalangle TAB$.
+Atenție: $\sphericalangle NAB$ nu este egal cu $\sphericalangle MAB$. Cele două unghiuri sunt adiacente suplementare, nu opuse la vârf.
+-
+Aceeași figură, cu $\sphericalangle MAB=70^\circ$. Completați.
+a) Punctele $M$, $A$, $N$ sunt ……………, deci $\sphericalangle NAB=180^\circ-$ …… $=$ …… (unghiuri ……………………………). Semidreapta $(AT$ este ……………… unghiului $NAB$, deci $\sphericalangle NAT=\sphericalangle TAB=$ …… $:2=$ …… .
+b) $\sphericalangle ATB=\sphericalangle$ …… $=$ …… (unghiuri ……………………, $a\parallel b$, secanta ……). Cum $\sphericalangle TAB=$ …… , rezultă $\sphericalangle ATB\equiv\sphericalangle TAB$.
+-
+Aceeași figură, cu $\sphericalangle MAB=54^\circ$. Rezolvați singuri.
+a) Calculați $\sphericalangle NAT$.
+b) Arătați că $\sphericalangle ATB\equiv\sphericalangle TAB$.
+c) Calculați $\sphericalangle ABT$, scriind motivul.
+Coliniaritate cu axioma paralelelor
+Model
+În figura de mai jos, punctele $P$ și $R$ sunt pe dreapta $d$, $\sphericalangle AMP=\sphericalangle MPR=60^\circ$ și $\sphericalangle BMR=\sphericalangle MRP=45^\circ$. a) Arătați că $MA\parallel d$. b) Demonstrați că punctele $A$, $M$, $B$ sunt coliniare.
+a) Unghiurile $\sphericalangle AMP$ și $\sphericalangle MPR$ sunt alterne interne față de dreptele $MA$ și $d$ și secanta $PM$. Cum $\sphericalangle AMP=\sphericalangle MPR=60^\circ$, rezultă $MA\parallel d$ (criteriul de paralelism).
+b) Pasul 1. Unghiurile $\sphericalangle BMR$ și $\sphericalangle MRP$ sunt alterne interne față de dreptele $MB$ și $d$ și secanta $RM$. Cum $\sphericalangle BMR=\sphericalangle MRP=45^\circ$, rezultă $MB\parallel d$.
+Pasul 2. Prin punctul $M$ trece o singură paralelă la dreapta $d$ (axioma paralelelor). Deci dreptele $MA$ și $MB$ coincid, iar punctele $A$, $M$, $B$ sunt coliniare.
+Atenție: nu ajunge să scriem că punctele „par pe aceeași dreaptă” pe figură. Coliniaritatea se demonstrează.
+-
+Aceeași figură, cu $\sphericalangle AMP=\sphericalangle MPR=56^\circ$ și $\sphericalangle BMR=\sphericalangle MRP=48^\circ$. Completați.
+a) Unghiurile $\sphericalangle AMP$ și $\sphericalangle MPR$ sunt …………………… față de dreptele …… și …… și secanta …… . Cum $\sphericalangle AMP=\sphericalangle MPR=$ …… , rezultă …… $\parallel$ …… .
+b) Pasul 1: la fel, $\sphericalangle BMR$ și $\sphericalangle MRP$ sunt …………………… și sunt congruente, deci …… $\parallel d$. Pasul 2: prin punctul …… trece o singură ……………… la dreapta $d$ (……………………………). Deci dreptele $MA$ și $MB$ ……………, iar punctele $A$, $M$, $B$ sunt ……………… .
+-
+Aceeași figură, cu $\sphericalangle AMP=\sphericalangle MPR=62^\circ$ și $\sphericalangle BMR=\sphericalangle MRP=40^\circ$. Rezolvați singuri.
+a) Arătați că $MA\parallel d$.
+b) Demonstrați că punctele $A$, $M$, $B$ sunt coliniare.
+c) Folosind punctul b), calculați $\sphericalangle PMR$.
+Paralela auxiliară
+Model
+În figura de mai jos, $a\parallel b$, punctele $A$, $C$ sunt pe dreapta $a$, punctele $B$, $D$ sunt pe dreapta $b$, iar punctul $M$ este între cele două drepte. Se știe că $\sphericalangle CAM=40^\circ$ și $\sphericalangle DBM=35^\circ$. a) Construiți prin $M$ dreapta $e$, paralelă cu $a$, și justificați că $e\parallel b$. b) Calculați $\sphericalangle AMB$.
+a) Așez o latură a echerului pe dreapta $a$ și lipesc rigla de altă latură a lui. Glisez echerul de-a lungul riglei până când latura lui trece prin $M$ și trasez dreapta $e$. Avem $e\parallel a$ și $a\parallel b$, deci $e\parallel b$ (două drepte paralele cu a treia sunt paralele între ele).
+b) Fie $F$ un punct al dreptei $e$, în interiorul unghiului $AMB$.
+$\sphericalangle AMF=\sphericalangle CAM=40^\circ$ (alterne interne, $e\parallel a$, secanta $AM$).
+$\sphericalangle FMB=\sphericalangle DBM=35^\circ$ (alterne interne, $e\parallel b$, secanta $BM$).
+$\sphericalangle AMB=\sphericalangle AMF+\sphericalangle FMB=40^\circ+35^\circ=75^\circ$.
+-
+Aceeași figură, cu $\sphericalangle CAM=28^\circ$ și $\sphericalangle DBM=54^\circ$. Lucrați pe figură și completați.
+a) Construiți prin $M$ dreapta $e\parallel a$. Cum $e\parallel a$ și $a\parallel$ …… , rezultă $e\parallel$ …… (…………………………………………………).
+b) Alegeți pe $e$ un punct $F$ în interiorul unghiului $AMB$. $\sphericalangle AMF=\sphericalangle$ …… $=$ …… (alterne interne, $e\parallel$ …… , secanta …… ). $\sphericalangle FMB=\sphericalangle$ …… $=$ …… (…………………… , $e\parallel$ …… , secanta …… ). $\sphericalangle AMB=$ …… $+$ …… $=$ …… .
+-
+Aceeași figură, cu $\sphericalangle CAM=45^\circ$ și $\sphericalangle DBM=50^\circ$. Lucrați pe figură și calculați $\sphericalangle AMB$, scriind motivul fiecărei egalități.
+-
+Aceeași figură, în care se știe că $\sphericalangle AMB=100^\circ$ și $\sphericalangle CAM=36^\circ$. Calculați $\sphericalangle DBM$.
+
+--- EN ---
+
+The worksheet revisits parallel lines for grade 6, starting from frequent mistakes: recognising pairs of angles, the eight angles formed by two parallel lines and a transversal, finding two angles from two relations and the parallelism criteria. Each kind of proof has a solved model, a fill-in exercise and one to do alone.
+
+Q: How do I remember which pairs of angles are equal and which add up to 180°?
+A: If the lines are parallel, corresponding angles, alternate interior angles and alternate exterior angles are congruent. Angles on the same side of the transversal, interior or exterior, are supplementary, so they add up to 180°. In short: “corresponding” and “alternate” mean equal, “same side” means a sum of 180°.
+Q: How do I show that two lines are parallel?
+A: Find a transversal and a pair of angles formed with it. If two corresponding or alternate angles are congruent, or two angles on the same side of the transversal add up to 180°, the lines are parallel. Always write the name of the pair, the lines and the transversal. Lines that seem not to meet in the drawing are not a justification.
+Q: How do I prove that three points are collinear with the parallel postulate?
+A: First show that the lines MA and MB are both parallel to the same line d, usually with congruent alternate interior angles. Then use the parallel postulate: through the point M there is only one parallel to d. So MA and MB coincide, and A, M and B lie on the same line.
+
+By the end of this worksheet I will be able to
+- recognise the pairs of angles formed by two lines and a transversal, even when the lines and the transversal change roles;
+- find all eight angles formed by two parallel lines and a transversal;
+- find two angles from two relations by subtracting the relations, and check the result;
+- show that two lines are parallel, writing the reason for every equality;
+- prove that three points are collinear with the parallel postulate;
+- find an angle with the help of an auxiliary parallel line.
+What I need to know
+Two lines $a$ and $b$ cut by the transversal $c$ form eight angles, four around each intersection point. The angles between the lines $a$ and $b$ are called interior, and the others exterior.
+Pair of angles
+How I recognise it
+If $a\parallel b$, the angles are
+corresponding
+one interior, one exterior, on the same side of the transversal
+congruent
+alternate interior
+both interior, on opposite sides of the transversal
+congruent
+alternate exterior
+both exterior, on opposite sides of the transversal
+congruent
+interior on the same side of the transversal
+both interior, on the same side of the transversal
+supplementary (sum $180^\circ$)
+exterior on the same side of the transversal
+both exterior, on the same side of the transversal
+supplementary (sum $180^\circ$)
+Remember
+- Short rule: “corresponding” and “alternate” mean equal angles; “on the same side of the transversal” means angles whose sum is $180^\circ$.
+- Pairs of angles have names even when the lines are not parallel. The equality or the sum of $180^\circ$ holds only when the lines are parallel.
+- Parallelism criterion: if two corresponding or alternate angles are congruent, or if two angles on the same side of the transversal add up to $180^\circ$, then the lines are parallel.
+- Parallel postulate: through a point outside a line there is only one parallel to that line.
+- Two lines parallel to a third line are parallel to each other: if $a\parallel c$ and $b\parallel c$, then $a\parallel b$.
+- That two lines “have no common point” cannot be checked on a drawing. Parallelism is justified with a pair of angles or with the parallel postulate.
+- How I write a justification: after every equality I write the reason in brackets, for example: $\sphericalangle 1=\sphericalangle 2$ (alternate interior, $a\parallel b$, transversal $c$).
+Exercises
+A. I recognise the pairs of angles
+Method
+1) I find the two lines and the transversal (the line that cuts both of them). 2) For each angle: is it interior (between the two lines) or exterior? 3) Are the two angles on the same side of the transversal or on opposite sides? Then I read the name of the pair in the table.
+-
+Write T (true) or F (false).
+No.
+Statement
+T / F
+a)
+Two corresponding angles formed by two parallel lines and a transversal are congruent.
+b)
+Two alternate interior angles formed by two parallel lines and a transversal are supplementary.
+c)
+Two interior angles on the same side of the transversal, formed by two parallel lines, add up to $180^\circ$.
+d)
+Two exterior angles on the same side of the transversal, formed by two parallel lines, are congruent.
+e)
+If two alternate exterior angles measure $70^\circ$ and $110^\circ$, then the lines are parallel.
+f)
+If two corresponding angles both measure $47^\circ$, then the lines are parallel.
+g)
+If $a\parallel b$, two alternate interior angles can measure $107^\circ$ and $73^\circ$.
+h)
+Through the point $A$, outside the line $d$, there are two lines parallel to $d$.
+i)
+If the lines $a$ and $b$ are not parallel, they do not form alternate interior angles with a transversal.
+j)
+If $a\parallel c$ and $b\parallel c$, then $a\parallel b$.
+-
+In the figure below, the lines $a$ and $b$ are parallel, and the lines $c$ and $d$ cut them. Fill in the table. The first row is filled in as a model.
+Angles
+The two lines
+Transversal
+Name of the pair
+$\sphericalangle 4$ and $\sphericalangle 10$
+$a$ and $b$
+$c$
+alternate interior
+$\sphericalangle 1$ and $\sphericalangle 9$
+$a$ and $b$
+$c$
+$\sphericalangle 3$ and $\sphericalangle 9$
+$a$ and $b$
+$c$
+$\sphericalangle 2$ and $\sphericalangle 12$
+$a$ and $b$
+$c$
+$\sphericalangle 8$ and $\sphericalangle 13$
+$a$ and $b$
+$d$
+$\sphericalangle 6$ and $\sphericalangle 16$
+$a$ and $b$
+$d$
+$\sphericalangle 1$ and $\sphericalangle 7$
+$c$ and $d$
+$a$
+$\sphericalangle 2$ and $\sphericalangle 5$
+$c$ and $d$
+$a$
+$\sphericalangle 1$ and $\sphericalangle 6$
+$c$ and $d$
+$a$
+$\sphericalangle 4$ and $\sphericalangle 8$
+$c$ and $d$
+$a$
+$\sphericalangle 9$ and $\sphericalangle 14$
+$c$ and $d$
+$b$
+$\sphericalangle 12$ and $\sphericalangle 16$
+$c$ and $d$
+$b$
+-
+Using the figure in exercise 2, fill in the blanks.
+a) The angle that forms a pair of alternate interior angles with $\sphericalangle 7$, for the lines $a$ and $b$ and the transversal $d$, is $\sphericalangle$ ……
+b) The angle that forms a pair of corresponding angles with $\sphericalangle 8$, for the lines $a$ and $b$ and the transversal $d$, is $\sphericalangle$ ……
+c) The angle that forms a pair of interior angles on the same side of the transversal with $\sphericalangle 4$, for the lines $a$ and $b$ and the transversal $c$, is $\sphericalangle$ ……
+d) The angle that forms a pair of alternate exterior angles with $\sphericalangle 2$, for the lines $c$ and $d$ and the transversal $a$, is $\sphericalangle$ ……
+-
+In the figure below, the lines $a$ and $b$ are not parallel, and the line $c$ cuts them.
+a) Write the names of the pairs: $\sphericalangle 3$ and $\sphericalangle 5$; $\sphericalangle 1$ and $\sphericalangle 5$; $\sphericalangle 2$ and $\sphericalangle 8$; $\sphericalangle 4$ and $\sphericalangle 5$.
+b) With the protractor we got $\sphericalangle 3=62^\circ$ and $\sphericalangle 5=73^\circ$. What do these measures show about the lines $a$ and $b$? Justify.
+B. The eight angles formed by two parallel lines and a transversal
+-
+In the figure below, the lines $a$ and $b$ are parallel, the line $c$ is a transversal, and $\sphericalangle 1=62^\circ$.
+Fill in the table. The first three rows are filled in as a model.
+Angle
+Measure
+Reason
+$\sphericalangle 2$
+$118^\circ$
+adjacent supplementary to $\sphericalangle 1$
+$\sphericalangle 3$
+$62^\circ$
+vertical to $\sphericalangle 1$
+$\sphericalangle 5$
+$62^\circ$
+corresponding to $\sphericalangle 1$ ($a\parallel b$, transversal $c$)
+$\sphericalangle 4$
+$\sphericalangle 6$
+$\sphericalangle 7$
+$\sphericalangle 8$
+a) Which of the eight angles are acute? Which are obtuse?
+b) Find the sum of the acute angles, the sum of the obtuse angles and the sum of all eight angles.
+-
+The parallel lines $a$ and $b$ are cut by the transversal $c$. One of the eight angles formed measures $50^\circ$. Find the sum of the measures of all the obtuse angles formed.
+-
+The parallel lines $a$ and $b$ are cut by the transversal $c$. The sum of two of the acute angles formed is $76^\circ$. Find the measures of the eight angles and the sum of the measures of the obtuse angles.
+-
+The parallel lines $a$ and $b$ are cut by the transversal $c$. One of the angles formed is three times another angle formed, which is not congruent to it. Find the measures of the eight angles and the sum of the measures of the acute angles.
+C. I find two angles from two relations
+Model
+The parallel lines $a$ and $b$ are cut by the transversal $c$. The angles $\sphericalangle 1$ and $\sphericalangle 2$ are interior angles on the same side of the transversal, and $\sphericalangle 1+2\cdot\sphericalangle 2=250^\circ$. We find $\sphericalangle 1$ and $\sphericalangle 2$.
+Step 1. I write what I know from parallelism: $\sphericalangle 1+\sphericalangle 2=180^\circ$ (interior on the same side, $a\parallel b$).
+Step 2. I subtract the relations: $(\sphericalangle 1+2\cdot\sphericalangle 2)-(\sphericalangle 1+\sphericalangle 2)=250^\circ-180^\circ$, so $\sphericalangle 2=70^\circ$.
+Step 3. $\sphericalangle 1=180^\circ-70^\circ=110^\circ$.
+Step 4. I check in the statement: $110^\circ+2\cdot 70^\circ=110^\circ+140^\circ=250^\circ$. Correct.
+Careful: $\sphericalangle 1+2\cdot\sphericalangle 2$ does not mean $(\sphericalangle 1+\sphericalangle 2)\cdot 2$. We do not divide $250^\circ$ by $3$.
+-
+The parallel lines $a$ and $b$ are cut by the transversal $c$. The angles $\sphericalangle 1$ and $\sphericalangle 2$ are interior angles on the same side of the transversal, and $\sphericalangle 1+3\cdot\sphericalangle 2=300^\circ$. Fill in.
+a) Step 1: $\sphericalangle 1+\sphericalangle 2=$ …… (……………………………, $a\parallel b$).
+b) Step 2: I subtract the relations: $2\cdot\sphericalangle 2=300^\circ-$ …… $=$ …… , so $\sphericalangle 2=$ …… .
+c) Step 3: $\sphericalangle 1=$ …… .
+d) Step 4: I check: …… $+\,3\cdot$ …… $=$ …… .
+-
+The parallel lines $a$ and $b$ are cut by the transversal $c$. Find the measures of the angles $\sphericalangle 1$ and $\sphericalangle 2$ and check the result in the statement.
+a) $\sphericalangle 1$ and $\sphericalangle 2$ are exterior angles on the same side of the transversal and $2\cdot\sphericalangle 1+\sphericalangle 2=260^\circ$.
+b) $\sphericalangle 1$ and $\sphericalangle 2$ are alternate interior angles and $\sphericalangle 1+4\cdot\sphericalangle 2=200^\circ$.
+c) $\sphericalangle 1$ and $\sphericalangle 2$ are interior angles on the same side of the transversal and $\sphericalangle 1-\sphericalangle 2=36^\circ$. (Hint: here we add the relations.)
+d) $\sphericalangle 1$ and $\sphericalangle 2$ are corresponding angles and $3\cdot\sphericalangle 1-\sphericalangle 2=104^\circ$.
+e) $\sphericalangle 1$ and $\sphericalangle 2$ are interior angles on the same side of the transversal and $\sphericalangle 1=4\cdot\sphericalangle 2$.
+D. I show that two lines are parallel
+Model
+The lines $a$ and $b$ are cut by the transversal $c$.
+If $\sphericalangle 1$ and $\sphericalangle 2$ are alternate interior angles and $\sphericalangle 1=\sphericalangle 2=47^\circ$, we write: the angles $\sphericalangle 1$ and $\sphericalangle 2$ are alternate interior angles for the lines $a$ and $b$ and the transversal $c$, and $\sphericalangle 1=\sphericalangle 2=47^\circ$, so $a\parallel b$ (parallelism criterion).
+If $\sphericalangle 1$ and $\sphericalangle 2$ are interior angles on the same side of the transversal, with $\sphericalangle 1=72^\circ$ and $\sphericalangle 2=108^\circ$, we write: $\sphericalangle 1+\sphericalangle 2=72^\circ+108^\circ=180^\circ$, and the angles are interior on the same side of the transversal $c$, so $a\parallel b$.
+-
+The lines $a$ and $b$ are cut by the transversal $c$. Decide whether the lines $a$ and $b$ are parallel and write the full justification, as in the model.
+a) $\sphericalangle 1$ and $\sphericalangle 2$ are alternate exterior, $\sphericalangle 1=64^\circ$, $\sphericalangle 2=64^\circ$.
+b) $\sphericalangle 1$ and $\sphericalangle 2$ are exterior on the same side of the transversal, $\sphericalangle 1=64^\circ$, $\sphericalangle 2=116^\circ$.
+c) $\sphericalangle 1$ and $\sphericalangle 2$ are corresponding, $\sphericalangle 1=55^\circ$, $\sphericalangle 2=125^\circ$.
+d) $\sphericalangle 1$ and $\sphericalangle 2$ are alternate interior, $\sphericalangle 1=43^\circ 15'$, $\sphericalangle 2=43^\circ 15'$.
+e) $\sphericalangle 1$ and $\sphericalangle 2$ are exterior on the same side of the transversal, $\sphericalangle 1=81^\circ 27'$, $\sphericalangle 2=98^\circ 33'$.
+f) $\sphericalangle 1$ and $\sphericalangle 2$ are interior on the same side of the transversal, $\sphericalangle 1=65^\circ 40'$, $\sphericalangle 2=115^\circ 20'$.
+g) $\sphericalangle 1$ and $\sphericalangle 2$ are alternate exterior, $\sphericalangle 1=70^\circ$, $\sphericalangle 2=20^\circ$.
+-
+The parallel lines $a$ and $b$ are cut by the transversal $c$. Find $\sphericalangle 2$.
+a) $\sphericalangle 1$ and $\sphericalangle 2$ are corresponding, $\sphericalangle 1=58^\circ 24'$.
+b) $\sphericalangle 1$ and $\sphericalangle 2$ are exterior on the same side of the transversal, $\sphericalangle 1=68^\circ 24'$.
+c) $\sphericalangle 1$ and $\sphericalangle 2$ are interior on the same side of the transversal, $\sphericalangle 1=103^\circ 47'$.
+E. I write the proof step by step
+Adjacent supplementary angles, the angle bisector and alternate interior angles
+Model
+In the figure below, $a\parallel b$, the points $M$, $A$, $N$ are on the line $a$, the points $B$, $T$ are on the line $b$, $\sphericalangle MAB=80^\circ$, and the ray $(AT$ is the bisector of the angle $NAB$. a) Find $\sphericalangle NAT$. b) Show that $\sphericalangle ATB\equiv\sphericalangle TAB$.
+a) The points $M$, $A$, $N$ are collinear, so $\sphericalangle MAB$ and $\sphericalangle NAB$ are adjacent supplementary angles: $\sphericalangle NAB=180^\circ-80^\circ=100^\circ$. The ray $(AT$ is the bisector of the angle $NAB$, so $\sphericalangle NAT=\sphericalangle TAB=100^\circ:2=50^\circ$.
+b) $\sphericalangle ATB=\sphericalangle NAT=50^\circ$ (alternate interior, $a\parallel b$, transversal $AT$). From a), $\sphericalangle TAB=50^\circ$. So $\sphericalangle ATB\equiv\sphericalangle TAB$.
+Careful: $\sphericalangle NAB$ is not equal to $\sphericalangle MAB$. The two angles are adjacent supplementary, not vertical angles.
+-
+The same figure, with $\sphericalangle MAB=70^\circ$. Fill in.
+a) The points $M$, $A$, $N$ are ……………, so $\sphericalangle NAB=180^\circ-$ …… $=$ …… (…………………………… angles). The ray $(AT$ is the ……………… of the angle $NAB$, so $\sphericalangle NAT=\sphericalangle TAB=$ …… $:2=$ …… .
+b) $\sphericalangle ATB=\sphericalangle$ …… $=$ …… (…………………… angles, $a\parallel b$, transversal ……). Since $\sphericalangle TAB=$ …… , we get $\sphericalangle ATB\equiv\sphericalangle TAB$.
+-
+The same figure, with $\sphericalangle MAB=54^\circ$. Solve it on your own.
+a) Find $\sphericalangle NAT$.
+b) Show that $\sphericalangle ATB\equiv\sphericalangle TAB$.
+c) Find $\sphericalangle ABT$, writing the reason.
+Collinearity with the parallel postulate
+Model
+In the figure below, the points $P$ and $R$ are on the line $d$, $\sphericalangle AMP=\sphericalangle MPR=60^\circ$ and $\sphericalangle BMR=\sphericalangle MRP=45^\circ$. a) Show that $MA\parallel d$. b) Prove that the points $A$, $M$, $B$ are collinear.
+a) The angles $\sphericalangle AMP$ and $\sphericalangle MPR$ are alternate interior angles for the lines $MA$ and $d$ and the transversal $PM$. Since $\sphericalangle AMP=\sphericalangle MPR=60^\circ$, we get $MA\parallel d$ (parallelism criterion).
+b) Step 1. The angles $\sphericalangle BMR$ and $\sphericalangle MRP$ are alternate interior angles for the lines $MB$ and $d$ and the transversal $RM$. Since $\sphericalangle BMR=\sphericalangle MRP=45^\circ$, we get $MB\parallel d$.
+Step 2. Through the point $M$ there is only one parallel to the line $d$ (parallel postulate). So the lines $MA$ and $MB$ coincide, and the points $A$, $M$, $B$ are collinear.
+Careful: it is not enough to write that the points “seem to be on the same line” in the drawing. Collinearity must be proved.
+-
+The same figure, with $\sphericalangle AMP=\sphericalangle MPR=56^\circ$ and $\sphericalangle BMR=\sphericalangle MRP=48^\circ$. Fill in.
+a) The angles $\sphericalangle AMP$ and $\sphericalangle MPR$ are …………………… for the lines …… and …… and the transversal …… . Since $\sphericalangle AMP=\sphericalangle MPR=$ …… , we get …… $\parallel$ …… .
+b) Step 1: in the same way, $\sphericalangle BMR$ and $\sphericalangle MRP$ are …………………… and they are congruent, so …… $\parallel d$. Step 2: through the point …… there is only one ……………… to the line $d$ (……………………………). So the lines $MA$ and $MB$ ……………, and the points $A$, $M$, $B$ are ……………… .
+-
+The same figure, with $\sphericalangle AMP=\sphericalangle MPR=62^\circ$ and $\sphericalangle BMR=\sphericalangle MRP=40^\circ$. Solve it on your own.
+a) Show that $MA\parallel d$.
+b) Prove that the points $A$, $M$, $B$ are collinear.
+c) Using b), find $\sphericalangle PMR$.
+The auxiliary parallel line
+Model
+In the figure below, $a\parallel b$, the points $A$, $C$ are on the line $a$, the points $B$, $D$ are on the line $b$, and the point $M$ is between the two lines. We know that $\sphericalangle CAM=40^\circ$ and $\sphericalangle DBM=35^\circ$. a) Construct through $M$ the line $e$, parallel to $a$, and justify that $e\parallel b$. b) Find $\sphericalangle AMB$.
+a) I place one side of the set square on the line $a$ and put the ruler against another side of it. I slide the set square along the ruler until its side passes through $M$ and I draw the line $e$. We have $e\parallel a$ and $a\parallel b$, so $e\parallel b$ (two lines parallel to a third line are parallel to each other).
+b) Let $F$ be a point of the line $e$, inside the angle $AMB$.
+$\sphericalangle AMF=\sphericalangle CAM=40^\circ$ (alternate interior, $e\parallel a$, transversal $AM$).
+$\sphericalangle FMB=\sphericalangle DBM=35^\circ$ (alternate interior, $e\parallel b$, transversal $BM$).
+$\sphericalangle AMB=\sphericalangle AMF+\sphericalangle FMB=40^\circ+35^\circ=75^\circ$.
+-
+The same figure, with $\sphericalangle CAM=28^\circ$ and $\sphericalangle DBM=54^\circ$. Work on the figure and fill in.
+a) Construct through $M$ the line $e\parallel a$. Since $e\parallel a$ and $a\parallel$ …… , we get $e\parallel$ …… (…………………………………………………).
+b) Choose on $e$ a point $F$ inside the angle $AMB$. $\sphericalangle AMF=\sphericalangle$ …… $=$ …… (alternate interior, $e\parallel$ …… , transversal …… ). $\sphericalangle FMB=\sphericalangle$ …… $=$ …… (…………………… , $e\parallel$ …… , transversal …… ). $\sphericalangle AMB=$ …… $+$ …… $=$ …… .
+-
+The same figure, with $\sphericalangle CAM=45^\circ$ and $\sphericalangle DBM=50^\circ$. Work on the figure and find $\sphericalangle AMB$, writing the reason for every equality.
+-
+The same figure, where we know that $\sphericalangle AMB=100^\circ$ and $\sphericalangle CAM=36^\circ$. Find $\sphericalangle DBM$.
+
+---
+
 ### Fișă recapitulativă 1: numere naturale și fracții
 - Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-recapitulativa-1-numere-naturale-fractii-1009
 - Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-recapitulativa-1-numere-naturale-fractii-1009
