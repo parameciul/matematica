@@ -30,6 +30,9 @@ https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
 /package-lock.json
   X-Robots-Tag: noindex
+# The Worker configuration of the move to mqgrader.ro (served by Pages too).
+/wrangler.jsonc
+  X-Robots-Tag: noindex
 # Static assets and PDFs cache for one day in the browser (audit F4).
 # Safe: every page links an asset with a ?v=<content hash>, so a changed
 # file is a new URL and a returning reader never pairs it with an old one.

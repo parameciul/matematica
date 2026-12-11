@@ -1,10 +1,13 @@
-// Cloudflare Worker with static assets: the site under a folder of
-// mqgrader.ro. Wrangler 4.148 or later (assets.base_path).
+// Cloudflare Worker with static assets only: the public site under a folder
+// of mqgrader.ro. Wrangler 4.148 or later (assets.base_path).
 //
-// The folder lives in three lines of this file: assets.base_path, the two
-// routes and run_worker_first. tools/build_worker.mjs reads base_path and the
-// route host from here to make the site address, and tests/build_worker.test.mjs
-// fails when the three disagree. Test move: /math-test. Real move: /math.
+// No script, no secrets. The admin (tm25mlg/) is not in this Worker: it
+// stays on the Pages project at lauramiron.mqgrader.ro/tm25mlg/, behind its
+// own Access application (tools/build_worker.mjs says why).
+//
+// The folder lives in two places of this file: assets.base_path and the two
+// routes. tools/build_worker.mjs reads both to make the site address, and
+// fails when they disagree. Test move: /math-test. Real move: /math.
 //
 // The Cloudflare Pages project builds this repository too. Pages reads a root
 // Wrangler file as its own configuration only when it has
@@ -12,11 +15,10 @@
 // warning (docs/math-test-checklist.md checks the Pages build log).
 {
   "name": "lauramiron-math",
-  "main": "worker/index.mjs",
   "compatibility_date": "2026-12-01",
 
-  // No *.workers.dev address and no preview addresses: there, the admin pages
-  // and the answer keys would sit outside the Cloudflare Access application.
+  // The site answers only on its route: no *.workers.dev address and no
+  // preview addresses.
   "workers_dev": false,
   "preview_urls": false,
 
@@ -35,20 +37,10 @@
 
   "assets": {
     "directory": ".worker-dist",
-    "binding": "ASSETS",
     "base_path": "/math-test",
     // Clean addresses like Cloudflare Pages: clasa-9 serves clasa-9.html.
     "html_handling": "auto-trailing-slash",
     // The nearest 404.html: en/404.html for English addresses.
-    "not_found_handling": "404-page",
-    // Only the admin API runs the script. Every other request is a free
-    // static request.
-    "run_worker_first": ["/math-test/tm25mlg/api/*"]
-  },
-
-  // The admin API settings are set in the dashboard as secrets, never in
-  // this public file: GITHUB_TOKEN, DATA_BRANCH, ADMIN_EMAILS,
-  // ACCESS_TEAM_DOMAIN, ACCESS_AUD. A deploy keeps secrets; keep_vars also
-  // keeps any of them that was added as a plain variable by mistake.
-  "keep_vars": true
+    "not_found_handling": "404-page"
+  }
 }
