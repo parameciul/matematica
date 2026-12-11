@@ -34,6 +34,11 @@
 # Not-visible materials (hidden or scheduled): 302 to their grade page.
 # Visibility is resolved at build time, so these lines change only when
 # a material is hidden, scheduled or revealed.
+/materiale/fisa-lucru-modulul-unui-numar-real-1012 /clasa-9 302
+/materiale/fisa-lucru-modulul-unui-numar-real-1012.html /clasa-9 302
+/en/materiale/fisa-lucru-modulul-unui-numar-real-1012 /en/clasa-9 302
+/en/materiale/fisa-lucru-modulul-unui-numar-real-1012.html /en/clasa-9 302
+/materiale/pdf/fisa-lucru-modulul-unui-numar-real-1012.pdf /clasa-9 302
 /materiale/joc-stafeta-pe-echipe-1013 /clasa-6 302
 /materiale/joc-stafeta-pe-echipe-1013.html /clasa-6 302
 /en/materiale/joc-stafeta-pe-echipe-1013 /en/clasa-6 302
