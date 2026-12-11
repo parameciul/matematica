@@ -16,7 +16,7 @@ const VALIDATOR = join(REPO, 'tests', 'validate.mjs');
 // skips dot-dirs, docs, tests and tools; the generator only reads data,
 // pages and assets), but copying them costs ~0.5s per test (video/ alone is
 // ~300MB in ~7000 files).
-const SKIP = [/\.git([/\\]|$)/, /\.work([/\\]|$)/, /\.venv([/\\]|$)/, /__pycache__/, /\.pytest_cache/, /SEO Improvements plan\.md$/,
+const SKIP = [/\.git([/\\]|$)/, /\.worker-dist/, /\.wrangler([/\\]|$)/, /\.work([/\\]|$)/, /\.venv([/\\]|$)/, /__pycache__/, /\.pytest_cache/, /SEO Improvements plan\.md$/,
   /[\\/]video([/\\]|$)/, /[\\/]docs([/\\]|$)/, /[\\/]\.claude([/\\]|$)/, /[\\/]\.superpowers([/\\]|$)/];
 const skipPath = (src) => !SKIP.some((re) => re.test(src));
 const SAMPLE = 'sample-material';

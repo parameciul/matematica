@@ -14,7 +14,7 @@ const RESULTS = join(REPO, 'tools', 'results.mjs');
 // video/, docs/, .claude/ and .superpowers/ are never read by the tools, the
 // generator or the validator: skipping them saves ~0.5s of copy per test
 // (video/ alone is ~300MB in ~7000 files).
-const SKIP = [/\.git([/\\]|$)/, /\.work([/\\]|$)/, /node_modules/, /\.venv([/\\]|$)/, /__pycache__/, /\.pytest_cache/,
+const SKIP = [/\.git([/\\]|$)/, /\.worker-dist/, /\.wrangler([/\\]|$)/, /\.work([/\\]|$)/, /node_modules/, /\.venv([/\\]|$)/, /__pycache__/, /\.pytest_cache/,
   /[\\/]video([/\\]|$)/, /[\\/]docs([/\\]|$)/, /[\\/]\.claude([/\\]|$)/, /[\\/]\.superpowers([/\\]|$)/];
 
 function run(root, tool, args) {

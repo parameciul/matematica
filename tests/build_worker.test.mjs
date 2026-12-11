@@ -139,6 +139,7 @@ test('buildCsp: no inline or wildcard scripts, exact KaTeX files, YouTube frames
   assert.deepEqual(directives['script-src'], [
     'https://mqgrader.ro/math-test/assets/js/',
     'https://mqgrader.ro/math-test/tm25mlg/',
+    'https://mqgrader.ro/math-test/sitemap.xsl',
     'https://cdn.jsdelivr.net/npm/katex@0.18.1/dist/katex.min.js',
     'https://cdn.jsdelivr.net/npm/katex@0.18.1/dist/contrib/auto-render.min.js',
     "'sha256-abc='",

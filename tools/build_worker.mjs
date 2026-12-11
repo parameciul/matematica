@@ -164,7 +164,8 @@ export function buildCsp({ siteUrl, katexVersion, scriptHashes }) {
   const katex = `https://cdn.jsdelivr.net/npm/katex@${katexVersion}/dist/`;
   return [
     "default-src 'none'",
-    `script-src ${siteUrl}assets/js/ ${siteUrl}tm25mlg/ ${katex}katex.min.js ${katex}contrib/auto-render.min.js ${scriptHashes.join(' ')}`.trim(),
+    // sitemap.xsl: browsers check an XSLT stylesheet against script-src.
+    `script-src ${siteUrl}assets/js/ ${siteUrl}tm25mlg/ ${siteUrl}sitemap.xsl ${katex}katex.min.js ${katex}contrib/auto-render.min.js ${scriptHashes.join(' ')}`.trim(),
     // KaTeX output and the page scripts set inline styles.
     `style-src ${siteUrl} 'unsafe-inline' https://fonts.googleapis.com ${katex}katex.min.css`,
     `font-src ${siteUrl} https://fonts.gstatic.com ${katex}fonts/`,

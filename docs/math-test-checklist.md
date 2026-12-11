@@ -11,7 +11,7 @@ What the branch holds:
 ## A. Hard stop before the first deploy
 
 The answer keys (`tm25mlg/raspunsuri/`) are static files. Only Cloudflare Access protects them.
-**Do not create the Worker until A1 and A2 pass.**
+**Do not create the Worker until steps 1 and 2 below pass.**
 
 1. Zero Trust → Access → Applications → Add → Self-hosted.
    - Domain: `mqgrader.ro`, path: `math-test/tm25mlg`.
@@ -20,6 +20,13 @@ The answer keys (`tm25mlg/raspunsuri/`) are static files. Only Cloudflare Access
 2. Check, in a private window (logged out): open `https://mqgrader.ro/math-test/tm25mlg/raspunsuri/`.
    - It must show the Access login page. Any other page = stop.
 3. Rules → Settings → URL normalization: "Normalize incoming URLs" must be on. Then Access and the Worker see the same path.
+
+## A2. Push the branch, then read the Pages log
+
+1. Push the branch `claude/math-test-worker-94cccd` to GitHub. Workers Builds needs it there.
+2. The push also starts a Pages preview build of this branch (project `lauramiron`). Open its build log.
+   - It should say that it skips `wrangler.jsonc` (no `pages_build_output_dir`), and the build passes.
+   - If Pages uses the file instead, or the build fails: stop and tell the AI. The live site depends on Pages until Step 3.
 
 ## B. Make the Worker (this is the first deploy)
 
@@ -41,7 +48,7 @@ Worker → Settings → Variables and Secrets. Add all five as type **Secret** (
 | Name | Value |
 | --- | --- |
 | `ACCESS_TEAM_DOMAIN` | your team domain, for example `<team>.cloudflareaccess.com` |
-| `ACCESS_AUD` | the AUD tag from A1 (not the Pages one) |
+| `ACCESS_AUD` | the AUD tag from step A.1 (not the Pages one) |
 | `ADMIN_EMAILS` | Laura's admin email (comma-separated list) |
 | `GITHUB_TOKEN` | a fine-grained token: Contents read and write on `parameciul/matematica` |
 | `DATA_BRANCH` | `claude/math-test-worker-94cccd` |
@@ -78,7 +85,8 @@ The rest of mqgrader.ro:
 
 The admin, logged out (private window):
 - [ ] Every one of these shows the Access login: `/math-test/tm25mlg`, `/math-test/tm25mlg/`, `/math-test/tm25mlg/index.html`, `/math-test/tm25mlg/rezultate`, `/math-test/tm25mlg/raspunsuri/fisa-lucru-progresii-geometrice-1042`, `/math-test/tm25mlg/api/materials`.
-- [ ] The same for odd spellings: `/math-test/tm25ml%67/`, `/math-test//tm25mlg/`, `/math-test/./tm25mlg/`, `/math-test/TM25MLG/` (login page or 404; never the file).
+- [ ] The same for odd spellings: `/math-test/tm25ml%67/`, `/math-test/tm25mlg%2Fraspunsuri/fisa-lucru-progresii-geometrice-1042`, `/math-test//tm25mlg/`, `/math-test/./tm25mlg/`, `/math-test/TM25MLG/` (login page, a redirect to the plain address, or 404; never the file).
+  - Expected: Cloudflare's asset server redirects an odd spelling to the plain address before it serves a file, and Access catches the plain address.
 - [ ] There is no `lauramiron-math.<account>.workers.dev` address (it must not answer).
 
 The admin, logged in as Laura:
@@ -90,6 +98,5 @@ The admin, logged in as Laura:
 ## E. After the test
 
 - Write down what failed.
-- Remove the two routes (or delete the Worker `lauramiron-math`), so `/math-test` does not stay online. Delete the Access application of A1 with it.
-- Before a merge to `main`: the Pages build log of this branch should say that it skips `wrangler.jsonc` (no `pages_build_output_dir`). If Pages uses the file instead, stop and tell the AI.
+- Remove the two routes (or delete the Worker `lauramiron-math`), so `/math-test` does not stay online. Delete the Access application of step A.1 with it.
 - Step 3 (the real move) changes `/math-test` to `/math` in `wrangler.jsonc` (3 places). `noindex` then goes away by itself.
