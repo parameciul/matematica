@@ -32,7 +32,22 @@ const Clips = require('../assets/js/clips-core.js');
 export const ADMIN_FOLDER = 'tm25mlg';
 
 // The one place the public address lives. A custom domain later = a one-line change.
-export const SITE_URL = 'https://lauramiron.mqgrader.ro/';
+export const LIVE_SITE_URL = 'https://lauramiron.mqgrader.ro/';
+
+// A copy of the site for another address (the Worker test build,
+// tools/build_worker.mjs) sets MATH_SITE_URL before it loads this module.
+// The committed files always use LIVE_SITE_URL: with the variable set,
+// --check and the validator report every page as stale.
+export function siteUrlFrom(value) {
+  const raw = String(value || '').trim();
+  if (!raw) return LIVE_SITE_URL;
+  if (!/^https?:\/\/[a-z0-9.-]+(:\d+)?(\/[a-z0-9._-]+)*\/$/i.test(raw)) {
+    throw new Error(`MATH_SITE_URL must be an http(s) URL that ends with "/": ${raw}`);
+  }
+  return raw;
+}
+
+export const SITE_URL = siteUrlFrom(process.env.MATH_SITE_URL);
 
 // KaTeX for material pages. Material pages must load exactly this version;
 // tests/validate.mjs checks it.
