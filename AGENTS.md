@@ -3,7 +3,7 @@
 Math materials site for Laura Miron (math teacher, Liceul William Shakespeare, Timișoara).
 Grades 5-12. Romanian by default, with an English switch. Plain HTML/CSS/JS: no build step, no npm dependencies.
 
-- Live: https://lauramiron.mqgrader.ro/ (the old https://lauramiron.pages.dev/ redirects there with 301; branch previews stay at `https://<branch>.lauramiron.pages.dev/`)
+- Live: https://mqgrader.ro/math/ (Worker `lauramiron-math`, static assets, `wrangler.jsonc`). The admin stays at https://lauramiron.mqgrader.ro/tm25mlg/ (Pages project `lauramiron`, Cloudflare Access); every other address of that host and of https://lauramiron.pages.dev/ redirects to `/math/` with 301. Branch previews stay at `https://<branch>.lauramiron.pages.dev/`.
 - Repo: https://github.com/parameciul/matematica (public)
 - Design: `docs/superpowers/specs/2026-09-15-real-content-structure-design.md`
 
@@ -72,7 +72,7 @@ Content is sorted per grade, never per school class (9R2, 6E2). Topics hold mate
 
 ## Deploy
 
-Cloudflare Pages project `lauramiron` deploys every push to `main` in about 1 minute.
+Every push to `main` deploys twice, in about 1 minute: the Worker `lauramiron-math` (the public site; Wrangler runs the validator and `tools/build_worker.mjs`) and the Pages project `lauramiron` (the admin).
 Build settings: preset `None`, build command `node tests/validate.mjs`, output directory `/`. If the validator fails, the deploy stops and the old site stays live.
 A push to another branch gets a preview at `https://<branch>.lauramiron.pages.dev/`.
 GitHub CLI: `C:\Program Files\GitHub CLI\gh.exe` (logged in as `parameciul`).
@@ -80,5 +80,5 @@ The timer and admin saves push to `main` by themselves, so run `git pull` before
 
 1. `npm test` and `python -m pytest tools -q` must pass.
 2. `git add -A`, then `git commit -m "<what changed>"`, then `git push`.
-3. Build logs: Cloudflare dashboard, Workers & Pages, `lauramiron`, Deployments.
-4. Open https://lauramiron.mqgrader.ro/ and check the changed page.
+3. Build logs: Cloudflare dashboard, Workers & Pages, `lauramiron-math` (site) and `lauramiron` (admin), Deployments.
+4. Open https://mqgrader.ro/math/ and check the changed page.

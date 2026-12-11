@@ -1,6 +1,7 @@
 // The Worker copy served by Cloudflare's own asset server code (Miniflare),
 // with assets.base_path: prefixed _headers and _redirects, noindex, the CSP,
-// clean addresses and the 404 pages, as on mqgrader.ro/math-test.
+// clean addresses and the 404 pages, as on mqgrader.ro/math (the folder of
+// wrangler.jsonc).
 //
 // The repository has no npm dependencies, so Miniflare is not installed here.
 // The test uses MINIFLARE_PATH (a miniflare package folder) or the copy that
@@ -20,6 +21,8 @@ const CONFIG = parseJsonc(readFileSync(join(ROOT, 'wrangler.jsonc'), 'utf8'));
 const OUT = join(ROOT, '.worker-dist-mf');
 const HOST = `https://${SETTINGS.host}`;
 const BASE = SETTINGS.basePath;
+const SITE = SETTINGS.siteUrl;
+const ROBOTS = SETTINGS.noindex ? 'noindex' : null;
 
 // Miniflare 4.20251001 or later knows assets.base_path.
 function findMiniflare() {
@@ -93,15 +96,15 @@ async function get(path) {
   return { status: res.status, headers: res.headers, body };
 }
 
-test(`Miniflare ${found ? found.version : '(none)'}: pages under the base path, with noindex and the CSP`, { skip }, async () => {
+test(`Miniflare ${found ? found.version : '(none)'}: pages under the base path, with the CSP (noindex only off /math)`, { skip }, async () => {
   for (const path of [`${BASE}/`, `${BASE}/clasa-9`, `${BASE}/en/clasa-9`, `${BASE}/materiale/fisa-lucru-progresii-geometrice-1042`]) {
     const res = await get(path);
     assert.equal(res.status, 200, path);
-    assert.equal(res.headers.get('X-Robots-Tag'), 'noindex', path);
-    assert.match(res.headers.get('Content-Security-Policy') || '', /^default-src 'none'; script-src https:\/\/mqgrader\.ro\/math-test\/assets\/js\//, path);
+    assert.equal(res.headers.get('X-Robots-Tag'), ROBOTS, path);
+    assert.ok((res.headers.get('Content-Security-Policy') || '').startsWith(`default-src 'none'; script-src ${SITE}assets/js/ `), path);
     assert.equal(res.headers.get('X-Content-Type-Options'), 'nosniff', path);
   }
-  assert.match((await get(`${BASE}/clasa-9`)).body, /<link rel="canonical" href="https:\/\/mqgrader\.ro\/math-test\/clasa-9">/);
+  assert.ok((await get(`${BASE}/clasa-9`)).body.includes(`<link rel="canonical" href="${SITE}clasa-9">`));
 });
 
 test('Miniflare: the folder without its slash and .html addresses redirect inside the base path', { skip }, async () => {
@@ -125,13 +128,13 @@ test('Miniflare: the prefixed _redirects work and stay inside the base path', { 
   assert.equal(source.headers.get('Location'), `${BASE}/`);
 });
 
-test('Miniflare: PDFs keep noindex and their canonical, without the page CSP', { skip }, async () => {
+test('Miniflare: PDFs keep their canonical and the live robots rule, without the page CSP', { skip }, async () => {
   const res = await get(`${BASE}/materiale/pdf/fisa-lucru-progresii-geometrice-1042.pdf`);
   assert.equal(res.status, 200);
   assert.equal(res.headers.get('Content-Security-Policy'), null);
-  assert.equal(res.headers.get('X-Robots-Tag'), 'noindex');
+  assert.equal(res.headers.get('X-Robots-Tag'), ROBOTS);
   assert.equal(res.headers.get('Cache-Control'), 'public, max-age=86400');
-  assert.equal(res.headers.get('Link'), '<https://mqgrader.ro/math-test/materiale/fisa-lucru-progresii-geometrice-1042>; rel="canonical"');
+  assert.equal(res.headers.get('Link'), `<${SITE}materiale/fisa-lucru-progresii-geometrice-1042>; rel="canonical"`);
 });
 
 test('Miniflare: no admin, no sources; 404 pages in both languages', { skip }, async () => {

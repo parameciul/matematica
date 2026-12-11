@@ -1,5 +1,5 @@
-// Cloudflare Worker with static assets only: the public site under a folder
-// of mqgrader.ro. Wrangler 4.148 or later (assets.base_path).
+// Cloudflare Worker with static assets only: the public site at
+// https://mqgrader.ro/math/. Wrangler 4.148 or later (assets.base_path).
 //
 // No script, no secrets. The admin (tm25mlg/) is not in this Worker: it
 // stays on the Pages project at lauramiron.mqgrader.ro/tm25mlg/, behind its
@@ -7,7 +7,8 @@
 //
 // The folder lives in two places of this file: assets.base_path and the two
 // routes. tools/build_worker.mjs reads both to make the site address, and
-// fails when they disagree. Test move: /math-test. Real move: /math.
+// fails when they disagree. /math is indexed; any other folder (the
+// /math-test test of December 2026) gets X-Robots-Tag: noindex everywhere.
 //
 // The Cloudflare Pages project builds this repository too. Pages reads a root
 // Wrangler file as its own configuration only when it has
@@ -25,8 +26,8 @@
   // The first route catches the folder without its slash; the asset server
   // then redirects it to the folder with the slash.
   "routes": [
-    { "pattern": "mqgrader.ro/math-test", "zone_name": "mqgrader.ro" },
-    { "pattern": "mqgrader.ro/math-test/*", "zone_name": "mqgrader.ro" }
+    { "pattern": "mqgrader.ro/math", "zone_name": "mqgrader.ro" },
+    { "pattern": "mqgrader.ro/math/*", "zone_name": "mqgrader.ro" }
   ],
 
   // Wrangler runs this before every deploy (and before wrangler dev): the
@@ -37,7 +38,7 @@
 
   "assets": {
     "directory": ".worker-dist",
-    "base_path": "/math-test",
+    "base_path": "/math",
     // Clean addresses like Cloudflare Pages: clasa-9 serves clasa-9.html.
     "html_handling": "auto-trailing-slash",
     // The nearest 404.html: en/404.html for English addresses.

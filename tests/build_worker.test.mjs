@@ -8,13 +8,17 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import {
-  parseJsonc, workerSettings, readWorkerSettings, prefixHeaders, prefixRedirects, takeRule,
+  parseJsonc, workerSettings, readWorkerSettings, prefixHeaders, prefixRedirects, takeRule, workerHeaderRules,
   inlineScriptHashes, inlineScripts, checkPinnedHashes, readPinnedHashes, buildCsp, isPublicPath,
   isAdminPath, headersLimitErrors, buildWorkerSite, MAX_HEADER_RULES, MAX_LINE_LENGTH, OUT_DIR,
 } from '../tools/build_worker.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SETTINGS = readWorkerSettings(ROOT);
+// The folder of wrangler.jsonc ("/math") and its address.
+const BASE = SETTINGS.basePath;
+const SITE = SETTINGS.siteUrl;
+const esc = (text) => text.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
 const PINNED = readPinnedHashes(ROOT);
 
 // build_pages.mjs reads MATH_SITE_URL once, when it loads: set it first.
@@ -45,12 +49,12 @@ function listFiles(dir, rel = '', out = []) {
 
 const ruleLines = (text) => text.split('\n').filter((l) => l && !l.startsWith('#') && !/^\s/.test(l));
 
-test('wrangler.jsonc: a static-assets-only Worker on the test folder, with noindex', () => {
+test('wrangler.jsonc: a static-assets-only Worker on mqgrader.ro/math, indexed', () => {
   assert.deepEqual(SETTINGS, {
-    basePath: '/math-test',
+    basePath: '/math',
     host: 'mqgrader.ro',
-    siteUrl: 'https://mqgrader.ro/math-test/',
-    noindex: true,
+    siteUrl: 'https://mqgrader.ro/math/',
+    noindex: false,
   });
   const raw = parseJsonc(readFileSync(join(ROOT, 'wrangler.jsonc'), 'utf8'));
   assert.equal(raw.assets.directory, OUT_DIR);
@@ -69,6 +73,16 @@ test('workerSettings: the real folder /math is indexed; the slashes do not matte
   assert.equal(real.basePath, '/math');
   assert.equal(real.siteUrl, 'https://mqgrader.ro/math/');
   assert.equal(real.noindex, false);
+});
+
+test('workerSettings: the /math-test test folder still gets noindex on every address', () => {
+  const testFolder = workerSettings(config());
+  assert.equal(testFolder.basePath, '/math-test');
+  assert.equal(testFolder.noindex, true);
+  const withNoindex = workerHeaderRules({ basePath: '/math-test', noindex: true, csp: 'x' });
+  assert.match(withNoindex, /\n\/math-test\/\*\n {2}X-Robots-Tag: noindex\n/);
+  const indexed = workerHeaderRules({ basePath: '/math', noindex: false, csp: 'x' });
+  assert.doesNotMatch(indexed, /X-Robots-Tag/);
 });
 
 test('workerSettings refuses a script, a missing route or a public workers.dev address', () => {
@@ -200,7 +214,7 @@ test('build: no admin file reaches the Worker copy', () => {
   // The copy wrangler uploads, when a local build made one.
   const deployDir = join(ROOT, OUT_DIR);
   if (existsSync(deployDir)) assert.deepEqual(listFiles(deployDir).filter((p) => /(^|\/)tm25mlg/i.test(p)), []);
-  assert.doesNotMatch(read('_headers'), /^\/math-test\/tm25mlg/m);
+  assert.doesNotMatch(read('_headers'), new RegExp(`^${esc(BASE)}/tm25mlg`, 'm'));
 });
 
 test('build: only public files, and every public page of the live site', () => {
@@ -219,9 +233,24 @@ test('build: only public files, and every public page of the live site', () => {
 test('build: every address names the Worker site, never the old host', () => {
   assert.equal(result.stale.length, 0, `old host in: ${result.stale.join(', ')}`);
   const canonical = /<link rel="canonical" href="([^"]+)"/.exec(read('clasa-9.html'));
-  assert.equal(canonical[1], 'https://mqgrader.ro/math-test/clasa-9');
-  assert.match(read('sitemap.xml'), /<loc>https:\/\/mqgrader\.ro\/math-test\/<\/loc>/);
-  assert.match(read('robots.txt'), /Sitemap: https:\/\/mqgrader\.ro\/math-test\/sitemap\.xml/);
+  assert.equal(canonical[1], `${SITE}clasa-9`);
+  const hreflang = /<link rel="alternate" hreflang="en" href="([^"]+)"/.exec(read('clasa-9.html'));
+  assert.equal(hreflang[1], `${SITE}en/clasa-9`);
+  assert.match(read('sitemap.xml'), new RegExp(`<loc>${esc(SITE)}</loc>`));
+  for (const loc of read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>|href="(https:[^"]+)"/g)) {
+    assert.ok((loc[1] || loc[2]).startsWith(SITE), `sitemap address outside the site: ${loc[1] || loc[2]}`);
+  }
+  assert.match(read('robots.txt'), new RegExp(`Sitemap: ${esc(SITE)}sitemap\\.xml`));
+  assert.match(read('llms.txt'), new RegExp(`${esc(SITE)}clasa-9`));
+  assert.match(read('llms-full.txt'), new RegExp(esc(SITE)));
+  // Every PDF canonical points to its page on the site.
+  const links = [...read('_headers').matchAll(/Link: <([^>]+)>; rel="canonical"/g)].map((m) => m[1]);
+  assert.ok(links.length > 0);
+  for (const link of links) assert.match(link, new RegExp(`^${esc(SITE)}materiale/[a-z0-9-]+$`));
+  // The old host is gone from every file of the copy (the admin is not in it).
+  for (const file of FILES.filter((p) => /\.(html|xml|txt|json|webmanifest)$/.test(p) || p.startsWith('_'))) {
+    assert.doesNotMatch(read(file), /lauramiron\.mqgrader\.ro/, file);
+  }
 });
 
 test('build: the committed live files are untouched', () => {
@@ -229,16 +258,32 @@ test('build: the committed live files are untouched', () => {
   assert.doesNotMatch(readFileSync(join(ROOT, '_headers'), 'utf8'), /math-test/);
 });
 
-test('build: _headers rules sit under the base path, with noindex and the CSP; PDFs drop the CSP after it', () => {
+test('build: _headers rules sit under the base path, with the CSP; PDFs drop the CSP after it', () => {
   const headers = read('_headers');
-  for (const rule of ruleLines(headers)) assert.ok(rule.startsWith('/math-test/'), `rule outside the base path: ${rule}`);
+  for (const rule of ruleLines(headers)) assert.ok(rule.startsWith(`${BASE}/`), `rule outside the base path: ${rule}`);
   const rules = ruleLines(headers);
-  const site = rules.indexOf('/math-test/*');
-  const pdf = rules.indexOf('/math-test/materiale/pdf/*');
+  const site = rules.indexOf(`${BASE}/*`);
+  const pdf = rules.indexOf(`${BASE}/materiale/pdf/*`);
   assert.ok(site >= 0 && pdf > site, 'the PDF rule comes after the site rule');
-  assert.equal(rules.filter((r) => r === '/math-test/materiale/pdf/*').length, 1, 'one PDF rule: Cloudflare merges same-path rules');
-  assert.match(headers, /\n\/math-test\/\*\n {2}X-Robots-Tag: noindex\n {2}Content-Security-Policy: default-src 'none'; [^\n]+\n {2}X-Content-Type-Options: nosniff\n/);
-  assert.match(headers, /\n\/math-test\/materiale\/pdf\/\*\n {2}Cache-Control: public, max-age=86400\n {2}! Content-Security-Policy\n/);
+  assert.equal(rules.filter((r) => r === `${BASE}/materiale/pdf/*`).length, 1, 'one PDF rule: Cloudflare merges same-path rules');
+  // /math is indexed: no noindex on the site rule (the test folder had one).
+  assert.match(headers, new RegExp(`\\n${esc(BASE)}/\\*\\n {2}Content-Security-Policy: default-src 'none'; [^\\n]+\\n {2}X-Content-Type-Options: nosniff\\n`));
+  assert.match(headers, new RegExp(`\\n${esc(BASE)}/materiale/pdf/\\*\\n {2}Cache-Control: public, max-age=86400\\n {2}! Content-Security-Policy\\n`));
+  // Only the internal paths the live Pages site keeps out of search are noindex.
+  const noindexRules = [];
+  let current = null;
+  for (const line of headers.split('\n')) {
+    if (line && !line.startsWith('#') && !/^\s/.test(line)) current = line;
+    else if (line.trim() === 'X-Robots-Tag: noindex') noindexRules.push(current);
+  }
+  const live = [];
+  current = null;
+  for (const line of readFileSync(join(ROOT, '_headers'), 'utf8').split('\n')) {
+    if (line && !line.startsWith('#') && !/^\s/.test(line)) current = line;
+    else if (line.trim() === 'X-Robots-Tag: noindex' && current.startsWith('/') && !current.startsWith('/tm25mlg')) live.push(`${BASE}${current}`);
+  }
+  assert.deepEqual(noindexRules, live);
+  assert.ok(!noindexRules.some((r) => r.startsWith(`${BASE}/materiale`)), 'pages and PDFs stay indexable, as on the live site');
   assert.equal(headers.match(/Content-Security-Policy:/g).length, 1, 'one policy: two would both apply');
 });
 
@@ -256,11 +301,11 @@ test('build: _redirects send every path within the base path', () => {
   assert.ok(lines.length > 0);
   for (const line of lines) {
     const [from, to, status] = line.split(' ');
-    assert.ok(from.startsWith('/math-test/'), line);
-    assert.ok(to.startsWith('/math-test/'), line);
+    assert.ok(from.startsWith(`${BASE}/`), line);
+    assert.ok(to.startsWith(`${BASE}/`), line);
     assert.match(status, /^30[12]$/);
   }
-  assert.ok(lines.includes('/math-test/data/materials.source.json /math-test/ 302'));
+  assert.ok(lines.includes(`${BASE}/data/materials.source.json ${BASE}/ 302`));
 });
 
 test('CSP: the inline scripts are exactly the pinned list', () => {

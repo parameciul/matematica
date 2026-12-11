@@ -1,4 +1,6 @@
-# Test move to mqgrader.ro/math-test: checklist for Gabi
+# Move to mqgrader.ro/math: checklist for Gabi
+
+**The branch now holds the real move: `wrangler.jsonc` names `/math`, indexed.** Sections A–E describe the `/math-test` test; for the real move, follow section F.
 
 This is Step 2 of the move plan. The public site runs as a Cloudflare Worker with static assets only, on `mqgrader.ro/math-test/*`.
 The live site (`lauramiron.mqgrader.ro`, Pages project `lauramiron`) does not change.
@@ -111,4 +113,28 @@ The admin pages do not use `SITE_URL`; they build their addresses from the page 
   ```
 - Then: Dynamic, `concat("https://mqgrader.ro/math", http.request.uri.path)`, status 301, preserve query string.
 - Check after: logged out, `lauramiron.mqgrader.ro/tm25mlg/` asks for the Access login; logged in, the admin lists, saves and shows results; `lauramiron.mqgrader.ro/clasa-9` goes to `mqgrader.ro/math/clasa-9` in one step.
-- In Step 3, `/math-test` becomes `/math` in `wrangler.jsonc` (2 places). `noindex` then goes away by itself.
+- `wrangler.jsonc` already names `/math` on this branch (2 places), so `noindex` is off.
+
+## F. Real move to mqgrader.ro/math (in this order)
+
+Warning first: if Workers Builds still builds from `claude/math-test-worker-94cccd`, a push of this branch deploys `/math` at once. Disconnect it, or move it to `main` (step b), before you push the branch.
+
+a. **Merge to `main`.** Merge the branch `claude/math-test-worker-94cccd` into `main`. The Pages build of `main` must pass (step A showed that Pages ignores `wrangler.jsonc`).
+
+b. **Worker from `main`.** Worker `lauramiron-math` → Settings → Builds: production branch `main`. Start a deploy (or let the merge start it). Then Worker → Settings → Domains & Routes:
+   - routes `mqgrader.ro/math` and `mqgrader.ro/math/*` are there;
+   - the routes `mqgrader.ro/math-test` and `mqgrader.ro/math-test/*` are gone (delete them by hand if not);
+   - `workers.dev`: Disabled. Preview URLs: Disabled.
+
+c. **The checks of section C, at `/math/`** (replace `/math-test` with `/math` in each address). Differences:
+   - pages and PDFs have **no** `X-Robots-Tag: noindex` now; only internal paths (`/math/data/*`, `/math/docs/*` and the like) keep it;
+   - `<link rel="canonical">`, the PDF `Link` header, `/math/sitemap.xml`, `/math/robots.txt` and `/math/llms.txt` all name `https://mqgrader.ro/math/`;
+   - `https://mqgrader.ro/math-test/` answers 404.
+
+d. **The Redirect Rule of section E.** Target: `concat("https://mqgrader.ro/math", http.request.uri.path)`, status 301, preserve query string. Then check:
+   - logged out, `https://lauramiron.mqgrader.ro/tm25mlg/` asks for the Access login;
+   - logged in, the admin lists the materials, saves one, and shows results;
+   - `https://lauramiron.mqgrader.ro/clasa-9` goes to `https://mqgrader.ro/math/clasa-9` in one step.
+
+e. **Bulk Redirect for `lauramiron.pages.dev`.** Edit the existing entry: target `https://mqgrader.ro/math/`, so no link goes through two redirects. Keep "Preserve path suffix" and "Preserve query string" on, and "Include subdomains" off (the branch previews). Check: `https://lauramiron.pages.dev/clasa-9` goes to `https://mqgrader.ro/math/clasa-9` in one step.
+

@@ -15,7 +15,7 @@
 //   (canonical, hreflang, Open Graph, JSON-LD, sitemap, llms.txt);
 // - _headers and _redirects with the base path in front of every rule: under
 //   assets.base_path, Cloudflare matches both files against the full public
-//   path (/math-test/clasa-9), and a redirect target is not prefixed for us;
+//   path (/math/clasa-9), and a redirect target is not prefixed for us;
 // - a content security policy for every page (not the PDFs: the browser PDF
 //   viewer needs none), and X-Robots-Tag: noindex on every address unless the
 //   base path is the real one (/math).
@@ -26,7 +26,7 @@
 //
 // Run: node tools/build_worker.mjs                  (wrangler runs it on deploy)
 //      node tools/build_worker.mjs --write-hashes   (pin the inline scripts)
-//      node tools/build_worker.mjs --site-url http://localhost:8787/math-test/
+//      node tools/build_worker.mjs --site-url http://localhost:8787/math/
 //                                                  (local wrangler dev only)
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, rmSync, copyFileSync } from 'node:fs';
 import { join, dirname, resolve, sep } from 'node:path';
