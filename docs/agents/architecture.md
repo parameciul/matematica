@@ -84,6 +84,10 @@ Every generated page links a file in `assets/` as `<path>?v=<content hash>`. `/a
 
 `_middleware.js`, `materials.js`, `save.js`. `_routes.json` sends only `/tm25mlg/api/*` to Functions; public pages never run one. `save.js` checks each change with `Visibility.changeError`, the same rule the workflow uses, so a save the API accepts never fails later. It refuses a request that is not `Content-Type: application/json` or comes from another site (`Sec-Fetch-Site`, `Origin`).
 
+### Worker build: `wrangler.jsonc`, `worker/`, `tools/build_worker.mjs`
+
+The move to a folder of `mqgrader.ro` (test: `/math-test`). `wrangler.jsonc` holds the folder (`assets.base_path`, the routes, `run_worker_first`); the build reads it from there. `tools/build_worker.mjs` writes the public copy to `.worker-dist/` (gitignored): an allow-list of public files, the pages again with `MATH_SITE_URL` as `SITE_URL`, `_headers`/`_redirects` with the folder in front of every rule (under `base_path` Cloudflare matches the full public path), a CSP with the hashes of the inline scripts, and `noindex` unless the folder is `/math`. `worker/index.mjs` serves only the admin API and reuses `functions/tm25mlg/api/`. Never add an inline event handler or a new external script: the CSP blocks it, and `tests/build_worker.test.mjs` fails. Cloudflare steps: `docs/math-test-checklist.md`.
+
 ### Workflows in `.github/workflows/`
 
 - `visibility.yml`: the timer (every 10 minutes) and the admin save path. Only the timer runs `reveal --wait-minutes 10`; an admin save and a manual run reveal only what is already due, so a save never waits and a manual run before a material's time changes nothing. The wait ends 10 minutes after the start of the run, never later. A run with nothing to change skips the checks and the commit. Its logs go to `$RUNNER_TEMP`, never into the checkout (a stray file would be committed). GitHub switches a schedule off after 60 days without activity; a weekly run (Monday 04:23 UTC) switches it on again. If the timer stops anyway: GitHub, Actions, material-visibility, "Enable workflow".
