@@ -501,6 +501,100 @@ The same figure, where we know that $\sphericalangle AMB=100^\circ$ and $\spheri
 
 ---
 
+### Joc: Ștafeta pe echipe (geometrie și unități de măsură)
+- Source (RO): https://lauramiron.mqgrader.ro/materiale/joc-stafeta-pe-echipe-1013
+- Source (EN): https://lauramiron.mqgrader.ro/en/materiale/joc-stafeta-pe-echipe-1013
+- Author: Laura Miron. License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Published: 2026-09-21. Updated: 2026-09-21.
+- Joc de recapitulare pentru clasa a VI-a: ștafeta pe echipe, cu perimetru, arie, măsuri de unghiuri, volum și capacitate.
+- Rezumat: Ștafeta pe echipe este un joc de geometrie: fiecare membru rezolvă o problemă cu perimetru, arie, măsuri de unghiuri, volum sau capacitate, apoi predă ștafeta mai departe. Echipa avansează doar cu răspunsuri corecte, așa că verificarea atentă contează la fel de mult ca viteza. Jocul se joacă în clasă, pe echipe.
+- Întrebări frecvente:
+  - Q: Cum se joacă ștafeta pe echipe?
+  - A: Echipele stau în șir, iar primul membru rezolvă prima problemă de pe fișă. Când răspunsul este corect, predă ștafeta următorului coleg, care trece la problema următoare. Câștigă echipa care termină prima fișa, cu toate răspunsurile corecte.
+  - Q: Ce trebuie să știi înainte de joc?
+  - A: Formulele de perimetru și arie ale figurilor plane, măsurarea unghiurilor cu raportorul și legătura dintre volum și capacitate. Jocul este o recapitulare, nu o lecție nouă: dacă o formulă îți scapă, întreabă înainte de start, nu în timpul ștafetei.
+
+Ștafetă pe echipe, în două serii (A și B): fiecare cartonaș folosește rezultatul de pe cartonașul anterior.
+Se decupează pe linia punctată. Echipa primește cartonașul următor numai după ce profesorul verifică rezultatul.
+Seria A
+Cartonașul 1 din 5 — Seria A
+Un dreptunghi are lungimea de $12\text{ cm}$ și lățimea de $8\text{ cm}$. Calculați perimetrul dreptunghiului, în centimetri. Notați cu $x$ numărul obținut.
+Rezultatul: $x =$
+Cartonașul 2 din 5 — Seria A
+Un pătrat are perimetrul de $x$ centimetri, unde $x$ este numărul obținut pe cartonașul 1. Calculați aria pătratului, în centimetri pătrați. Notați cu $y$ numărul obținut.
+Rezultatul: $y =$
+Cartonașul 3 din 5 — Seria A
+Calculați $(y - 10){^\circ} - 37{^\circ}25'$, unde $y$ este numărul obținut pe cartonașul 2. Notați cu $z$ numărul de minute din rezultat.
+Rezultatul: $z =$
+Cartonașul 4 din 5 — Seria A
+Un cub are muchia de $(z - 30)$ centimetri, unde $z$ este numărul obținut pe cartonașul 3. Calculați volumul cubului, în centimetri cubi. Notați cu $t$ numărul obținut.
+Rezultatul: $t =$
+Cartonașul 5 din 5 — Seria A
+Un vas are capacitatea de $2$ litri și conține $t$ centimetri cubi de apă, unde $t$ este numărul obținut pe cartonașul 4. Câți litri de apă mai încap în vas?
+Rezultatul: … litri
+Seria B
+Cartonașul 1 din 5 — Seria B
+Un dreptunghi are lungimea de $15\text{ cm}$ și lățimea de $9\text{ cm}$. Calculați perimetrul dreptunghiului, în centimetri. Notați cu $x$ numărul obținut.
+Rezultatul: $x =$
+Cartonașul 2 din 5 — Seria B
+Un pătrat are perimetrul de $x$ centimetri, unde $x$ este numărul obținut pe cartonașul 1. Calculați aria pătratului, în centimetri pătrați. Notați cu $y$ numărul obținut.
+Rezultatul: $y =$
+Cartonașul 3 din 5 — Seria B
+Calculați $(y - 54){^\circ} - 42{^\circ}15'$, unde $y$ este numărul obținut pe cartonașul 2. Notați cu $z$ numărul de minute din rezultat.
+Rezultatul: $z =$
+Cartonașul 4 din 5 — Seria B
+Un cub are muchia de $(z - 41)$ centimetri, unde $z$ este numărul obținut pe cartonașul 3. Calculați volumul cubului, în centimetri cubi. Notați cu $t$ numărul obținut.
+Rezultatul: $t =$
+Cartonașul 5 din 5 — Seria B
+Un vas are capacitatea de $1,5$ litri și conține $t$ centimetri cubi de apă, unde $t$ este numărul obținut pe cartonașul 4. Câți litri de apă mai încap în vas?
+Rezultatul: … litri
+
+--- EN ---
+
+The team relay is a geometry game: each member solves one problem on perimeter, area, angle measures, volume or capacity, then passes the baton on. The team advances only on correct answers, so careful checking matters as much as speed. The game is played in class, in teams.
+
+Q: How do you play the team relay?
+A: Teams line up, and the first member solves the first problem on the sheet. When the answer is right, the baton passes to the next teammate, who moves to the following problem. The team that finishes the sheet first, with every answer correct, wins.
+Q: What should you know before the game?
+A: The perimeter and area formulas of plane figures, measuring angles with the protractor, and the link between volume and capacity. The game is a review, not a new lesson: if a formula slips your mind, ask before the start, not mid-relay.
+
+Team relay in two series (A and B): each card uses the result from the previous card.
+Cut along the dotted line. The team gets the next card only after the teacher checks the result.
+Series A
+Card 1 of 5 — Series A
+A rectangle has length $12\text{ cm}$ and width $8\text{ cm}$. Calculate the perimeter of the rectangle, in centimetres. Let $x$ be the number you obtain.
+Result: $x =$
+Card 2 of 5 — Series A
+A square has perimeter $x$ centimetres, where $x$ is the number obtained on card 1. Calculate the area of the square, in square centimetres. Let $y$ be the number you obtain.
+Result: $y =$
+Card 3 of 5 — Series A
+Calculate $(y - 10){^\circ} - 37{^\circ}25'$, where $y$ is the number obtained on card 2. Let $z$ be the number of minutes in the result.
+Result: $z =$
+Card 4 of 5 — Series A
+A cube has edge $(z - 30)$ centimetres, where $z$ is the number obtained on card 3. Calculate the volume of the cube, in cubic centimetres. Let $t$ be the number you obtain.
+Result: $t =$
+Card 5 of 5 — Series A
+A container has a capacity of $2$ litres and holds $t$ cubic centimetres of water, where $t$ is the number obtained on card 4. How many more litres of water fit in the container?
+Result: … litres
+Series B
+Card 1 of 5 — Series B
+A rectangle has length $15\text{ cm}$ and width $9\text{ cm}$. Calculate the perimeter of the rectangle, in centimetres. Let $x$ be the number you obtain.
+Result: $x =$
+Card 2 of 5 — Series B
+A square has perimeter $x$ centimetres, where $x$ is the number obtained on card 1. Calculate the area of the square, in square centimetres. Let $y$ be the number you obtain.
+Result: $y =$
+Card 3 of 5 — Series B
+Calculate $(y - 54){^\circ} - 42{^\circ}15'$, where $y$ is the number obtained on card 2. Let $z$ be the number of minutes in the result.
+Result: $z =$
+Card 4 of 5 — Series B
+A cube has edge $(z - 41)$ centimetres, where $z$ is the number obtained on card 3. Calculate the volume of the cube, in cubic centimetres. Let $t$ be the number you obtain.
+Result: $t =$
+Card 5 of 5 — Series B
+A container has a capacity of $1,5$ litres and holds $t$ cubic centimetres of water, where $t$ is the number obtained on card 4. How many more litres of water fit in the container?
+Result: … litres
+
+---
+
 ### Fișă recapitulativă 1: numere naturale și fracții
 - Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-recapitulativa-1-numere-naturale-fractii-1009
 - Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-recapitulativa-1-numere-naturale-fractii-1009
@@ -6077,6 +6171,140 @@ Prove Hermite's identity: $\lbrack x\rbrack\ + \ \lbrack x\ + \ \frac{1}{2}\rbra
 Solve the equation $\{ x\}\ + \ \{ 2x\}\ = \ 1$, $x\ \in \ \lbrack 0;\ 1)$.
 -
 Find $x\ \in \ {\mathbb{R}}$ such that ${\lbrack x\rbrack}^{2}\ = \ x\ + \ \lbrack x\rbrack$.
+
+---
+
+### Fișă de lucru: modulul unui număr real
+- Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-lucru-modulul-unui-numar-real-1012
+- Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-modulul-unui-numar-real-1012
+- Author: Laura Miron. License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Published: 2026-09-20. Updated: 2026-09-20.
+- Fișă de lucru pentru clasa a IX-a cu 15 exerciții despre modul: calcul, proprietăți și ecuații cu modul.
+- Rezumat: Modulul $|a|$ al unui număr real $a$ este distanța de la $a$ până la origine: $|a| = a$ dacă $a \ge 0$ și $|a| = -a$ dacă $a < 0$. Din definiție decurg regulile de calcul: $|ab| = |a|\cdot|b|$ și $|a|^2 = a^2$. Fișa cu $15$ exerciții exersează calculul direct, proprietățile și ecuațiile simple cu modul.
+- Întrebări frecvente:
+  - Q: Cât este $|-5|$ și de ce?
+  - A: $5$, pentru că modulul măsoară distanța până la zero, iar distanța este mereu pozitivă. Cum $-5 < 0$, definiția spune $|-5| = -(-5) = 5$. Cu alte cuvinte, modulul șterge semnul minus al unui număr negativ.
+  - Q: Este adevărat că $|a + b| = |a| + |b|$?
+  - A: Nu, în general nu: egalitatea are loc doar când $a$ și $b$ au același semn sau unul dintre ele este zero. Regula generală este inegalitatea triunghiului, $|a + b| \le |a| + |b|$. De exemplu, $|{-3} + 5| = 2$, pe când $|-3| + |5| = 8$.
+  - Q: Cum se rezolvă ecuația $|x - 1| = 3$?
+  - A: Cauți numerele aflate la distanța $3$ de $1$ pe axa reală, deci $x - 1 = 3$ sau $x - 1 = -3$, adică $x = 4$ sau $x = -2$. Verificarea este rapidă: $|4 - 1| = 3$ și $|-2 - 1| = 3$. Metoda funcționează pentru orice ecuație de forma $|x - a| = r$ cu $r \ge 0$.
+
+I. Calculul modulului. Explicitarea modulului
+-
+Calculați:
+a) $| - 7| + |3 - 8| - | - 2| \cdot | - 4|$;
+b) $\left| 2 - \sqrt{5} \right| + \left| \sqrt{5} - 3 \right|$;
+c) $\left| 1 - \sqrt{2} \right| + \left| \sqrt{2} - \sqrt{3} \right| + \left| \sqrt{3} - 2 \right|$.
+-
+Arătați că numărul $a = \left| 2\sqrt{3} - 4 \right| + \left| 2\sqrt{3} - 3 \right|$ este natural.
+-
+Arătați că $|x - 2| + |x + 3| = 5$, pentru orice $x \in \lbrack - 3,\ 2\rbrack$.
+-
+Scrieți fără modul expresia $E(x) = |x - 3| + |2x + 4|$, unde $x$ este un număr real.
+II. Proprietățile modulului
+-
+Arătați că numărul $N = \sqrt{\left( 1 - \sqrt{2} \right)^{2}} + \sqrt{\left( 3 - \sqrt{2} \right)^{2}}$ este natural.
+-
+Determinați numerele reale $x$ pentru care:
+a) $|x - 5| = x - 5$;
+b) $|2x + 6| = - 2x - 6$.
+-
+Determinați numerele reale $x$ și $y$ pentru care $|x - 2y| + |x + y - 6| = 0$.
+-
+Arătați că $\sqrt{x^{2} - 4x + 4} + \sqrt{x^{2} - 10x + 25} = 3$, pentru orice $x \in \lbrack 2,\ 5\rbrack$.
+-
+Determinați mulțimile:
+a) $A = \left\{ x \in {\mathbb{Z}} \mid |2x - 1| \leq 5 \right\}$;
+b) $B = \left\{ x \in {\mathbb{R}} \mid |x + 2| > 3 \right\}$.
+-
+Fie $x$ un număr real astfel încât $|x - 1| \leq 2$. Arătați că $|3x + 1| \leq 10$.
+III. Ecuații cu modul
+-
+Rezolvați în mulțimea numerelor reale ecuațiile:
+a) $|x - 3| = 5$;
+b) $|2x + 1| = 7$;
+c) $|3x - 2| = - 1$;
+d) $\sqrt{x^{2} - 6x + 9} = 2$.
+-
+Rezolvați în mulțimea numerelor reale ecuațiile:
+a) $|x - 1| = |2x + 3|$;
+b) $|x - 2| = 2x - 7$.
+-
+Rezolvați în mulțimea numerelor reale ecuațiile:
+a) $|x - 1| + |x - 3| = 4$;
+b) $\left| |x - 2| - 3 \right| = 1$.
+-
+Rezolvați în mulțimea numerelor reale ecuațiile:
+a) $x^{2} - 5|x| + 6 = 0$;
+b) $\left| x^{2} - 4 \right| = 3x$.
+-
+Se consideră expresia $E(x) = |x - 1| + |x - 5|$, unde $x$ este un număr real.
+a) Arătați că $E(x) \geq 4$, pentru orice număr real $x$.
+b) Rezolvați în mulțimea numerelor reale ecuația $E(x) = 4$.
+
+--- EN ---
+
+The absolute value $|a|$ of a real number $a$ is its distance to the origin: $|a| = a$ if $a \ge 0$ and $|a| = -a$ if $a < 0$. The computation rules follow from the definition: $|ab| = |a|\cdot|b|$ and $|a|^2 = a^2$. The worksheet with $15$ exercises trains direct evaluation, the properties and simple absolute-value equations.
+
+Q: What is $|-5|$ and why?
+A: $5$, because the absolute value measures the distance to zero, and a distance is always positive. Since $-5 < 0$, the definition gives $|-5| = -(-5) = 5$. In other words, the absolute value erases the minus sign of a negative number.
+Q: Is $|a + b| = |a| + |b|$ true?
+A: No, not in general: equality holds only when $a$ and $b$ share the same sign or one of them is zero. The general rule is the triangle inequality, $|a + b| \le |a| + |b|$. For example, $|{-3} + 5| = 2$, while $|-3| + |5| = 8$.
+Q: How do you solve the equation $|x - 1| = 3$?
+A: Look for the numbers at distance $3$ from $1$ on the real line, so $x - 1 = 3$ or $x - 1 = -3$, giving $x = 4$ or $x = -2$. Checking is quick: $|4 - 1| = 3$ and $|-2 - 1| = 3$. The method works for any equation of the form $|x - a| = r$ with $r \ge 0$.
+
+I. Evaluating absolute values. Removing the absolute value bars
+-
+Calculate:
+a) $| - 7| + |3 - 8| - | - 2| \cdot | - 4|$;
+b) $\left| 2 - \sqrt{5} \right| + \left| \sqrt{5} - 3 \right|$;
+c) $\left| 1 - \sqrt{2} \right| + \left| \sqrt{2} - \sqrt{3} \right| + \left| \sqrt{3} - 2 \right|$.
+-
+Show that the number $a = \left| 2\sqrt{3} - 4 \right| + \left| 2\sqrt{3} - 3 \right|$ is a natural number.
+-
+Show that $|x - 2| + |x + 3| = 5$, for any $x \in \lbrack - 3,\ 2\rbrack$.
+-
+Rewrite without the absolute value the expression $E(x) = |x - 3| + |2x + 4|$, where $x$ is a real number.
+II. Properties of the absolute value
+-
+Show that the number $N = \sqrt{\left( 1 - \sqrt{2} \right)^{2}} + \sqrt{\left( 3 - \sqrt{2} \right)^{2}}$ is a natural number.
+-
+Find the real numbers $x$ for which:
+a) $|x - 5| = x - 5$;
+b) $|2x + 6| = - 2x - 6$.
+-
+Find the real numbers $x$ and $y$ for which $|x - 2y| + |x + y - 6| = 0$.
+-
+Show that $\sqrt{x^{2} - 4x + 4} + \sqrt{x^{2} - 10x + 25} = 3$, for any $x \in \lbrack 2,\ 5\rbrack$.
+-
+Find the sets:
+a) $A = \left\{ x \in {\mathbb{Z}} \mid |2x - 1| \leq 5 \right\}$;
+b) $B = \left\{ x \in {\mathbb{R}} \mid |x + 2| > 3 \right\}$.
+-
+Let $x$ be a real number such that $|x - 1| \leq 2$. Show that $|3x + 1| \leq 10$.
+III. Equations with absolute values
+-
+Solve in $\mathbb{R}$ the equations:
+a) $|x - 3| = 5$;
+b) $|2x + 1| = 7$;
+c) $|3x - 2| = - 1$;
+d) $\sqrt{x^{2} - 6x + 9} = 2$.
+-
+Solve in $\mathbb{R}$ the equations:
+a) $|x - 1| = |2x + 3|$;
+b) $|x - 2| = 2x - 7$.
+-
+Solve in $\mathbb{R}$ the equations:
+a) $|x - 1| + |x - 3| = 4$;
+b) $\left| |x - 2| - 3 \right| = 1$.
+-
+Solve in $\mathbb{R}$ the equations:
+a) $x^{2} - 5|x| + 6 = 0$;
+b) $\left| x^{2} - 4 \right| = 3x$.
+-
+Consider the expression $E(x) = |x - 1| + |x - 5|$, where $x$ is a real number.
+a) Show that $E(x) \geq 4$, for any real number $x$.
+b) Solve in $\mathbb{R}$ the equation $E(x) = 4$.
 
 ---
 

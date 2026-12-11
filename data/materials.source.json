@@ -1187,8 +1187,7 @@
       "results": {
         "version": 1,
         "checks": 19
-      },
-      "hidden": true
+      }
     },
     {
       "slug": "joc-stafeta-pe-echipe",
@@ -1240,8 +1239,7 @@
         "date": "2026-09-21",
         "workflow": 3,
         "pdf": "source"
-      },
-      "hidden": true
+      }
     },
     {
       "slug": "fisa-lucru-partea-intreaga-partea-fractionara",

@@ -1128,6 +1128,120 @@
       }
     },
     {
+      "slug": "fisa-lucru-modulul-unui-numar-real",
+      "uid": "1012",
+      "topic": "numere-reale-modul-parte-intreaga",
+      "kind": "fisa-lucru",
+      "title": {
+        "ro": "Fișă de lucru: modulul unui număr real",
+        "en": "Worksheet: absolute value of a real number"
+      },
+      "published": "2026-09-20",
+      "description": {
+        "ro": "Fișă de lucru pentru clasa a IX-a cu 15 exerciții despre modul: calcul, proprietăți și ecuații cu modul.",
+        "en": "Grade 9 worksheet with 15 exercises on absolute value: evaluation, properties and equations with absolute value."
+      },
+      "summary": {
+        "ro": "Modulul $|a|$ al unui număr real $a$ este distanța de la $a$ până la origine: $|a| = a$ dacă $a \\ge 0$ și $|a| = -a$ dacă $a < 0$. Din definiție decurg regulile de calcul: $|ab| = |a|\\cdot|b|$ și $|a|^2 = a^2$. Fișa cu $15$ exerciții exersează calculul direct, proprietățile și ecuațiile simple cu modul.",
+        "en": "The absolute value $|a|$ of a real number $a$ is its distance to the origin: $|a| = a$ if $a \\ge 0$ and $|a| = -a$ if $a < 0$. The computation rules follow from the definition: $|ab| = |a|\\cdot|b|$ and $|a|^2 = a^2$. The worksheet with $15$ exercises trains direct evaluation, the properties and simple absolute-value equations."
+      },
+      "faq": [
+        {
+          "q": {
+            "ro": "Cât este $|-5|$ și de ce?",
+            "en": "What is $|-5|$ and why?"
+          },
+          "a": {
+            "ro": "$5$, pentru că modulul măsoară distanța până la zero, iar distanța este mereu pozitivă. Cum $-5 < 0$, definiția spune $|-5| = -(-5) = 5$. Cu alte cuvinte, modulul șterge semnul minus al unui număr negativ.",
+            "en": "$5$, because the absolute value measures the distance to zero, and a distance is always positive. Since $-5 < 0$, the definition gives $|-5| = -(-5) = 5$. In other words, the absolute value erases the minus sign of a negative number."
+          }
+        },
+        {
+          "q": {
+            "ro": "Este adevărat că $|a + b| = |a| + |b|$?",
+            "en": "Is $|a + b| = |a| + |b|$ true?"
+          },
+          "a": {
+            "ro": "Nu, în general nu: egalitatea are loc doar când $a$ și $b$ au același semn sau unul dintre ele este zero. Regula generală este inegalitatea triunghiului, $|a + b| \\le |a| + |b|$. De exemplu, $|{-3} + 5| = 2$, pe când $|-3| + |5| = 8$.",
+            "en": "No, not in general: equality holds only when $a$ and $b$ share the same sign or one of them is zero. The general rule is the triangle inequality, $|a + b| \\le |a| + |b|$. For example, $|{-3} + 5| = 2$, while $|-3| + |5| = 8$."
+          }
+        },
+        {
+          "q": {
+            "ro": "Cum se rezolvă ecuația $|x - 1| = 3$?",
+            "en": "How do you solve the equation $|x - 1| = 3$?"
+          },
+          "a": {
+            "ro": "Cauți numerele aflate la distanța $3$ de $1$ pe axa reală, deci $x - 1 = 3$ sau $x - 1 = -3$, adică $x = 4$ sau $x = -2$. Verificarea este rapidă: $|4 - 1| = 3$ și $|-2 - 1| = 3$. Metoda funcționează pentru orice ecuație de forma $|x - a| = r$ cu $r \\ge 0$.",
+            "en": "Look for the numbers at distance $3$ from $1$ on the real line, so $x - 1 = 3$ or $x - 1 = -3$, giving $x = 4$ or $x = -2$. Checking is quick: $|4 - 1| = 3$ and $|-2 - 1| = 3$. The method works for any equation of the form $|x - a| = r$ with $r \\ge 0$."
+          }
+        }
+      ],
+      "pdf": "materiale/pdf/fisa-lucru-modulul-unui-numar-real-1012.pdf",
+      "youtube": null,
+      "import": {
+        "date": "2026-09-20",
+        "workflow": 2,
+        "pdf": "generated"
+      },
+      "results": {
+        "version": 1,
+        "checks": 19
+      }
+    },
+    {
+      "slug": "joc-stafeta-pe-echipe",
+      "uid": "1013",
+      "topic": "recapitulare-clasa-a-v-a",
+      "kind": "joc",
+      "title": {
+        "ro": "Joc: Ștafeta pe echipe (geometrie și unități de măsură)",
+        "en": "Game: Team relay (geometry and measurement units)"
+      },
+      "seoTitle": {
+        "ro": "Joc de geometrie și unități de măsură",
+        "en": "Game: geometry and measurement units"
+      },
+      "published": "2026-09-21",
+      "description": {
+        "ro": "Joc de recapitulare pentru clasa a VI-a: ștafeta pe echipe, cu perimetru, arie, măsuri de unghiuri, volum și capacitate.",
+        "en": "Review game for grade 6: team relay with perimeter, area, angle measures, volume and capacity."
+      },
+      "summary": {
+        "ro": "Ștafeta pe echipe este un joc de geometrie: fiecare membru rezolvă o problemă cu perimetru, arie, măsuri de unghiuri, volum sau capacitate, apoi predă ștafeta mai departe. Echipa avansează doar cu răspunsuri corecte, așa că verificarea atentă contează la fel de mult ca viteza. Jocul se joacă în clasă, pe echipe.",
+        "en": "The team relay is a geometry game: each member solves one problem on perimeter, area, angle measures, volume or capacity, then passes the baton on. The team advances only on correct answers, so careful checking matters as much as speed. The game is played in class, in teams."
+      },
+      "faq": [
+        {
+          "q": {
+            "ro": "Cum se joacă ștafeta pe echipe?",
+            "en": "How do you play the team relay?"
+          },
+          "a": {
+            "ro": "Echipele stau în șir, iar primul membru rezolvă prima problemă de pe fișă. Când răspunsul este corect, predă ștafeta următorului coleg, care trece la problema următoare. Câștigă echipa care termină prima fișa, cu toate răspunsurile corecte.",
+            "en": "Teams line up, and the first member solves the first problem on the sheet. When the answer is right, the baton passes to the next teammate, who moves to the following problem. The team that finishes the sheet first, with every answer correct, wins."
+          }
+        },
+        {
+          "q": {
+            "ro": "Ce trebuie să știi înainte de joc?",
+            "en": "What should you know before the game?"
+          },
+          "a": {
+            "ro": "Formulele de perimetru și arie ale figurilor plane, măsurarea unghiurilor cu raportorul și legătura dintre volum și capacitate. Jocul este o recapitulare, nu o lecție nouă: dacă o formulă îți scapă, întreabă înainte de start, nu în timpul ștafetei.",
+            "en": "The perimeter and area formulas of plane figures, measuring angles with the protractor, and the link between volume and capacity. The game is a review, not a new lesson: if a formula slips your mind, ask before the start, not mid-relay."
+          }
+        }
+      ],
+      "pdf": "materiale/pdf/joc-stafeta-pe-echipe-1013.pdf",
+      "youtube": null,
+      "import": {
+        "date": "2026-09-21",
+        "workflow": 3,
+        "pdf": "source"
+      }
+    },
+    {
       "slug": "fisa-lucru-partea-intreaga-partea-fractionara",
       "uid": "1014",
       "topic": "numere-reale-modul-parte-intreaga",
