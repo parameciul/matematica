@@ -7,11 +7,12 @@
 // fails when the three disagree. Test move: /math-test. Real move: /math.
 //
 // The Cloudflare Pages project builds this repository too. Pages reads a root
-// Wrangler file only when it has "pages_build_output_dir"; this one has none,
-// so Pages skips it.
+// Wrangler file as its own configuration only when it has
+// "pages_build_output_dir"; this one has none, so Pages should skip it with a
+// warning (docs/math-test-checklist.md checks the Pages build log).
 {
   "name": "lauramiron-math",
-  "main": "worker/index.js",
+  "main": "worker/index.mjs",
   "compatibility_date": "2026-12-01",
 
   // No *.workers.dev address and no preview addresses: there, the admin pages

@@ -4,6 +4,6 @@ __pycache__/
 video/.venv/
 
 # Worker build output and local Wrangler files
-.worker-dist/
+.worker-dist*/
 .wrangler/
 .dev.vars
