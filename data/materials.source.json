@@ -127,6 +127,14 @@
         "ro": "Drepte paralele",
         "en": "Parallel lines"
       }
+    },
+    {
+      "id": "divizibilitate-clasa-a-vi-a",
+      "grade": 6,
+      "title": {
+        "ro": "Divizibilitatea numerelor naturale",
+        "en": "Divisibility of natural numbers"
+      }
     }
   ],
   "grades": {
@@ -3809,8 +3817,56 @@
         "version": 3,
         "checks": 30
       }
+    },
+    {
+      "slug": "joc-craciun-divizibilitate",
+      "uid": "1046",
+      "topic": "divizibilitate-clasa-a-vi-a",
+      "kind": "quiz",
+      "title": {
+        "ro": "Joc de Crăciun pe echipe: divizibilitate",
+        "en": "Christmas team game: divisibility (in Romanian)"
+      },
+      "published": "2026-12-20",
+      "description": {
+        "ro": "Joc de Crăciun pe echipe pentru clasa a VI-a, de proiectat în clasă: divizori, multipli, criterii de divizibilitate, numere prime, cmmdc și cmmmc.",
+        "en": "Christmas team game for grade 6, for the classroom projector: divisors, multiples, divisibility rules, primes, GCD and LCM (in Romanian)."
+      },
+      "pdf": null,
+      "youtube": null,
+      "import": {
+        "date": "2026-12-20",
+        "workflow": 5
+      },
+      "keywords": {
+        "ro": [
+          "joc de Crăciun",
+          "quiz",
+          "videoproiector",
+          "joc pe echipe",
+          "divizibilitate",
+          "criterii de divizibilitate",
+          "numere prime",
+          "cmmdc",
+          "cmmmc",
+          "clasa a 6-a",
+          "clasa 6"
+        ],
+        "en": [
+          "Christmas game",
+          "quiz",
+          "projector",
+          "team game",
+          "divisibility",
+          "divisibility rules",
+          "prime numbers",
+          "GCD",
+          "LCM",
+          "grade 6"
+        ]
+      }
     }
   ],
-  "nextUid": 1046,
+  "nextUid": 1047,
   "retired": []
 }

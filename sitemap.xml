@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lauramiron.mqgrader.ro/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/"/>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://lauramiron.mqgrader.ro/despre</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/despre"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/despre"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/despre"/>
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://lauramiron.mqgrader.ro/clasa-6</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/clasa-6"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/clasa-6"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/clasa-6"/>
@@ -722,5 +722,9 @@
     <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/materiale/fisa-remediala-paralelism-1045"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/materiale/fisa-remediala-paralelism-1045"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/materiale/fisa-remediala-paralelism-1045"/>
+  </url>
+  <url>
+    <loc>https://lauramiron.mqgrader.ro/materiale/joc-craciun-divizibilitate-1046</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>

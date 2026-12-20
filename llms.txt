@@ -13,6 +13,9 @@
 - Clasa a VI-a: https://lauramiron.mqgrader.ro/clasa-6
 - Grade 6: https://lauramiron.mqgrader.ro/en/clasa-6
 
+### Divizibilitatea numerelor naturale / Divisibility of natural numbers
+- [Joc de Crăciun pe echipe: divizibilitate](https://lauramiron.mqgrader.ro/materiale/joc-craciun-divizibilitate-1046): Joc de Crăciun pe echipe pentru clasa a VI-a, de proiectat în clasă: divizori, multipli, criterii de divizibilitate, numere prime, cmmdc și cmmmc. (quiz, clasa a 6-a / grade 6, updated 2026-12-20)
+
 ### Drepte paralele / Parallel lines
 - [Fișă remedială: paralelism](https://lauramiron.mqgrader.ro/materiale/fisa-remediala-paralelism-1045) ([EN](https://lauramiron.mqgrader.ro/en/materiale/fisa-remediala-paralelism-1045)): Fișă remedială pentru clasa a VI-a: unghiuri formate de două drepte paralele cu o secantă, criterii de paralelism și demonstrații pas cu pas. (fisa-lucru, clasa a 6-a / grade 6, updated 2026-12-09)
 
