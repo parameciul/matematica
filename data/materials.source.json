@@ -135,6 +135,14 @@
         "ro": "Divizibilitatea numerelor naturale",
         "en": "Divisibility of natural numbers"
       }
+    },
+    {
+      "id": "functii",
+      "grade": 9,
+      "title": {
+        "ro": "Funcții. Proprietăți generale",
+        "en": "Functions. General properties"
+      }
     }
   ],
   "grades": {
@@ -3865,8 +3873,138 @@
           "grade 6"
         ]
       }
+    },
+    {
+      "slug": "fisa-lucru-notiunea-de-functie",
+      "uid": "1047",
+      "topic": "functii",
+      "kind": "fisa-lucru",
+      "title": {
+        "ro": "Fișă de lucru: noțiunea de funcție",
+        "en": "Worksheet: the notion of a function"
+      },
+      "published": "2026-12-20",
+      "description": {
+        "ro": "Fișă pentru clasa a IX-a: noțiunea de funcție, domeniu, codomeniu, moduri de a descrie o funcție, graficul și domeniul maxim de definiție.",
+        "en": "Grade 9 worksheet: the notion of a function, domain and codomain, ways of describing a function, the graph and the largest domain."
+      },
+      "pdf": "materiale/pdf/fisa-lucru-notiunea-de-functie-1047.pdf",
+      "youtube": null,
+      "import": {
+        "date": "2026-12-20",
+        "workflow": 5,
+        "pdf": "source"
+      },
+      "summary": {
+        "ro": "O funcție asociază fiecărui element din domeniu o singură imagine din codomeniu. Teoria arată când o corespondență este funcție, cum descriem o funcție prin cuvinte, diagramă, tabel, formulă, grafic sau algoritm și cum aflăm domeniul maxim de definiție. Urmează 13 probleme pe trei niveluri.",
+        "en": "A function assigns to each element of the domain exactly one image in the codomain. The theory shows when a correspondence is a function, how to describe a function in words, by a diagram, a table, a formula, a graph or an algorithm, and how to find the largest domain. Then come 13 problems on three levels."
+      },
+      "faq": [
+        {
+          "q": {
+            "ro": "Când o corespondență între două mulțimi nu este funcție?",
+            "en": "When is a correspondence between two sets not a function?"
+          },
+          "a": {
+            "ro": "Când un element din domeniu nu are niciun corespondent sau are doi ori mai mulți corespondenți. În codomeniu nu există nicio cerință: un element poate primi mai multe săgeți sau niciuna. De exemplu, „fiecărui număr natural nenul îi asociem un divizor al său” nu este funcție, pentru că 6 are mai mulți divizori.",
+            "en": "When an element of the domain has no corresponding element, or has two or more. There is no condition on the codomain: an element may receive several arrows or none. For example, “to each non-zero natural number we assign one of its divisors” is not a function, because 6 has several divisors."
+          }
+        },
+        {
+          "q": {
+            "ro": "Cum recunosc pe un desen graficul unei funcții?",
+            "en": "How can I recognise the graph of a function in a drawing?"
+          },
+          "a": {
+            "ro": "Folosești testul dreptei verticale: orice dreaptă verticală x = a, cu a din domeniu, trebuie să taie curba într-un singur punct. Un cerc nu este graficul unei funcții, pentru că o dreaptă verticală îl taie în două puncte.",
+            "en": "Use the vertical line test: every vertical line x = a, with a in the domain, must meet the curve in exactly one point. A circle is not the graph of a function, because a vertical line meets it in two points."
+          }
+        },
+        {
+          "q": {
+            "ro": "Cum aflu domeniul maxim de definiție al unei funcții date prin formulă?",
+            "en": "How do I find the largest domain of a function given by a formula?"
+          },
+          "a": {
+            "ro": "Scrii condițiile ca formula să aibă sens: fiecare numitor diferit de 0 și fiecare expresie de sub un radical de ordin par mai mare sau egală cu 0. Domeniul maxim este mulțimea numerelor reale care îndeplinesc toate condițiile.",
+            "en": "Write the conditions for the formula to make sense: every denominator different from 0 and every expression under a radical of even order greater than or equal to 0. The largest domain is the set of real numbers that satisfy all the conditions."
+          }
+        }
+      ],
+      "alsoKind": "teorie",
+      "results": {
+        "version": 1,
+        "checks": 35
+      }
+    },
+    {
+      "slug": "fisa-lucru-imaginea-functiei-functii-egale",
+      "uid": "1048",
+      "topic": "functii",
+      "kind": "fisa-lucru",
+      "title": {
+        "ro": "Fișă de lucru: imaginea unei funcții, funcții egale",
+        "en": "Worksheet: the image of a function, equal functions"
+      },
+      "published": "2026-12-20",
+      "description": {
+        "ro": "Fișă pentru clasa a IX-a: graficul, imaginea unei funcții, imaginea și preimaginea unei mulțimi, funcții egale, restricții, modul și parte întreagă.",
+        "en": "Grade 9 worksheet: the graph, the image of a function, image and preimage of a set, equal functions, restrictions, absolute value and integer part."
+      },
+      "pdf": "materiale/pdf/fisa-lucru-imaginea-functiei-functii-egale-1048.pdf",
+      "youtube": null,
+      "import": {
+        "date": "2026-12-20",
+        "workflow": 5,
+        "pdf": "source"
+      },
+      "summary": {
+        "ro": "Imaginea unei funcții este mulțimea tuturor valorilor ei; un număr y aparține imaginii dacă ecuația f(x) = y are soluție în domeniu. Teoria explică graficul, imaginea și preimaginea unei mulțimi, funcțiile egale, restricțiile și funcțiile modul, parte întreagă și parte fracționară. Urmează 15 probleme pe trei niveluri.",
+        "en": "The image of a function is the set of all its values; a number y is in the image if the equation f(x) = y has a solution in the domain. The theory explains the graph, the image and preimage of a set, equal functions, restrictions and the absolute value, integer part and fractional part functions. Then come 15 problems on three levels."
+      },
+      "faq": [
+        {
+          "q": {
+            "ro": "Cum aflu imaginea unei funcții?",
+            "en": "How do I find the image of a function?"
+          },
+          "a": {
+            "ro": "Un număr y aparține imaginii dacă ecuația f(x) = y are cel puțin o soluție în domeniu. Rezolvi ecuația cu necunoscuta x și vezi pentru ce valori ale lui y soluția există și aparține domeniului. Pe grafic, imaginea este mulțimea ordonatelor punctelor graficului.",
+            "en": "A number y is in the image if the equation f(x) = y has at least one solution in the domain. Solve the equation for x and see for which values of y the solution exists and lies in the domain. On the graph, the image is the set of the ordinates of its points."
+          }
+        },
+        {
+          "q": {
+            "ro": "Când sunt două funcții egale?",
+            "en": "When are two functions equal?"
+          },
+          "a": {
+            "ro": "Când au același domeniu, același codomeniu și aceeași valoare în fiecare punct al domeniului. Formulele pot arăta diferit: pe mulțimea {0, 1}, funcțiile x² și x sunt egale. Aceeași formulă pe domenii diferite dă însă funcții diferite.",
+            "en": "When they have the same domain, the same codomain and the same value at every point of the domain. The formulas may look different: on the set {0, 1}, the functions x² and x are equal. The same formula on different domains, however, gives different functions."
+          }
+        },
+        {
+          "q": {
+            "ro": "Este imaginea unei funcții același lucru cu codomeniul?",
+            "en": "Is the image of a function the same as its codomain?"
+          },
+          "a": {
+            "ro": "Nu neapărat. Codomeniul se alege când definim funcția, iar imaginea se calculează: este mulțimea valorilor pe care funcția le ia efectiv. Imaginea este mereu o submulțime a codomeniului; de exemplu, pentru f: ℝ → ℝ, f(x) = x², imaginea este [0, ∞).",
+            "en": "Not necessarily. The codomain is chosen when we define the function, while the image is computed: it is the set of values the function actually takes. The image is always a subset of the codomain; for example, for f: ℝ → ℝ, f(x) = x², the image is [0, ∞)."
+          }
+        }
+      ],
+      "alsoKind": "teorie",
+      "seoTitle": {
+        "ro": "Imaginea funcției, funcții egale – fișă",
+        "en": "Image of a function, equal functions worksheet"
+      },
+      "results": {
+        "version": 1,
+        "checks": 36
+      }
     }
   ],
-  "nextUid": 1047,
+  "nextUid": 1049,
   "retired": []
 }

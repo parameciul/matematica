@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://lauramiron.mqgrader.ro/en/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/"/>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://lauramiron.mqgrader.ro/en/despre</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/despre"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/despre"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/despre"/>
@@ -73,14 +73,14 @@
   </url>
   <url>
     <loc>https://lauramiron.mqgrader.ro/clasa-9</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/clasa-9"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/clasa-9"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/clasa-9"/>
   </url>
   <url>
     <loc>https://lauramiron.mqgrader.ro/en/clasa-9</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/clasa-9"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/clasa-9"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/clasa-9"/>
@@ -726,5 +726,33 @@
   <url>
     <loc>https://lauramiron.mqgrader.ro/materiale/joc-craciun-divizibilitate-1046</loc>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://lauramiron.mqgrader.ro/materiale/fisa-lucru-notiunea-de-functie-1047</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/materiale/fisa-lucru-notiunea-de-functie-1047"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-notiunea-de-functie-1047"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/materiale/fisa-lucru-notiunea-de-functie-1047"/>
+  </url>
+  <url>
+    <loc>https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-notiunea-de-functie-1047</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/materiale/fisa-lucru-notiunea-de-functie-1047"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-notiunea-de-functie-1047"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/materiale/fisa-lucru-notiunea-de-functie-1047"/>
+  </url>
+  <url>
+    <loc>https://lauramiron.mqgrader.ro/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048"/>
+  </url>
+  <url>
+    <loc>https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lauramiron.mqgrader.ro/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauramiron.mqgrader.ro/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048"/>
   </url>
 </urlset>

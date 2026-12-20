@@ -2886,6 +2886,652 @@ b) Calculate the length of segment $AC$ and the distance from point $O$ to the l
 
 ## Clasa a IX-a / Grade 9
 
+### Fișă de lucru: noțiunea de funcție
+- Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-lucru-notiunea-de-functie-1047
+- Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-notiunea-de-functie-1047
+- Author: Laura Miron. License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Published: 2026-12-20. Updated: 2026-12-20.
+- Fișă pentru clasa a IX-a: noțiunea de funcție, domeniu, codomeniu, moduri de a descrie o funcție, graficul și domeniul maxim de definiție.
+- Rezumat: O funcție asociază fiecărui element din domeniu o singură imagine din codomeniu. Teoria arată când o corespondență este funcție, cum descriem o funcție prin cuvinte, diagramă, tabel, formulă, grafic sau algoritm și cum aflăm domeniul maxim de definiție. Urmează 13 probleme pe trei niveluri.
+- Întrebări frecvente:
+  - Q: Când o corespondență între două mulțimi nu este funcție?
+  - A: Când un element din domeniu nu are niciun corespondent sau are doi ori mai mulți corespondenți. În codomeniu nu există nicio cerință: un element poate primi mai multe săgeți sau niciuna. De exemplu, „fiecărui număr natural nenul îi asociem un divizor al său” nu este funcție, pentru că 6 are mai mulți divizori.
+  - Q: Cum recunosc pe un desen graficul unei funcții?
+  - A: Folosești testul dreptei verticale: orice dreaptă verticală x = a, cu a din domeniu, trebuie să taie curba într-un singur punct. Un cerc nu este graficul unei funcții, pentru că o dreaptă verticală îl taie în două puncte.
+  - Q: Cum aflu domeniul maxim de definiție al unei funcții date prin formulă?
+  - A: Scrii condițiile ca formula să aibă sens: fiecare numitor diferit de 0 și fiecare expresie de sub un radical de ordin par mai mare sau egală cu 0. Domeniul maxim este mulțimea numerelor reale care îndeplinesc toate condițiile.
+
+1. Ce este o funcție
+Multe mărimi depind de altele: costul unei călătorii depinde de numărul de kilometri, aria unui pătrat depinde de latura lui. Fiecărei valori de intrare îi corespunde o singură valoare de ieșire.
+Definiție
+Fie $A$ și $B$ două mulțimi nevide. O funcție $f:A\to B$ este o lege de corespondență prin care fiecărui element $x\in A$ i se asociază un singur element $f(x)\in B$.
+- $A$ este domeniul de definiție, $B$ este codomeniul, iar regula care dă $f(x)$ este legea de corespondență. O funcție este determinată de toate trei.
+- $x$ se numește argument (variabila independentă); $f(x)$ este imaginea lui $x$ prin $f$ sau valoarea funcției în $x$. Scriem și $x\mapsto f(x)$.
+- Dacă $A,B\subseteq\mathbb{R}$, funcția se numește funcție numerică.
+Exemplu
+$f:\mathbb{R}\to\mathbb{R}$, $f(x)=x^2$: $f(-3)=9$, $f(3)=9$, $f(0)=0$. Două elemente diferite pot avea aceeași imagine.
+Legătura cu capitolul anterior: un șir $(a_n)_{n\ge 1}$ este o funcție $f:\mathbb{N}^*\to\mathbb{R}$, $f(n)=a_n$.
+2. Când o corespondență nu este funcție
+O corespondență între $A$ și $B$ este funcție numai dacă sunt îndeplinite ambele condiții:
+- fiecare element din $A$ are un corespondent în $B$;
+- niciun element din $A$ nu are doi sau mai mulți corespondenți.
+În codomeniu, lucrurile sunt libere: un element din $B$ poate primi mai multe săgeți sau niciuna.
+Contraexemplu
+Fiecărui număr real $x$ îi asociem numerele $y$ cu $y^2=x$. Lui $-1$ nu îi corespunde niciun număr, iar lui $4$ îi corespund două ($-2$ și $2$). Nu este funcție.
+3. Modalități de a descrie o funcție
+Aceeași funcție $f:\{0,1,2,3\}\to\mathbb{N}$ poate fi descrisă în mai multe moduri:
+Modul
+Exemplu
+Este util când...
+în cuvinte (descriptiv)
+„fiecărui număr îi asociem dublul lui, mărit cu 1”
+nu avem o formulă (de exemplu, numărul divizorilor lui $n$)
+diagramă
+săgeți de la 0, 1, 2, 3 spre 1, 3, 5, 7
+domeniul are puține elemente
+tabel de valori (sintetic)
+$x$: 0, 1, 2, 3; $f(x)$: 1, 3, 5, 7
+domeniul este finit sau valorile sunt măsurate
+formulă (analitic)
+$f(x)=2x+1$
+vrem să calculăm rapid orice valoare
+grafic
+punctele $(0,1)$, $(1,3)$, $(2,5)$, $(3,7)$
+vrem să vedem cum se schimbă valorile
+algoritm
+citește x; y ← 2·x + 1; scrie y
+calculul se face pe pași (informatică)
+Funcții definite pe ramuri. Legea poate fi dată prin formule diferite pe porțiuni ale domeniului. Ramura se alege după valoarea lui $x$:
+$$f:\mathbb{R}\to\mathbb{R},\quad f(x)=\begin{cases}x+2, & x<1\\ 3-x, & x\ge 1\end{cases};\qquad f(0)=0+2=2,\quad f(1)=3-1=2,\quad f(5)=3-5=-2.$$
+Graficul funcției $f:A\to B$ este mulțimea $G_f=\{(x,f(x))\mid x\in A\}$. Pentru o funcție numerică, îl reprezentăm într-un reper cartezian. Dacă domeniul este finit, graficul este format din puncte izolate.
+Testul dreptei verticale
+O curbă este graficul unei funcții $f:A\to\mathbb{R}$ dacă orice dreaptă verticală $x=a$, cu $a\in A$, o intersectează într-un singur punct, iar curba nu are puncte cu abscisa în afara lui $A$.
+4. Domeniul maxim de definiție
+Când o funcție numerică este dată doar prin formulă, domeniul ei este, implicit, domeniul maxim de definiție: mulțimea numerelor reale $x$ pentru care formula are sens. Punem condițiile: numitorul este diferit de 0; expresia de sub un radical de ordin par este mai mare sau egală cu 0.
+Exemplu
+$f(x)=\frac{\sqrt{x-1}}{x-3}$: punem condițiile $x-1\ge 0$ și $x-3\ne 0$, deci $D=[1,3)\cup(3,\infty)$.
+5. Greșeli frecvente
+De reținut
+- $f(a+1)$ nu este $f(a)+1$. Pentru $f(x)=2x-3$: $f(a+1)=2a-1$, iar $f(a)+1=2a-2$.
+- $f$ este funcția, iar $f(x)$ este un număr: valoarea funcției în $x$.
+- La o funcție pe ramuri, ramura se alege după valoarea lui $x$, nu după rezultat.
+- Nu toate elementele codomeniului trebuie să fie imagini. Dar fiecare element al domeniului trebuie să aibă o imagine, și numai una.
+Partea I – Exerciții de bază
+-
+Mulțimile $A=\{1,2,3\}$ și $B=\{a,b,c\}$ sunt reprezentate prin diagrame. Care dintre corespondențele de mai jos definesc o funcție $f:A\to B$? Pentru celelalte, precizați ce condiție din definiție nu este respectată.
+-
+Se consideră funcția $f:\{-1,0,1,2,3\}\to\mathbb{Z}$, $f(x)=x^2-2x$.
+a) Completați tabelul de valori:
+$x$
+$-1$
+$0$
+$1$
+$2$
+$3$
+$f(x)$
+b) Reprezentați funcția printr-o diagramă, luând drept codomeniu mulțimea $B=\{-1,0,1,2,3\}$.
+c) Determinați valorile lui $x$ pentru care $f(x)=3$, apoi pe cele pentru care $f(x)=0$.
+-
+Se consideră funcția $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x-3$.
+a) Calculați $f(0)$, $f(-1)$, $f\left(\frac{1}{2}\right)$ și $f\left(\sqrt{2}\right)$.
+b) Determinați numărul real $x$ pentru care $f(x)=7$.
+c) Calculați $f(a+1)$ și $f(a)+1$, unde $a\in\mathbb{R}$. Sunt egale?
+-
+Se consideră funcția $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\begin{cases}x+2, & x<1\\ 3-x, & x\ge 1\end{cases}$. Calculați $f(-3)$, $f(0)$, $f(1)$, $f(2)$ și $f(-2)+f(4)$.
+-
+Stabiliți care dintre următoarele corespondențe sunt funcții. Justificați. Pentru funcții, precizați domeniul de definiție și un codomeniu potrivit.
+a) Fiecărui elev al clasei tale îi asociem data lui de naștere.
+b) Fiecărei zile din luna noiembrie 2026 îi asociem temperatura maximă înregistrată în acea zi la Timișoara.
+c) Fiecărui număr natural nenul îi asociem un divizor al său.
+d) Fiecărui număr real îi asociem pătratul său.
+e) Fiecărui număr real $x$ îi asociem numerele reale $y$ pentru care $y^2=x$.
+f) Fiecărui elev al clasei îi asociem un frate sau o soră.
+-
+Determinați domeniul maxim de definiție $D\subseteq\mathbb{R}$ pentru funcțiile $f:D\to\mathbb{R}$ date prin:
+a) $f(x)=\frac{3x+1}{x-5}$;
+b) $f(x)=\sqrt{2x-6}$;
+c) $f(x)=\frac{1}{x^2-4}$.
+Partea a II-a – Aplicații
+-
+În figura de mai jos este reprezentat graficul unei funcții $f$.
+a) Precizați domeniul de definiție al funcției $f$.
+b) Determinați $f(-3)$, $f(-1)$, $f(0)$, $f(2)$ și $f(4)$.
+c) Determinați valorile lui $x$ pentru care $f(x)=2$.
+d) Punctul $M(0,2)$ aparține graficului funcției $f$? Justificați.
+e) Există $x$ pentru care $f(x)=5$? Dar pentru care $f(x)=4$?
+-
+Care dintre curbele de mai jos poate fi graficul unei funcții $f:[-2,2]\to\mathbb{R}$? Justificați, trasând drepte verticale.
+-
+Într-o parcare, prima oră costă 4 lei, iar fiecare oră următoare costă 3 lei. Plata se face pe ore întregi, iar o mașină poate staționa cel mult 8 ore. Notăm cu $c(n)$ suma plătită (în lei) pentru $n$ ore de staționare.
+a) Completați tabelul:
+$n$
+1
+2
+3
+4
+5
+6
+7
+8
+$c(n)$
+b) Explicați de ce $c$ este o funcție. Care este domeniul ei de definiție?
+c) Scrieți formula funcției $c$.
+d) Ioana are 20 de lei. Cel mult câte ore poate staționa în parcare?
+e) Poate plăti cineva, la ieșirea din parcare, exact 20 de lei? Justificați.
+-
+Se consideră algoritmul de mai jos.
+citește x (număr real)
+dacă x < 0 atunci
+y ← -2·x
+altfel
+y ← x·x + 1
+scrie y
+a) Ce se afișează pentru $x=-3$? Dar pentru $x=0$ și pentru $x=2{,}5$?
+b) Algoritmul descrie o funcție $f:\mathbb{R}\to\mathbb{R}$, $f(x)=y$. Scrieți formula ei, pe ramuri.
+c) Determinați toate valorile lui $x$ pentru care se afișează 10.
+d) Există $x$ pentru care se afișează 0? Justificați.
+-
+Funcția $d:\{1,2,3,\ldots,8\}\to\mathbb{N}$ asociază fiecărui număr $n$ numărul divizorilor naturali ai lui $n$.
+a) Completați tabelul:
+$n$
+1
+2
+3
+4
+5
+6
+7
+8
+$d(n)$
+b) Reprezentați grafic funcția $d$: desenați punctele $(n,d(n))$ într-un reper cartezian, fără să le uniți.
+c) Pentru ce valori ale lui $n$ avem $d(n)=2$? Cum se numesc aceste numere?
+d) Puteți descrie funcția $d$ printr-o formulă simplă? Ce mod de descriere este cel mai potrivit aici?
+Partea a III-a – Provocări
+-
+Câte funcții există?
+a) Fie $A=\{1,2\}$ și $B=\{a,b,c\}$. Scrieți, cu ajutorul tabelelor de valori, toate funcțiile $f:A\to B$. Câte sunt?
+b) Câte funcții $f:\{1,2,3\}\to\{0,1\}$ există? Câte dintre ele verifică relația $f(1)+f(2)+f(3)=2$?
+c) Formulați o ipoteză: câte funcții $f:A\to B$ există, dacă $A$ are $m$ elemente, iar $B$ are $n$ elemente? Justificați.
+-
+O funcție poate fi descrisă și printr-o relație pe care o verifică (o ecuație funcțională). Funcția $f:\mathbb{R}\to\mathbb{R}$ verifică relația $f(x)+2f(1-x)=3x$, pentru orice $x\in\mathbb{R}$.
+a) Înlocuind $x=0$, apoi $x=1$, calculați $f(0)$ și $f(1)$.
+b) Înlocuind $x$ cu $1-x$ în relația dată, determinați formula funcției $f$.
+c) Verificați că funcția găsită respectă relația dată.
+
+--- EN ---
+
+A function assigns to each element of the domain exactly one image in the codomain. The theory shows when a correspondence is a function, how to describe a function in words, by a diagram, a table, a formula, a graph or an algorithm, and how to find the largest domain. Then come 13 problems on three levels.
+
+Q: When is a correspondence between two sets not a function?
+A: When an element of the domain has no corresponding element, or has two or more. There is no condition on the codomain: an element may receive several arrows or none. For example, “to each non-zero natural number we assign one of its divisors” is not a function, because 6 has several divisors.
+Q: How can I recognise the graph of a function in a drawing?
+A: Use the vertical line test: every vertical line x = a, with a in the domain, must meet the curve in exactly one point. A circle is not the graph of a function, because a vertical line meets it in two points.
+Q: How do I find the largest domain of a function given by a formula?
+A: Write the conditions for the formula to make sense: every denominator different from 0 and every expression under a radical of even order greater than or equal to 0. The largest domain is the set of real numbers that satisfy all the conditions.
+
+1. What is a function
+Many quantities depend on others: the cost of a trip depends on the number of kilometres, the area of a square depends on its side. Each input value corresponds to exactly one output value.
+Definition
+Let $A$ and $B$ be two non-empty sets. A function $f:A\to B$ is a rule that assigns to each element $x\in A$ exactly one element $f(x)\in B$.
+- $A$ is the domain, $B$ is the codomain, and the rule that gives $f(x)$ is the rule of the function. A function is determined by all three.
+- $x$ is called the argument (the independent variable); $f(x)$ is the image of $x$ under $f$, or the value of the function at $x$. We also write $x\mapsto f(x)$.
+- If $A,B\subseteq\mathbb{R}$, the function is called a real function.
+Example
+$f:\mathbb{R}\to\mathbb{R}$, $f(x)=x^2$: $f(-3)=9$, $f(3)=9$, $f(0)=0$. Two different elements can have the same image.
+Link with the previous chapter: a sequence $(a_n)_{n\ge 1}$ is a function $f:\mathbb{N}^*\to\mathbb{R}$, $f(n)=a_n$.
+2. When a correspondence is not a function
+A correspondence between $A$ and $B$ is a function only if both conditions hold:
+- every element of $A$ has a corresponding element in $B$;
+- no element of $A$ has two or more corresponding elements.
+In the codomain, things are free: an element of $B$ may receive several arrows or none.
+Counterexample
+To each real number $x$ we assign the numbers $y$ with $y^2=x$. No number corresponds to $-1$, and two numbers correspond to $4$ ($-2$ and $2$). This is not a function.
+3. Ways of describing a function
+The same function $f:\{0,1,2,3\}\to\mathbb{N}$ can be described in several ways:
+Way
+Example
+Useful when...
+in words (descriptive)
+“to each number we assign its double, plus 1”
+there is no formula (for example, the number of divisors of $n$)
+diagram
+arrows from 0, 1, 2, 3 to 1, 3, 5, 7
+the domain has few elements
+table of values (synthetic)
+$x$: 0, 1, 2, 3; $f(x)$: 1, 3, 5, 7
+the domain is finite or the values are measured
+formula (analytic)
+$f(x)=2x+1$
+we want to compute any value quickly
+graph
+the points $(0,1)$, $(1,3)$, $(2,5)$, $(3,7)$
+we want to see how the values change
+algorithm
+read x; y ← 2·x + 1; write y
+the computation is done in steps (computer science)
+Piecewise functions. The rule can be given by different formulas on parts of the domain. The branch is chosen by the value of $x$:
+$$f:\mathbb{R}\to\mathbb{R},\quad f(x)=\begin{cases}x+2, & x<1\\ 3-x, & x\ge 1\end{cases};\qquad f(0)=0+2=2,\quad f(1)=3-1=2,\quad f(5)=3-5=-2.$$
+The graph of the function $f:A\to B$ is the set $G_f=\{(x,f(x))\mid x\in A\}$. For a real function, we draw it in a Cartesian coordinate system. If the domain is finite, the graph consists of isolated points.
+The vertical line test
+A curve is the graph of a function $f:A\to\mathbb{R}$ if every vertical line $x=a$, with $a\in A$, meets it in exactly one point, and the curve has no points with the abscissa outside $A$.
+4. The largest domain of definition
+When a real function is given only by a formula, its domain is, by default, the largest domain of definition: the set of real numbers $x$ for which the formula makes sense. We set the conditions: the denominator is not 0; the expression under a radical of even order is greater than or equal to 0.
+Example
+$f(x)=\frac{\sqrt{x-1}}{x-3}$: we set the conditions $x-1\ge 0$ and $x-3\ne 0$, so $D=[1,3)\cup(3,\infty)$.
+5. Common mistakes
+Remember
+- $f(a+1)$ is not $f(a)+1$. For $f(x)=2x-3$: $f(a+1)=2a-1$, while $f(a)+1=2a-2$.
+- $f$ is the function, and $f(x)$ is a number: the value of the function at $x$.
+- For a piecewise function, the branch is chosen by the value of $x$, not by the result.
+- Not every element of the codomain has to be an image. But every element of the domain must have an image, and only one.
+Part I – Basic exercises
+-
+The sets $A=\{1,2,3\}$ and $B=\{a,b,c\}$ are shown in diagrams. Which of the correspondences below define a function $f:A\to B$? For the others, say which condition of the definition fails.
+-
+Consider the function $f:\{-1,0,1,2,3\}\to\mathbb{Z}$, $f(x)=x^2-2x$.
+a) Fill in the table of values:
+$x$
+$-1$
+$0$
+$1$
+$2$
+$3$
+$f(x)$
+b) Represent the function by a diagram, taking the set $B=\{-1,0,1,2,3\}$ as the codomain.
+c) Find the values of $x$ for which $f(x)=3$, then those for which $f(x)=0$.
+-
+Consider the function $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x-3$.
+a) Compute $f(0)$, $f(-1)$, $f\left(\frac{1}{2}\right)$ and $f\left(\sqrt{2}\right)$.
+b) Find the real number $x$ for which $f(x)=7$.
+c) Compute $f(a+1)$ and $f(a)+1$, where $a\in\mathbb{R}$. Are they equal?
+-
+Consider the function $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\begin{cases}x+2, & x<1\\ 3-x, & x\ge 1\end{cases}$. Compute $f(-3)$, $f(0)$, $f(1)$, $f(2)$ and $f(-2)+f(4)$.
+-
+Decide which of the following correspondences are functions. Justify. For the functions, state the domain and a suitable codomain.
+a) To each student in your class we assign their date of birth.
+b) To each day of November 2026 we assign the highest temperature recorded that day in Timișoara.
+c) To each non-zero natural number we assign one of its divisors.
+d) To each real number we assign its square.
+e) To each real number $x$ we assign the real numbers $y$ for which $y^2=x$.
+f) To each student in the class we assign a brother or a sister.
+-
+Find the largest domain of definition $D\subseteq\mathbb{R}$ for the functions $f:D\to\mathbb{R}$ given by:
+a) $f(x)=\frac{3x+1}{x-5}$;
+b) $f(x)=\sqrt{2x-6}$;
+c) $f(x)=\frac{1}{x^2-4}$.
+Part II – Applications
+-
+The figure below shows the graph of a function $f$.
+a) State the domain of the function $f$.
+b) Find $f(-3)$, $f(-1)$, $f(0)$, $f(2)$ and $f(4)$.
+c) Find the values of $x$ for which $f(x)=2$.
+d) Does the point $M(0,2)$ lie on the graph of $f$? Justify.
+e) Is there an $x$ with $f(x)=5$? What about $f(x)=4$?
+-
+Which of the curves below can be the graph of a function $f:[-2,2]\to\mathbb{R}$? Justify by drawing vertical lines.
+-
+In a car park, the first hour costs 4 lei and each following hour costs 3 lei. You pay for whole hours, and a car may stay at most 8 hours. Let $c(n)$ be the amount paid (in lei) for $n$ hours of parking.
+a) Fill in the table:
+$n$
+1
+2
+3
+4
+5
+6
+7
+8
+$c(n)$
+b) Explain why $c$ is a function. What is its domain?
+c) Write the formula of the function $c$.
+d) Ioana has 20 lei. At most how many hours can she park?
+e) Can anyone pay exactly 20 lei when leaving the car park? Justify.
+-
+Consider the algorithm below.
+read x (real number)
+if x < 0 then
+y ← -2·x
+else
+y ← x·x + 1
+write y
+a) What is written for $x=-3$? And for $x=0$ and for $x=2{,}5$?
+b) The algorithm describes a function $f:\mathbb{R}\to\mathbb{R}$, $f(x)=y$. Write its formula, piecewise.
+c) Find all the values of $x$ for which the output is 10.
+d) Is there an $x$ for which the output is 0? Justify.
+-
+The function $d:\{1,2,3,\ldots,8\}\to\mathbb{N}$ assigns to each number $n$ the number of natural divisors of $n$.
+a) Fill in the table:
+$n$
+1
+2
+3
+4
+5
+6
+7
+8
+$d(n)$
+b) Draw the graph of the function $d$: plot the points $(n,d(n))$ in a Cartesian coordinate system, without joining them.
+c) For which values of $n$ is $d(n)=2$? What are these numbers called?
+d) Can you describe the function $d$ by a simple formula? Which way of describing it suits best here?
+Part III – Challenges
+-
+How many functions are there?
+a) Let $A=\{1,2\}$ and $B=\{a,b,c\}$. Using tables of values, write all the functions $f:A\to B$. How many are there?
+b) How many functions $f:\{1,2,3\}\to\{0,1\}$ are there? How many of them satisfy $f(1)+f(2)+f(3)=2$?
+c) Make a conjecture: how many functions $f:A\to B$ are there if $A$ has $m$ elements and $B$ has $n$ elements? Justify.
+-
+A function can also be described by a relation it satisfies (a functional equation). The function $f:\mathbb{R}\to\mathbb{R}$ satisfies $f(x)+2f(1-x)=3x$ for every $x\in\mathbb{R}$.
+a) Substituting $x=0$, then $x=1$, compute $f(0)$ and $f(1)$.
+b) Replacing $x$ by $1-x$ in the given relation, find the formula of the function $f$.
+c) Check that the function you found satisfies the given relation.
+
+---
+
+### Fișă de lucru: imaginea unei funcții, funcții egale
+- Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048
+- Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048
+- Author: Laura Miron. License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Published: 2026-12-20. Updated: 2026-12-20.
+- Fișă pentru clasa a IX-a: graficul, imaginea unei funcții, imaginea și preimaginea unei mulțimi, funcții egale, restricții, modul și parte întreagă.
+- Rezumat: Imaginea unei funcții este mulțimea tuturor valorilor ei; un număr y aparține imaginii dacă ecuația f(x) = y are soluție în domeniu. Teoria explică graficul, imaginea și preimaginea unei mulțimi, funcțiile egale, restricțiile și funcțiile modul, parte întreagă și parte fracționară. Urmează 15 probleme pe trei niveluri.
+- Întrebări frecvente:
+  - Q: Cum aflu imaginea unei funcții?
+  - A: Un număr y aparține imaginii dacă ecuația f(x) = y are cel puțin o soluție în domeniu. Rezolvi ecuația cu necunoscuta x și vezi pentru ce valori ale lui y soluția există și aparține domeniului. Pe grafic, imaginea este mulțimea ordonatelor punctelor graficului.
+  - Q: Când sunt două funcții egale?
+  - A: Când au același domeniu, același codomeniu și aceeași valoare în fiecare punct al domeniului. Formulele pot arăta diferit: pe mulțimea {0, 1}, funcțiile x² și x sunt egale. Aceeași formulă pe domenii diferite dă însă funcții diferite.
+  - Q: Este imaginea unei funcții același lucru cu codomeniul?
+  - A: Nu neapărat. Codomeniul se alege când definim funcția, iar imaginea se calculează: este mulțimea valorilor pe care funcția le ia efectiv. Imaginea este mereu o submulțime a codomeniului; de exemplu, pentru f: ℝ → ℝ, f(x) = x², imaginea este [0, ∞).
+
+Ce știm deja. O funcție $f:A\to B$ asociază fiecărui element $x\in A$ (argumentul) un singur element $f(x)\in B$, imaginea lui $x$. Un element $x\in A$ cu $f(x)=y$ este o preimagine a lui $y$. Un element din $B$ poate avea mai multe preimagini, una singură sau niciuna.
+1. Moduri de a descrie o funcție
+- prin diagramă (cu săgeți), când domeniul are puține elemente;
+- prin tabel de valori: pe primul rând argumentele $x$, pe al doilea imaginile $f(x)$;
+- prin formulă, de exemplu $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x-1$; formula poate fi diferită pe porțiuni ale domeniului (funcție definită pe ramuri);
+- în cuvinte, de exemplu „fiecărui număr natural îi asociem restul împărțirii lui la 3”;
+- prin grafic.
+2. Graficul unei funcții
+Graficul funcției $f:A\to B$ este mulțimea perechilor $G_f=\{(x,f(x))\mid x\in A\}$. Pentru o funcție numerică desenăm aceste perechi ca puncte într-un reper cartezian.
+Un punct pe grafic
+$M(a,b)\in G_f$ dacă și numai dacă $a\in A$ și $f(a)=b$.
+Exemplu. Pentru $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x-1$: $M(3,5)\in G_f$, pentru că $f(3)=5$; $N(1,2)\notin G_f$, pentru că $f(1)=1\ne 2$.
+3. Imaginea unei funcții. Imaginea și preimaginea unei mulțimi
+Fie $f:A\to B$.
+- Imaginea funcției este mulțimea tuturor valorilor ei: $\operatorname{Im} f=f(A)=\{f(x)\mid x\in A\}$. Avem $\operatorname{Im} f\subseteq B$, dar nu neapărat $\operatorname{Im} f=B$.
+- Imaginea unei submulțimi $A'\subseteq A$: $f(A')=\{f(x)\mid x\in A'\}$.
+- Preimaginea unei submulțimi $B'\subseteq B$ este mulțimea elementelor din $A$ care au imaginea în $B'$: $f^{-1}(B')=\{x\in A\mid f(x)\in B'\}$. Mulțimea preimaginilor lui $y$ este $f^{-1}(\{y\})$; ea poate fi vidă.
+Atenție: $f^{-1}(B')$ este doar o notație; ea are sens pentru orice funcție.
+Exemplu. $f:\{-2,-1,0,1,2\}\to\mathbb{Z}$, $f(x)=x^2$. Atunci $\operatorname{Im} f=\{0,1,4\}$, $f(\{1,2\})=\{1,4\}$, $f^{-1}(\{4\})=\{-2,2\}$, $f^{-1}(\{3\})=\emptyset$.
+Metodă: cum aflăm imaginea
+$y\in\operatorname{Im} f$ dacă și numai dacă ecuația $f(x)=y$ are cel puțin o soluție $x\in A$. Rezolvăm ecuația cu necunoscuta $x$ și vedem pentru ce valori ale lui $y$ soluția există și aparține lui $A$.
+Exemplu. $f:[1,4]\to\mathbb{R}$, $f(x)=2x+1$. Ecuația $2x+1=y$ are soluția $x=\frac{y-1}{2}$. Ea aparține lui $[1,4]$ dacă $1\le\frac{y-1}{2}\le 4$, adică $3\le y\le 9$. Deci $\operatorname{Im} f=[3,9]$.
+Pe grafic, $\operatorname{Im} f$ se citește pe axa $Oy$: este mulțimea ordonatelor punctelor graficului („umbra” graficului pe $Oy$). Preimaginile unui număr $b$ sunt abscisele punctelor în care dreapta orizontală $y=b$ taie graficul.
+4. Funcții egale
+Funcțiile $f:A\to B$ și $g:C\to D$ sunt egale ($f=g$) dacă au același domeniu ($A=C$), același codomeniu ($B=D$) și $f(x)=g(x)$ pentru orice $x\in A$.
+- $f,g:\mathbb{R}\to\mathbb{R}$, $f(x)=|x|$, $g(x)=\sqrt{x^2}$ sunt egale, pentru că $\sqrt{x^2}=|x|$ pentru orice $x\in\mathbb{R}$.
+- $f,g:\{0,1\}\to\mathbb{R}$, $f(x)=x^2$, $g(x)=x$ sunt egale ($f(0)=g(0)=0$, $f(1)=g(1)=1$), deși formulele diferă.
+- $f:\mathbb{R}\setminus\{1\}\to\mathbb{R}$, $f(x)=\frac{x^2-1}{x-1}$ și $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x+1$ nu sunt egale: au domenii diferite.
+Ca să arătăm că $f\ne g$, ajunge un singur $x$ cu $f(x)\ne g(x)$ sau domenii (codomenii) diferite.
+5. Restricția unei funcții
+Dacă $f:A\to B$ și $A'\subseteq A$, restricția lui $f$ la $A'$ este funcția $f|_{A'}:A'\to B$, $f|_{A'}(x)=f(x)$: păstrăm legea, dar micșorăm domeniul.
+Exemplu. $f:\mathbb{R}\to\mathbb{R}$, $f(x)=|x|$. Restricția la $[0,\infty)$ are legea $x$, iar restricția la $(-\infty,0)$ are legea $-x$. Imaginea se poate schimba: $\operatorname{Im} f=[0,\infty)$, dar $f(\{-1,1\})=\{1\}$.
+6. Trei funcții de care avem nevoie
+Toate trei sunt definite pe $\mathbb{R}$:
+- modulul: $\lvert x\rvert=x$ pentru $x\ge 0$ și $\lvert x\rvert=-x$ pentru $x<0$;
+- partea întreagă $[x]$ este cel mai mare număr întreg mai mic sau egal cu $x$: $[x]=k$ dacă și numai dacă $k\in\mathbb{Z}$ și $k\le x<k+1$;
+- partea fracționară: $\{x\}=x-[x]$.
+Funcția
+Exemple
+Imaginea
+$f(x)=\lvert x\rvert$
+$\lvert -3{,}5\rvert=3{,}5$; $\lvert 2\rvert=2$
+$[0,\infty)$
+$f(x)=[x]$
+$[2{,}7]=2$; $[-1{,}3]=-2$; $[5]=5$
+$\mathbb{Z}$
+$f(x)=\{x\}$
+$\{2{,}7\}=0{,}7$; $\{-1{,}3\}=0{,}7$; $\{5\}=0$
+$[0,1)$
+De reținut
+- $f$ este funcția; $f(x)$ este un număr, valoarea funcției în $x$.
+- Codomeniul se alege; imaginea se calculează. În general $\operatorname{Im} f\subseteq B$.
+- Funcții egale: domeniu, codomeniu și valori, toate trei la fel. Aceeași formulă pe domenii diferite dă funcții diferite.
+- $[-1{,}3]$ este $-2$, nu $-1$: partea întreagă „rotunjește în jos”.
+Partea I – Exerciții de bază
+-
+Funcția $f:A\to B$ este dată prin diagrama de mai jos.
+a) Scrieți mulțimile $A$ și $B$ și descrieți funcția printr-un tabel de valori.
+b) Determinați $\operatorname{Im} f$. Este adevărat că $\operatorname{Im} f=B$?
+c) Determinați $f^{-1}(\{4\})$, $f^{-1}(\{5\})$ și $f^{-1}(\{2,7,9\})$.
+d) Determinați $f(\{1,3\})$ și scrieți graficul $G_f$ ca mulțime de perechi.
+-
+Se consideră funcția $f:\{-2,-1,0,1,2,3\}\to\mathbb{Z}$, $f(x)=x^2-x$.
+a) Descrieți funcția printr-un tabel de valori.
+b) Scrieți graficul $G_f$ ca mulțime de perechi și reprezentați-l într-un reper cartezian.
+c) Determinați $\operatorname{Im} f$ și $f(\{0,1,2\})$.
+d) Determinați preimaginile numerelor $2$, $0$ și $1$.
+-
+Se consideră funcția $f:\mathbb{R}\to\mathbb{R}$, $f(x)=3x-2$.
+a) Verificați care dintre punctele $A(1,1)$, $B(2,3)$ și $C(-1,-5)$ aparțin graficului funcției $f$.
+b) Determinați numărul real $a$ pentru care punctul $M(a,10)$ aparține graficului funcției $f$.
+c) Determinați numărul real $m$ pentru care punctul $N(m,m+4)$ aparține graficului funcției $f$.
+-
+Stabiliți, în fiecare caz, dacă funcțiile $f$ și $g$ sunt egale. Justificați.
+a) $f,g:\{-1,0,1\}\to\mathbb{R}$, $f(x)=x^3$, $g(x)=x$;
+b) $f,g:\{0,1,2\}\to\mathbb{R}$, $f(x)=x^2$, $g(x)=2x$;
+c) $f,g:\mathbb{R}\to\mathbb{R}$, $f(x)=(x+1)^2-(x-1)^2$, $g(x)=4x$;
+d) $f:\mathbb{R}\setminus\{2\}\to\mathbb{R}$, $f(x)=\frac{x^2-4}{x-2}$ și $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x+2$;
+e) $f,g:\mathbb{R}\to\mathbb{R}$, $f(x)=\sqrt{x^2}$, $g(x)=x$.
+-
+Se consideră funcția $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\begin{cases}1-x, & x<1\\ 2x-2, & x\ge 1\end{cases}$.
+a) Calculați $f(-2)$, $f(0)$, $f(1)$ și $f(3)$.
+b) Determinați mulțimea preimaginilor numărului $4$.
+c) Rezolvați ecuația $f(x)=-1$. Ce puteți spune despre numărul $-1$ și imaginea funcției $f$?
+-
+Se consideră funcțiile $f,g,h:\mathbb{R}\to\mathbb{R}$, $f(x)=\lvert x\rvert$, $g(x)=[x]$, $h(x)=\{x\}$.
+a) Calculați $f(x)$, $g(x)$ și $h(x)$ pentru fiecare dintre numerele $2{,}7$; $-1{,}3$; $-3$; $\frac{5}{2}$; $-\frac{1}{4}$.
+b) Determinați $f^{-1}(\{3\})$, $g^{-1}(\{2\})$ și $h^{-1}(\{0\})$.
+c) Scrieți $\operatorname{Im} f$, $\operatorname{Im} g$ și $\operatorname{Im} h$.
+Partea a II-a – Aplicații
+-
+În figura de mai jos este reprezentat graficul funcției $f:[-3,4]\to\mathbb{R}$, format din trei segmente.
+a) Determinați $f(-3)$, $f(-1)$, $f(0)$, $f(1)$ și $f(4)$.
+b) Determinați $\operatorname{Im} f$ și $f([1,4])$.
+c) Determinați preimaginile numerelor $2$ și $0$.
+d) Câte soluții are ecuația $f(x)=1$? Dar ecuația $f(x)=-2$? Dar ecuația $f(x)=3$?
+-
+Se consideră funcția $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\lvert x-2\rvert$.
+a) Scrieți legea restricției $g=f|_{[2,\infty)}$ și legea restricției $h=f|_{(-\infty,2)}$, fără modul.
+b) Determinați $f(\{0,1,2,3,4\})$.
+c) Determinați $\operatorname{Im} g$ și $\operatorname{Im} h$.
+-
+Un taxi percepe 5 lei la pornire și 3 lei pentru fiecare kilometru parcurs. Distanța unei curse este de cel mult 30 km. Notăm cu $c(x)$ prețul, în lei, al unei curse de $x$ km.
+a) Scrieți legea funcției $c$ și precizați domeniul ei de definiție.
+b) Calculați $c(4)$ și $c(12{,}5)$.
+c) Ce distanță a parcurs un client care a plătit 50 de lei?
+d) Determinați $\operatorname{Im} c$. Ce înseamnă această mulțime pentru clienți?
+e) Ce înseamnă faptul că punctul $P(10,35)$ aparține graficului funcției $c$?
+-
+Se consideră funcțiile $f,g:\{1,2\}\to\mathbb{R}$, $f(x)=x^2+a$, $g(x)=bx-1$, unde $a,b\in\mathbb{R}$.
+a) Determinați $a$ și $b$ astfel încât $f=g$.
+b) Pentru valorile găsite, sunt egale funcțiile $f_1,g_1:\{1,2,3\}\to\mathbb{R}$, $f_1(x)=x^2+a$, $g_1(x)=bx-1$? Justificați.
+-
+Funcția $f:\{0,1,2,3,4,5\}\to\{0,1,2,3,4\}$ asociază fiecărui număr $n$ restul împărțirii lui $n^2$ la $5$.
+a) Descrieți funcția $f$ printr-un tabel de valori și printr-o diagramă.
+b) Determinați $\operatorname{Im} f$ și preimaginile numerelor $4$ și $2$.
+c) Poate pătratul unui număr natural să aibă ultima cifră $2$, $3$, $7$ sau $8$? Folosiți rezultatul de la b).
+-
+Imaginea unei funcții definite pe un interval.
+a) Arătați că imaginea funcției $f:[-1,3]\to\mathbb{R}$, $f(x)=2x-1$, este $[-3,5]$.
+b) Determinați imaginea funcției $g:[-2,1]\to\mathbb{R}$, $g(x)=4-3x$.
+c) Determinați $f^{-1}([1,3])$, pentru funcția $f$ de la a).
+Partea a III-a – Provocări
+-
+Folosiți metoda: $y\in\operatorname{Im} f$ dacă și numai dacă ecuația $f(x)=y$ are soluție în domeniul funcției.
+a) Determinați imaginea funcției $f:\mathbb{R}\setminus\{1\}\to\mathbb{R}$, $f(x)=\frac{2x+1}{x-1}$.
+b) Se consideră funcția $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x^2-2x+3$. Arătați că $g(x)=(x-1)^2+2$, pentru orice $x\in\mathbb{R}$, și deduceți imaginea funcției $g$.
+-
+Fie $A=\{1,2,3\}$.
+a) Dați un exemplu de funcție $f:A\to A$ cu $\operatorname{Im} f=\{1,2\}$.
+b) Câte funcții $f:A\to A$ au imaginea $\{1,2\}$? Justificați.
+c) Câte funcții $f:A\to A$ au imaginea formată dintr-un singur element?
+-
+Se consideră funcția $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\lvert x-1\rvert+\lvert x+1\rvert$.
+a) Scrieți funcția $f$ pe ramuri, fără modul, pe intervalele $(-\infty,-1)$, $[-1,1]$ și $(1,\infty)$.
+b) Determinați $f^{-1}(\{4\})$ și $f^{-1}(\{2\})$.
+c) Determinați $\operatorname{Im} f$.
+
+--- EN ---
+
+The image of a function is the set of all its values; a number y is in the image if the equation f(x) = y has a solution in the domain. The theory explains the graph, the image and preimage of a set, equal functions, restrictions and the absolute value, integer part and fractional part functions. Then come 15 problems on three levels.
+
+Q: How do I find the image of a function?
+A: A number y is in the image if the equation f(x) = y has at least one solution in the domain. Solve the equation for x and see for which values of y the solution exists and lies in the domain. On the graph, the image is the set of the ordinates of its points.
+Q: When are two functions equal?
+A: When they have the same domain, the same codomain and the same value at every point of the domain. The formulas may look different: on the set {0, 1}, the functions x² and x are equal. The same formula on different domains, however, gives different functions.
+Q: Is the image of a function the same as its codomain?
+A: Not necessarily. The codomain is chosen when we define the function, while the image is computed: it is the set of values the function actually takes. The image is always a subset of the codomain; for example, for f: ℝ → ℝ, f(x) = x², the image is [0, ∞).
+
+What we already know. A function $f:A\to B$ assigns to each element $x\in A$ (the argument) exactly one element $f(x)\in B$, the image of $x$. An element $x\in A$ with $f(x)=y$ is a preimage of $y$. An element of $B$ can have several preimages, exactly one, or none.
+1. Ways of describing a function
+- by a diagram (with arrows), when the domain has few elements;
+- by a table of values: the arguments $x$ in the first row, the images $f(x)$ in the second;
+- by a formula, for example $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x-1$; the formula can differ on parts of the domain (piecewise function);
+- in words, for example “to each natural number we assign its remainder when divided by 3”;
+- by a graph.
+2. The graph of a function
+The graph of the function $f:A\to B$ is the set of pairs $G_f=\{(x,f(x))\mid x\in A\}$. For a real function we draw these pairs as points in a Cartesian coordinate system.
+A point on the graph
+$M(a,b)\in G_f$ if and only if $a\in A$ and $f(a)=b$.
+Example. For $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x-1$: $M(3,5)\in G_f$, because $f(3)=5$; $N(1,2)\notin G_f$, because $f(1)=1\ne 2$.
+3. The image of a function. The image and the preimage of a set
+Let $f:A\to B$.
+- The image of the function is the set of all its values: $\operatorname{Im} f=f(A)=\{f(x)\mid x\in A\}$. We have $\operatorname{Im} f\subseteq B$, but not necessarily $\operatorname{Im} f=B$.
+- The image of a subset $A'\subseteq A$: $f(A')=\{f(x)\mid x\in A'\}$.
+- The preimage of a subset $B'\subseteq B$ is the set of elements of $A$ whose image lies in $B'$: $f^{-1}(B')=\{x\in A\mid f(x)\in B'\}$. The set of preimages of $y$ is $f^{-1}(\{y\})$; it can be empty.
+Note: $f^{-1}(B')$ is only a notation; it makes sense for every function.
+Example. $f:\{-2,-1,0,1,2\}\to\mathbb{Z}$, $f(x)=x^2$. Then $\operatorname{Im} f=\{0,1,4\}$, $f(\{1,2\})=\{1,4\}$, $f^{-1}(\{4\})=\{-2,2\}$, $f^{-1}(\{3\})=\emptyset$.
+Method: how to find the image
+$y\in\operatorname{Im} f$ if and only if the equation $f(x)=y$ has at least one solution $x\in A$. We solve the equation with unknown $x$ and see for which values of $y$ the solution exists and belongs to $A$.
+Example. $f:[1,4]\to\mathbb{R}$, $f(x)=2x+1$. The equation $2x+1=y$ has the solution $x=\frac{y-1}{2}$. It belongs to $[1,4]$ if $1\le\frac{y-1}{2}\le 4$, that is $3\le y\le 9$. So $\operatorname{Im} f=[3,9]$.
+On the graph, $\operatorname{Im} f$ is read on the $Oy$ axis: it is the set of the ordinates of the points of the graph (the “shadow” of the graph on $Oy$). The preimages of a number $b$ are the abscissas of the points where the horizontal line $y=b$ meets the graph.
+4. Equal functions
+The functions $f:A\to B$ and $g:C\to D$ are equal ($f=g$) if they have the same domain ($A=C$), the same codomain ($B=D$) and $f(x)=g(x)$ for every $x\in A$.
+- $f,g:\mathbb{R}\to\mathbb{R}$, $f(x)=|x|$, $g(x)=\sqrt{x^2}$ are equal, because $\sqrt{x^2}=|x|$ for every $x\in\mathbb{R}$.
+- $f,g:\{0,1\}\to\mathbb{R}$, $f(x)=x^2$, $g(x)=x$ are equal ($f(0)=g(0)=0$, $f(1)=g(1)=1$), although the formulas differ.
+- $f:\mathbb{R}\setminus\{1\}\to\mathbb{R}$, $f(x)=\frac{x^2-1}{x-1}$ and $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x+1$ are not equal: their domains differ.
+To show that $f\ne g$, a single $x$ with $f(x)\ne g(x)$ is enough, or different domains (codomains).
+5. The restriction of a function
+If $f:A\to B$ and $A'\subseteq A$, the restriction of $f$ to $A'$ is the function $f|_{A'}:A'\to B$, $f|_{A'}(x)=f(x)$: we keep the rule but make the domain smaller.
+Example. $f:\mathbb{R}\to\mathbb{R}$, $f(x)=|x|$. The restriction to $[0,\infty)$ has the rule $x$, and the restriction to $(-\infty,0)$ has the rule $-x$. The image can change: $\operatorname{Im} f=[0,\infty)$, but $f(\{-1,1\})=\{1\}$.
+6. Three functions we need
+All three are defined on $\mathbb{R}$:
+- the absolute value: $\lvert x\rvert=x$ for $x\ge 0$ and $\lvert x\rvert=-x$ for $x<0$;
+- the integer part $[x]$ is the greatest integer less than or equal to $x$: $[x]=k$ if and only if $k\in\mathbb{Z}$ and $k\le x<k+1$;
+- the fractional part: $\{x\}=x-[x]$.
+The function
+Examples
+The image
+$f(x)=\lvert x\rvert$
+$\lvert -3{,}5\rvert=3{,}5$; $\lvert 2\rvert=2$
+$[0,\infty)$
+$f(x)=[x]$
+$[2{,}7]=2$; $[-1{,}3]=-2$; $[5]=5$
+$\mathbb{Z}$
+$f(x)=\{x\}$
+$\{2{,}7\}=0{,}7$; $\{-1{,}3\}=0{,}7$; $\{5\}=0$
+$[0,1)$
+Remember
+- $f$ is the function; $f(x)$ is a number, the value of the function at $x$.
+- The codomain is chosen; the image is computed. In general $\operatorname{Im} f\subseteq B$.
+- Equal functions: domain, codomain and values, all three the same. The same formula on different domains gives different functions.
+- $[-1{,}3]$ is $-2$, not $-1$: the integer part “rounds down”.
+Part I – Basic exercises
+-
+The function $f:A\to B$ is given by the diagram below.
+a) Write the sets $A$ and $B$ and describe the function by a table of values.
+b) Find $\operatorname{Im} f$. Is it true that $\operatorname{Im} f=B$?
+c) Find $f^{-1}(\{4\})$, $f^{-1}(\{5\})$ and $f^{-1}(\{2,7,9\})$.
+d) Find $f(\{1,3\})$ and write the graph $G_f$ as a set of pairs.
+-
+Consider the function $f:\{-2,-1,0,1,2,3\}\to\mathbb{Z}$, $f(x)=x^2-x$.
+a) Describe the function by a table of values.
+b) Write the graph $G_f$ as a set of pairs and draw it in a Cartesian coordinate system.
+c) Find $\operatorname{Im} f$ and $f(\{0,1,2\})$.
+d) Find the preimages of the numbers $2$, $0$ and $1$.
+-
+Consider the function $f:\mathbb{R}\to\mathbb{R}$, $f(x)=3x-2$.
+a) Check which of the points $A(1,1)$, $B(2,3)$ and $C(-1,-5)$ lie on the graph of $f$.
+b) Find the real number $a$ for which the point $M(a,10)$ lies on the graph of $f$.
+c) Find the real number $m$ for which the point $N(m,m+4)$ lies on the graph of $f$.
+-
+In each case, decide whether the functions $f$ and $g$ are equal. Justify.
+a) $f,g:\{-1,0,1\}\to\mathbb{R}$, $f(x)=x^3$, $g(x)=x$;
+b) $f,g:\{0,1,2\}\to\mathbb{R}$, $f(x)=x^2$, $g(x)=2x$;
+c) $f,g:\mathbb{R}\to\mathbb{R}$, $f(x)=(x+1)^2-(x-1)^2$, $g(x)=4x$;
+d) $f:\mathbb{R}\setminus\{2\}\to\mathbb{R}$, $f(x)=\frac{x^2-4}{x-2}$ and $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x+2$;
+e) $f,g:\mathbb{R}\to\mathbb{R}$, $f(x)=\sqrt{x^2}$, $g(x)=x$.
+-
+Consider the function $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\begin{cases}1-x, & x<1\\ 2x-2, & x\ge 1\end{cases}$.
+a) Compute $f(-2)$, $f(0)$, $f(1)$ and $f(3)$.
+b) Find the set of preimages of the number $4$.
+c) Solve the equation $f(x)=-1$. What can you say about the number $-1$ and the image of $f$?
+-
+Consider the functions $f,g,h:\mathbb{R}\to\mathbb{R}$, $f(x)=\lvert x\rvert$, $g(x)=[x]$, $h(x)=\{x\}$.
+a) Compute $f(x)$, $g(x)$ and $h(x)$ for each of the numbers $2{,}7$; $-1{,}3$; $-3$; $\frac{5}{2}$; $-\frac{1}{4}$.
+b) Find $f^{-1}(\{3\})$, $g^{-1}(\{2\})$ and $h^{-1}(\{0\})$.
+c) Write $\operatorname{Im} f$, $\operatorname{Im} g$ and $\operatorname{Im} h$.
+Part II – Applications
+-
+The figure below shows the graph of the function $f:[-3,4]\to\mathbb{R}$, made of three segments.
+a) Find $f(-3)$, $f(-1)$, $f(0)$, $f(1)$ and $f(4)$.
+b) Find $\operatorname{Im} f$ and $f([1,4])$.
+c) Find the preimages of the numbers $2$ and $0$.
+d) How many solutions does the equation $f(x)=1$ have? And the equation $f(x)=-2$? And the equation $f(x)=3$?
+-
+Consider the function $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\lvert x-2\rvert$.
+a) Write the rule of the restriction $g=f|_{[2,\infty)}$ and the rule of the restriction $h=f|_{(-\infty,2)}$, without the absolute value.
+b) Find $f(\{0,1,2,3,4\})$.
+c) Find $\operatorname{Im} g$ and $\operatorname{Im} h$.
+-
+A taxi charges 5 lei at the start and 3 lei for each kilometre travelled. A ride is at most 30 km long. Let $c(x)$ be the price, in lei, of a ride of $x$ km.
+a) Write the rule of the function $c$ and state its domain.
+b) Compute $c(4)$ and $c(12{,}5)$.
+c) How far did a customer travel who paid 50 lei?
+d) Find $\operatorname{Im} c$. What does this set mean for the customers?
+e) What does it mean that the point $P(10,35)$ lies on the graph of $c$?
+-
+Consider the functions $f,g:\{1,2\}\to\mathbb{R}$, $f(x)=x^2+a$, $g(x)=bx-1$, where $a,b\in\mathbb{R}$.
+a) Find $a$ and $b$ so that $f=g$.
+b) For the values you found, are the functions $f_1,g_1:\{1,2,3\}\to\mathbb{R}$, $f_1(x)=x^2+a$, $g_1(x)=bx-1$ equal? Justify.
+-
+The function $f:\{0,1,2,3,4,5\}\to\{0,1,2,3,4\}$ assigns to each number $n$ the remainder of $n^2$ when divided by $5$.
+a) Describe the function $f$ by a table of values and by a diagram.
+b) Find $\operatorname{Im} f$ and the preimages of the numbers $4$ and $2$.
+c) Can the square of a natural number end in the digit $2$, $3$, $7$ or $8$? Use the result of b).
+-
+The image of a function defined on an interval.
+a) Show that the image of the function $f:[-1,3]\to\mathbb{R}$, $f(x)=2x-1$, is $[-3,5]$.
+b) Find the image of the function $g:[-2,1]\to\mathbb{R}$, $g(x)=4-3x$.
+c) Find $f^{-1}([1,3])$ for the function $f$ of a).
+Part III – Challenges
+-
+Use the method: $y\in\operatorname{Im} f$ if and only if the equation $f(x)=y$ has a solution in the domain of the function.
+a) Find the image of the function $f:\mathbb{R}\setminus\{1\}\to\mathbb{R}$, $f(x)=\frac{2x+1}{x-1}$.
+b) Consider the function $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x^2-2x+3$. Show that $g(x)=(x-1)^2+2$ for every $x\in\mathbb{R}$, and deduce the image of $g$.
+-
+Let $A=\{1,2,3\}$.
+a) Give an example of a function $f:A\to A$ with $\operatorname{Im} f=\{1,2\}$.
+b) How many functions $f:A\to A$ have the image $\{1,2\}$? Justify.
+c) How many functions $f:A\to A$ have an image with a single element?
+-
+Consider the function $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\lvert x-1\rvert+\lvert x+1\rvert$.
+a) Write the function $f$ piecewise, without absolute values, on the intervals $(-\infty,-1)$, $[-1,1]$ and $(1,\infty)$.
+b) Find $f^{-1}(\{4\})$ and $f^{-1}(\{2\})$.
+c) Find $\operatorname{Im} f$.
+
+---
+
 ### Fișă recapitulativă: șiruri și progresii
 - Source (RO): https://lauramiron.mqgrader.ro/materiale/fisa-recapitulativa-siruri-progresii-1044
 - Source (EN): https://lauramiron.mqgrader.ro/en/materiale/fisa-recapitulativa-siruri-progresii-1044

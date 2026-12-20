@@ -1,0 +1,660 @@
+{
+  "uid": "1047",
+  "version": 1,
+  "items": {
+    "1": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Este funcție",
+            "en": "It is a function"
+          },
+          "chip": {
+            "ro": "funcție",
+            "en": "function"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu este funcție",
+            "en": "It is not a function"
+          },
+          "chip": {
+            "ro": "nu e funcție",
+            "en": "not a function"
+          }
+        }
+      ],
+      "accept": [
+        "da; nu; da; nu"
+      ],
+      "show": "a) funcție; b) nu ($2$ are doi corespondenți); c) funcție; d) nu ($2$ nu are corespondent)",
+      "parts": [
+        {
+          "ro": "Diagrama a)",
+          "en": "Diagram a)"
+        },
+        {
+          "ro": "Diagrama b)",
+          "en": "Diagram b)"
+        },
+        {
+          "ro": "Diagrama c)",
+          "en": "Diagram c)"
+        },
+        {
+          "ro": "Diagrama d)",
+          "en": "Diagram d)"
+        }
+      ]
+    },
+    "4": {
+      "kind": "list",
+      "show": "$f(-3)=-1$, $f(0)=2$, $f(1)=2$, $f(2)=1$, $f(-2)+f(4)=-1$",
+      "accept": [
+        "-1; 2; 2; 1; -1"
+      ],
+      "hint": {
+        "ro": "$f(-3)$; $f(0)$; $f(1)$; $f(2)$; $f(-2)+f(4)$",
+        "en": "$f(-3)$; $f(0)$; $f(1)$; $f(2)$; $f(-2)+f(4)$"
+      }
+    },
+    "8": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Da",
+            "en": "Yes"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu",
+            "en": "No"
+          }
+        }
+      ],
+      "accept": [
+        "da; nu; nu"
+      ],
+      "show": "Doar curba a); b) și c) sunt tăiate de o dreaptă verticală în două puncte",
+      "parts": [
+        {
+          "ro": "Curba a)",
+          "en": "Curve a)"
+        },
+        {
+          "ro": "Curba b)",
+          "en": "Curve b)"
+        },
+        {
+          "ro": "Curba c)",
+          "en": "Curve c)"
+        }
+      ]
+    },
+    "2a": {
+      "kind": "grid",
+      "show": "$3$; $0$; $-1$; $0$; $3$",
+      "accept": [
+        "3; 0; -1; 0; 3"
+      ]
+    },
+    "2b": {
+      "check": false,
+      "why": "open",
+      "show": "Săgeți: $-1\\mapsto 3$, $0\\mapsto 0$, $1\\mapsto -1$, $2\\mapsto 0$, $3\\mapsto 3$"
+    },
+    "2c": {
+      "kind": "list",
+      "show": "$f(x)=3$ pentru $x\\in\\{-1,3\\}$; $f(x)=0$ pentru $x\\in\\{0,2\\}$",
+      "accept": [
+        "-1; 3; 0; 2"
+      ],
+      "hint": {
+        "ro": "soluțiile ecuației $f(x)=3$, crescător, apoi soluțiile ecuației $f(x)=0$, crescător",
+        "en": "the solutions of $f(x)=3$ in increasing order, then the solutions of $f(x)=0$ in increasing order"
+      }
+    },
+    "3a": {
+      "kind": "list",
+      "show": "$f(0)=-3$, $f(-1)=-5$, $f\\left(\\frac{1}{2}\\right)=-2$, $f(\\sqrt{2})=2\\sqrt{2}-3$",
+      "accept": [
+        "-3; -5; -2; 2√2-3"
+      ],
+      "hint": {
+        "ro": "$f(0)$; $f(-1)$; $f\\left(\\frac{1}{2}\\right)$; $f(\\sqrt{2})$",
+        "en": "$f(0)$; $f(-1)$; $f\\left(\\frac{1}{2}\\right)$; $f(\\sqrt{2})$"
+      }
+    },
+    "3b": {
+      "kind": "number",
+      "show": "$2x-3=7$, deci $x=5$",
+      "accept": [
+        "5"
+      ]
+    },
+    "3c": {
+      "check": false,
+      "why": "open",
+      "show": "$f(a+1)=2a-1$, $f(a)+1=2a-2$; nu sunt egale"
+    },
+    "5a": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Este funcție",
+            "en": "It is a function"
+          },
+          "chip": {
+            "ro": "funcție",
+            "en": "function"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu este funcție",
+            "en": "It is not a function"
+          },
+          "chip": {
+            "ro": "nu e funcție",
+            "en": "not a function"
+          }
+        }
+      ],
+      "accept": [
+        "da"
+      ],
+      "show": "Funcție: fiecare elev are o singură dată de naștere"
+    },
+    "5b": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Este funcție",
+            "en": "It is a function"
+          },
+          "chip": {
+            "ro": "funcție",
+            "en": "function"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu este funcție",
+            "en": "It is not a function"
+          },
+          "chip": {
+            "ro": "nu e funcție",
+            "en": "not a function"
+          }
+        }
+      ],
+      "accept": [
+        "da"
+      ],
+      "show": "Funcție: fiecare zi are o singură temperatură maximă"
+    },
+    "5c": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Este funcție",
+            "en": "It is a function"
+          },
+          "chip": {
+            "ro": "funcție",
+            "en": "function"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu este funcție",
+            "en": "It is not a function"
+          },
+          "chip": {
+            "ro": "nu e funcție",
+            "en": "not a function"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: $6$ are mai mulți divizori"
+    },
+    "5d": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Este funcție",
+            "en": "It is a function"
+          },
+          "chip": {
+            "ro": "funcție",
+            "en": "function"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu este funcție",
+            "en": "It is not a function"
+          },
+          "chip": {
+            "ro": "nu e funcție",
+            "en": "not a function"
+          }
+        }
+      ],
+      "accept": [
+        "da"
+      ],
+      "show": "Funcție: $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2$"
+    },
+    "5e": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Este funcție",
+            "en": "It is a function"
+          },
+          "chip": {
+            "ro": "funcție",
+            "en": "function"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu este funcție",
+            "en": "It is not a function"
+          },
+          "chip": {
+            "ro": "nu e funcție",
+            "en": "not a function"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: $-1$ nu are corespondent, $4$ are doi"
+    },
+    "5f": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Este funcție",
+            "en": "It is a function"
+          },
+          "chip": {
+            "ro": "funcție",
+            "en": "function"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu este funcție",
+            "en": "It is not a function"
+          },
+          "chip": {
+            "ro": "nu e funcție",
+            "en": "not a function"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: unii elevi nu au frați, alții au mai mulți"
+    },
+    "6a": {
+      "kind": "interval",
+      "show": "$D=\\mathbb{R}\\setminus\\{5\\}$",
+      "accept": [
+        "(-inf; 5) U (5; +inf)"
+      ],
+      "hint": {
+        "ro": "domeniul $D$",
+        "en": "the domain $D$"
+      }
+    },
+    "6b": {
+      "kind": "interval",
+      "show": "$D=[3,\\infty)$",
+      "accept": [
+        "[3; +inf)"
+      ],
+      "hint": {
+        "ro": "domeniul $D$",
+        "en": "the domain $D$"
+      }
+    },
+    "6c": {
+      "kind": "interval",
+      "show": "$D=\\mathbb{R}\\setminus\\{-2,2\\}$",
+      "accept": [
+        "(-inf; -2) U (-2; 2) U (2; +inf)"
+      ],
+      "hint": {
+        "ro": "domeniul $D$",
+        "en": "the domain $D$"
+      }
+    },
+    "7a": {
+      "kind": "interval",
+      "show": "$D=[-3,4]$",
+      "accept": [
+        "[-3; 4]"
+      ],
+      "hint": {
+        "ro": "domeniul de definiție",
+        "en": "the domain"
+      }
+    },
+    "7b": {
+      "kind": "list",
+      "show": "$f(-3)=0$, $f(-1)=4$, $f(0)=3$, $f(2)=1$, $f(4)=3$",
+      "accept": [
+        "0; 4; 3; 1; 3"
+      ],
+      "hint": {
+        "ro": "$f(-3)$; $f(-1)$; $f(0)$; $f(2)$; $f(4)$",
+        "en": "$f(-3)$; $f(-1)$; $f(0)$; $f(2)$; $f(4)$"
+      }
+    },
+    "7c": {
+      "kind": "set",
+      "show": "$x\\in\\{-2,1,3\\}$",
+      "accept": [
+        "{-2; 1; 3}"
+      ],
+      "hint": {
+        "ro": "valorile lui $x$",
+        "en": "the values of $x$"
+      }
+    },
+    "7d": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Da",
+            "en": "Yes"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu",
+            "en": "No"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: $f(0)=3\\ne 2$"
+    },
+    "7e": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Da",
+            "en": "Yes"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu",
+            "en": "No"
+          }
+        }
+      ],
+      "accept": [
+        "nu; da"
+      ],
+      "show": "$f(x)=5$: nu (cea mai mare valoare este $4$); $f(x)=4$: da, $x=-1$",
+      "parts": [
+        {
+          "ro": "Prima întrebare",
+          "en": "The first question"
+        },
+        {
+          "ro": "A doua întrebare",
+          "en": "The second question"
+        }
+      ]
+    },
+    "9a": {
+      "kind": "grid",
+      "show": "$4$; $7$; $10$; $13$; $16$; $19$; $22$; $25$",
+      "accept": [
+        "4; 7; 10; 13; 16; 19; 22; 25"
+      ]
+    },
+    "9b": {
+      "check": false,
+      "why": "open",
+      "show": "Fiecărui număr de ore îi corespunde o singură sumă; domeniul este $\\{1,2,\\ldots,8\\}$"
+    },
+    "9c": {
+      "kind": "text",
+      "show": "$c(n)=4+3(n-1)=3n+1$",
+      "accept": [
+        "3n+1",
+        "1+3n",
+        "4+3(n-1)",
+        "c(n)=3n+1",
+        "c(n)=1+3n",
+        "c(n)=4+3(n-1)"
+      ],
+      "hint": {
+        "ro": "formula lui $c(n)$",
+        "en": "the formula for $c(n)$"
+      }
+    },
+    "9d": {
+      "kind": "number",
+      "show": "$3n+1\\le 20$, deci cel mult $6$ ore",
+      "accept": [
+        "6"
+      ],
+      "hint": {
+        "ro": "numărul de ore",
+        "en": "the number of hours"
+      }
+    },
+    "9e": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Da",
+            "en": "Yes"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu",
+            "en": "No"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: $3n+1=20$ dă $n=\\frac{19}{3}$"
+    },
+    "10a": {
+      "kind": "list",
+      "show": "$6$; $1$; $7{,}25$",
+      "accept": [
+        "6; 1; 7,25"
+      ],
+      "hint": {
+        "ro": "valorile afișate pentru $-3$; $0$; $2{,}5$",
+        "en": "the outputs for $-3$; $0$; $2.5$"
+      }
+    },
+    "10b": {
+      "check": false,
+      "why": "open",
+      "show": "$f(x)=-2x$ pentru $x&lt;0$; $f(x)=x^2+1$ pentru $x\\ge 0$"
+    },
+    "10c": {
+      "kind": "set",
+      "show": "$x\\in\\{-5,3\\}$",
+      "accept": [
+        "{-5; 3}"
+      ],
+      "hint": {
+        "ro": "valorile lui $x$",
+        "en": "the values of $x$"
+      }
+    },
+    "10d": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Da",
+            "en": "Yes"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu",
+            "en": "No"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: pentru $x&lt;0$, $-2x&gt;0$; pentru $x\\ge 0$, $x^2+1\\ge 1$"
+    },
+    "11a": {
+      "kind": "grid",
+      "show": "$1$; $2$; $2$; $3$; $2$; $4$; $2$; $4$",
+      "accept": [
+        "1; 2; 2; 3; 2; 4; 2; 4"
+      ]
+    },
+    "11b": {
+      "check": false,
+      "why": "open",
+      "show": "Punctele $(1,1)$, $(2,2)$, $(3,2)$, $(4,3)$, $(5,2)$, $(6,4)$, $(7,2)$, $(8,4)$, neunite"
+    },
+    "11c": {
+      "kind": "set",
+      "show": "$n\\in\\{2,3,5,7\\}$, numerele prime",
+      "accept": [
+        "{2; 3; 5; 7}"
+      ],
+      "hint": {
+        "ro": "valorile lui $n$",
+        "en": "the values of $n$"
+      }
+    },
+    "11d": {
+      "check": false,
+      "why": "open",
+      "show": "Nu există o formulă simplă; potrivite sunt descrierea în cuvinte și tabelul"
+    },
+    "12a": {
+      "kind": "number",
+      "show": "$3\\cdot 3=9$ funcții",
+      "accept": [
+        "9"
+      ],
+      "hint": {
+        "ro": "numărul funcțiilor",
+        "en": "the number of functions"
+      }
+    },
+    "12b": {
+      "kind": "list",
+      "show": "$2^3=8$ funcții; $3$ verifică relația",
+      "accept": [
+        "8; 3"
+      ],
+      "hint": {
+        "ro": "numărul funcțiilor; câte verifică relația",
+        "en": "the number of functions; how many satisfy the relation"
+      }
+    },
+    "12c": {
+      "kind": "text",
+      "show": "$n^m$",
+      "accept": [
+        "n^m"
+      ],
+      "hint": {
+        "ro": "formula, cu $m$ și $n$",
+        "en": "the formula, with $m$ and $n$"
+      }
+    },
+    "13a": {
+      "kind": "list",
+      "show": "$f(0)=2$, $f(1)=-1$",
+      "accept": [
+        "2; -1"
+      ],
+      "hint": {
+        "ro": "$f(0)$; $f(1)$",
+        "en": "$f(0)$; $f(1)$"
+      }
+    },
+    "13b": {
+      "kind": "text",
+      "show": "$f(x)=2-3x$",
+      "accept": [
+        "2-3x",
+        "-3x+2",
+        "f(x)=2-3x",
+        "f(x)=-3x+2"
+      ],
+      "hint": {
+        "ro": "formula lui $f(x)$",
+        "en": "the formula for $f(x)$"
+      }
+    },
+    "13c": {
+      "check": false,
+      "why": "proof",
+      "show": "$2-3x+2(2-3(1-x))=3x$"
+    }
+  }
+}

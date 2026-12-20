@@ -54,6 +54,10 @@
 - Clasa a IX-a: https://lauramiron.mqgrader.ro/clasa-9
 - Grade 9: https://lauramiron.mqgrader.ro/en/clasa-9
 
+### Funcții. Proprietăți generale / Functions. General properties
+- [Fișă de lucru: noțiunea de funcție](https://lauramiron.mqgrader.ro/materiale/fisa-lucru-notiunea-de-functie-1047) ([EN](https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-notiunea-de-functie-1047)): Fișă pentru clasa a IX-a: noțiunea de funcție, domeniu, codomeniu, moduri de a descrie o funcție, graficul și domeniul maxim de definiție. (fisa-lucru, clasa a 9-a / grade 9, updated 2026-12-20)
+- [Fișă de lucru: imaginea unei funcții, funcții egale](https://lauramiron.mqgrader.ro/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048) ([EN](https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-imaginea-functiei-functii-egale-1048)): Fișă pentru clasa a IX-a: graficul, imaginea unei funcții, imaginea și preimaginea unei mulțimi, funcții egale, restricții, modul și parte întreagă. (fisa-lucru, clasa a 9-a / grade 9, updated 2026-12-20)
+
 ### Șiruri și progresii / Sequences and progressions
 - [Fișă recapitulativă: șiruri și progresii](https://lauramiron.mqgrader.ro/materiale/fisa-recapitulativa-siruri-progresii-1044) ([EN](https://lauramiron.mqgrader.ro/en/materiale/fisa-recapitulativa-siruri-progresii-1044)): Fișă recapitulativă pentru clasa a IX-a: șiruri, progresii aritmetice și geometrice, sume, aⁿ − bⁿ și probleme cu ambele progresii. (fisa-recapitulativa, clasa a 9-a / grade 9, updated 2026-12-04)
 - [Fișă de lucru: progresii geometrice](https://lauramiron.mqgrader.ro/materiale/fisa-lucru-progresii-geometrice-1042) ([EN](https://lauramiron.mqgrader.ro/en/materiale/fisa-lucru-progresii-geometrice-1042)): Fișă de lucru pentru clasa a IX-a: progresii geometrice, rația, termenul general, trei termeni consecutivi, suma primilor n termeni și aⁿ − bⁿ. (fisa-lucru, clasa a 9-a / grade 9, updated 2026-11-27)

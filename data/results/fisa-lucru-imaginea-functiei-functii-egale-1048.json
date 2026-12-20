@@ -1,0 +1,631 @@
+{
+  "uid": "1048",
+  "version": 1,
+  "items": {
+    "1a": {
+      "kind": "list",
+      "show": "$A=\\{1,2,3,4\\}$, $B=\\{2,4,5,7,9\\}$; $f(1)=4$, $f(2)=7$, $f(3)=4$, $f(4)=9$",
+      "accept": [
+        "4; 7; 4; 9"
+      ],
+      "hint": {
+        "ro": "$f(1)$; $f(2)$; $f(3)$; $f(4)$",
+        "en": "$f(1)$; $f(2)$; $f(3)$; $f(4)$"
+      }
+    },
+    "1b": {
+      "kind": "set",
+      "show": "$\\operatorname{Im} f=\\{4,7,9\\}\\ne B$",
+      "accept": [
+        "{4; 7; 9}"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} f$",
+        "en": "$\\operatorname{Im} f$"
+      }
+    },
+    "1c": {
+      "check": false,
+      "why": "open",
+      "show": "$f^{-1}(\\{4\\})=\\{1,3\\}$, $f^{-1}(\\{5\\})=\\emptyset$, $f^{-1}(\\{2,7,9\\})=\\{2,4\\}$"
+    },
+    "1d": {
+      "kind": "set",
+      "show": "$f(\\{1,3\\})=\\{4\\}$; $G_f=\\{(1,4),(2,7),(3,4),(4,9)\\}$",
+      "accept": [
+        "{4}"
+      ],
+      "hint": {
+        "ro": "$f(\\{1,3\\})$",
+        "en": "$f(\\{1,3\\})$"
+      }
+    },
+    "2a": {
+      "kind": "list",
+      "show": "$6$, $2$, $0$, $0$, $2$, $6$",
+      "accept": [
+        "6; 2; 0; 0; 2; 6"
+      ],
+      "hint": {
+        "ro": "$f(-2)$; $f(-1)$; $f(0)$; $f(1)$; $f(2)$; $f(3)$",
+        "en": "$f(-2)$; $f(-1)$; $f(0)$; $f(1)$; $f(2)$; $f(3)$"
+      }
+    },
+    "2b": {
+      "check": false,
+      "why": "open",
+      "show": "$G_f=\\{(-2,6),(-1,2),(0,0),(1,0),(2,2),(3,6)\\}$, puncte izolate"
+    },
+    "2c": {
+      "kind": "set",
+      "show": "$\\operatorname{Im} f=\\{0,2,6\\}$; $f(\\{0,1,2\\})=\\{0,2\\}$",
+      "accept": [
+        "{0; 2; 6}"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} f$",
+        "en": "$\\operatorname{Im} f$"
+      }
+    },
+    "2d": {
+      "check": false,
+      "why": "open",
+      "show": "Preimaginile lui $2$: $-1$ și $2$; ale lui $0$: $0$ și $1$; $1$ nu are preimagini"
+    },
+    "3a": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Da",
+            "en": "Yes"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu",
+            "en": "No"
+          }
+        }
+      ],
+      "accept": [
+        "da; nu; da"
+      ],
+      "show": "$A\\in G_f$, $B\\notin G_f$ ($f(2)=4$), $C\\in G_f$",
+      "parts": [
+        {
+          "ro": "Punctul $A$",
+          "en": "Point $A$"
+        },
+        {
+          "ro": "Punctul $B$",
+          "en": "Point $B$"
+        },
+        {
+          "ro": "Punctul $C$",
+          "en": "Point $C$"
+        }
+      ]
+    },
+    "3b": {
+      "kind": "number",
+      "show": "$3a-2=10$, deci $a=4$",
+      "accept": [
+        "4"
+      ],
+      "hint": {
+        "ro": "$a$",
+        "en": "$a$"
+      }
+    },
+    "3c": {
+      "kind": "number",
+      "show": "$3m-2=m+4$, deci $m=3$",
+      "accept": [
+        "3"
+      ],
+      "hint": {
+        "ro": "$m$",
+        "en": "$m$"
+      }
+    },
+    "4a": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Sunt egale",
+            "en": "They are equal"
+          },
+          "chip": {
+            "ro": "egale",
+            "en": "equal"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu sunt egale",
+            "en": "They are not equal"
+          },
+          "chip": {
+            "ro": "nu sunt egale",
+            "en": "not equal"
+          }
+        }
+      ],
+      "accept": [
+        "da"
+      ],
+      "show": "Egale: $(-1)^3=-1$, $0^3=0$, $1^3=1$"
+    },
+    "4b": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Sunt egale",
+            "en": "They are equal"
+          },
+          "chip": {
+            "ro": "egale",
+            "en": "equal"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu sunt egale",
+            "en": "They are not equal"
+          },
+          "chip": {
+            "ro": "nu sunt egale",
+            "en": "not equal"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: $f(1)=1\\ne 2=g(1)$"
+    },
+    "4c": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Sunt egale",
+            "en": "They are equal"
+          },
+          "chip": {
+            "ro": "egale",
+            "en": "equal"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu sunt egale",
+            "en": "They are not equal"
+          },
+          "chip": {
+            "ro": "nu sunt egale",
+            "en": "not equal"
+          }
+        }
+      ],
+      "accept": [
+        "da"
+      ],
+      "show": "Egale: $(x+1)^2-(x-1)^2=4x$"
+    },
+    "4d": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Sunt egale",
+            "en": "They are equal"
+          },
+          "chip": {
+            "ro": "egale",
+            "en": "equal"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu sunt egale",
+            "en": "They are not equal"
+          },
+          "chip": {
+            "ro": "nu sunt egale",
+            "en": "not equal"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: domenii diferite"
+    },
+    "4e": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Sunt egale",
+            "en": "They are equal"
+          },
+          "chip": {
+            "ro": "egale",
+            "en": "equal"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu sunt egale",
+            "en": "They are not equal"
+          },
+          "chip": {
+            "ro": "nu sunt egale",
+            "en": "not equal"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: $f(-1)=1\\ne -1=g(-1)$"
+    },
+    "5a": {
+      "kind": "list",
+      "show": "$f(-2)=3$, $f(0)=1$, $f(1)=0$, $f(3)=4$",
+      "accept": [
+        "3; 1; 0; 4"
+      ],
+      "hint": {
+        "ro": "$f(-2)$; $f(0)$; $f(1)$; $f(3)$",
+        "en": "$f(-2)$; $f(0)$; $f(1)$; $f(3)$"
+      }
+    },
+    "5b": {
+      "kind": "set",
+      "show": "$\\{-3,3\\}$",
+      "accept": [
+        "{-3; 3}"
+      ],
+      "hint": {
+        "ro": "mulțimea preimaginilor",
+        "en": "the set of preimages"
+      }
+    },
+    "5c": {
+      "kind": "set",
+      "show": "Nicio soluție, deci $-1\\notin\\operatorname{Im} f$",
+      "accept": [
+        "∅"
+      ],
+      "hint": {
+        "ro": "mulțimea soluțiilor",
+        "en": "the solution set"
+      }
+    },
+    "6a": {
+      "kind": "list",
+      "show": "$\\lvert x\\rvert$: $2{,}7$; $1{,}3$; $3$; $\\frac{5}{2}$; $\\frac{1}{4}$. $[x]$: $2$; $-2$; $-3$; $2$; $-1$. $\\{x\\}$: $0{,}7$; $0{,}7$; $0$; $\\frac{1}{2}$; $\\frac{3}{4}$",
+      "accept": [
+        "2,7; 1,3; 3; 5/2; 1/4; 2; -2; -3; 2; -1; 0,7; 0,7; 0; 1/2; 3/4"
+      ],
+      "hint": {
+        "ro": "cele cinci valori ale lui $f$, apoi ale lui $g$, apoi ale lui $h$",
+        "en": "the five values of $f$, then of $g$, then of $h$"
+      }
+    },
+    "6b": {
+      "check": false,
+      "why": "open",
+      "show": "$f^{-1}(\\{3\\})=\\{-3,3\\}$; $g^{-1}(\\{2\\})=[2,3)$; $h^{-1}(\\{0\\})=\\mathbb{Z}$"
+    },
+    "6c": {
+      "check": false,
+      "why": "open",
+      "show": "$\\operatorname{Im} f=[0,\\infty)$, $\\operatorname{Im} g=\\mathbb{Z}$, $\\operatorname{Im} h=[0,1)$"
+    },
+    "7a": {
+      "kind": "list",
+      "show": "$f(-3)=2$, $f(-1)=-2$, $f(0)=0$, $f(1)=2$, $f(4)=-1$",
+      "accept": [
+        "2; -2; 0; 2; -1"
+      ],
+      "hint": {
+        "ro": "$f(-3)$; $f(-1)$; $f(0)$; $f(1)$; $f(4)$",
+        "en": "$f(-3)$; $f(-1)$; $f(0)$; $f(1)$; $f(4)$"
+      }
+    },
+    "7b": {
+      "kind": "interval",
+      "show": "$\\operatorname{Im} f=[-2,2]$; $f([1,4])=[-1,2]$",
+      "accept": [
+        "[-2; 2]"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} f$",
+        "en": "$\\operatorname{Im} f$"
+      }
+    },
+    "7c": {
+      "check": false,
+      "why": "open",
+      "show": "Preimaginile lui $2$: $-3$ și $1$; ale lui $0$: $-2$, $0$ și $3$"
+    },
+    "7d": {
+      "kind": "list",
+      "show": "$f(x)=1$: trei soluții; $f(x)=-2$: una ($x=-1$); $f(x)=3$: niciuna",
+      "accept": [
+        "3; 1; 0"
+      ],
+      "hint": {
+        "ro": "numărul de soluții, în ordinea ecuațiilor",
+        "en": "the number of solutions, in the order of the equations"
+      }
+    },
+    "8a": {
+      "check": false,
+      "why": "open",
+      "show": "$g(x)=x-2$, $h(x)=2-x$"
+    },
+    "8b": {
+      "kind": "set",
+      "show": "$f(\\{0,1,2,3,4\\})=\\{0,1,2\\}$",
+      "accept": [
+        "{0; 1; 2}"
+      ],
+      "hint": {
+        "ro": "mulțimea imaginilor",
+        "en": "the set of images"
+      }
+    },
+    "8c": {
+      "check": false,
+      "why": "open",
+      "show": "$\\operatorname{Im} g=[0,\\infty)$, $\\operatorname{Im} h=(0,\\infty)$"
+    },
+    "9a": {
+      "check": false,
+      "why": "open",
+      "show": "$c:[0,30]\\to\\mathbb{R}$, $c(x)=5+3x$ (se acceptă și domeniul $(0,30]$)"
+    },
+    "9b": {
+      "kind": "list",
+      "show": "$c(4)=17$ lei; $c(12{,}5)=42{,}5$ lei",
+      "accept": [
+        "17; 42,5"
+      ],
+      "hint": {
+        "ro": "$c(4)$; $c(12{,}5)$",
+        "en": "$c(4)$; $c(12.5)$"
+      }
+    },
+    "9c": {
+      "kind": "number",
+      "show": "$5+3x=50$, deci $15$ km",
+      "accept": [
+        "15"
+      ],
+      "hint": {
+        "ro": "distanța, în km",
+        "en": "the distance, in km"
+      }
+    },
+    "9d": {
+      "kind": "interval",
+      "show": "$\\operatorname{Im} c=[5,95]$ (cu domeniul $(0,30]$: $(5,95]$)",
+      "accept": [
+        "[5; 95]",
+        "(5; 95]"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} c$",
+        "en": "$\\operatorname{Im} c$"
+      }
+    },
+    "9e": {
+      "check": false,
+      "why": "open",
+      "show": "O cursă de $10$ km costă $35$ de lei"
+    },
+    "10a": {
+      "kind": "list",
+      "show": "$b=3$, $a=1$",
+      "accept": [
+        "1; 3"
+      ],
+      "hint": {
+        "ro": "$a$; $b$",
+        "en": "$a$; $b$"
+      }
+    },
+    "10b": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Sunt egale",
+            "en": "They are equal"
+          },
+          "chip": {
+            "ro": "egale",
+            "en": "equal"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu sunt egale",
+            "en": "They are not equal"
+          },
+          "chip": {
+            "ro": "nu sunt egale",
+            "en": "not equal"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: $f_1(3)=10\\ne 8=g_1(3)$"
+    },
+    "11a": {
+      "kind": "list",
+      "show": "$0$, $1$, $4$, $4$, $1$, $0$",
+      "accept": [
+        "0; 1; 4; 4; 1; 0"
+      ],
+      "hint": {
+        "ro": "$f(0)$; $f(1)$; …; $f(5)$",
+        "en": "$f(0)$; $f(1)$; …; $f(5)$"
+      }
+    },
+    "11b": {
+      "kind": "set",
+      "show": "$\\operatorname{Im} f=\\{0,1,4\\}$; preimaginile lui $4$: $2$, $3$; $2$ nu are preimagini",
+      "accept": [
+        "{0; 1; 4}"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} f$",
+        "en": "$\\operatorname{Im} f$"
+      }
+    },
+    "11c": {
+      "kind": "options",
+      "options": [
+        {
+          "value": "da",
+          "label": {
+            "ro": "Da",
+            "en": "Yes"
+          }
+        },
+        {
+          "value": "nu",
+          "label": {
+            "ro": "Nu",
+            "en": "No"
+          }
+        }
+      ],
+      "accept": [
+        "nu"
+      ],
+      "show": "Nu: restul lui $n^2$ la împărțirea cu $5$ este $0$, $1$ sau $4$"
+    },
+    "12a": {
+      "check": false,
+      "why": "proof",
+      "show": "$2x-1=y$, $x=\\frac{y+1}{2}\\in[-1,3]$ dacă și numai dacă $y\\in[-3,5]$"
+    },
+    "12b": {
+      "kind": "interval",
+      "show": "$\\operatorname{Im} g=[1,10]$",
+      "accept": [
+        "[1; 10]"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} g$",
+        "en": "$\\operatorname{Im} g$"
+      }
+    },
+    "12c": {
+      "kind": "interval",
+      "show": "$f^{-1}([1,3])=[1,2]$",
+      "accept": [
+        "[1; 2]"
+      ],
+      "hint": {
+        "ro": "$f^{-1}([1,3])$",
+        "en": "$f^{-1}([1,3])$"
+      }
+    },
+    "13a": {
+      "kind": "interval",
+      "show": "$\\operatorname{Im} f=\\mathbb{R}\\setminus\\{2\\}$",
+      "accept": [
+        "(-inf; 2) U (2; +inf)"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} f$",
+        "en": "$\\operatorname{Im} f$"
+      }
+    },
+    "13b": {
+      "kind": "interval",
+      "show": "$g(x)=(x-1)^2+2\\ge 2$; $\\operatorname{Im} g=[2,\\infty)$",
+      "accept": [
+        "[2; +inf)"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} g$",
+        "en": "$\\operatorname{Im} g$"
+      }
+    },
+    "14a": {
+      "check": false,
+      "why": "open",
+      "show": "De exemplu, $f(1)=1$, $f(2)=1$, $f(3)=2$"
+    },
+    "14b": {
+      "kind": "number",
+      "show": "$2^3-2=6$",
+      "accept": [
+        "6"
+      ],
+      "hint": {
+        "ro": "numărul funcțiilor",
+        "en": "the number of functions"
+      }
+    },
+    "14c": {
+      "kind": "number",
+      "show": "$3$ funcții constante",
+      "accept": [
+        "3"
+      ],
+      "hint": {
+        "ro": "numărul funcțiilor",
+        "en": "the number of functions"
+      }
+    },
+    "15a": {
+      "check": false,
+      "why": "open",
+      "show": "$f(x)=-2x$ pentru $x&lt;-1$; $f(x)=2$ pentru $-1\\le x\\le 1$; $f(x)=2x$ pentru $x&gt;1$"
+    },
+    "15b": {
+      "check": false,
+      "why": "open",
+      "show": "$f^{-1}(\\{4\\})=\\{-2,2\\}$; $f^{-1}(\\{2\\})=[-1,1]$"
+    },
+    "15c": {
+      "kind": "interval",
+      "show": "$\\operatorname{Im} f=[2,\\infty)$",
+      "accept": [
+        "[2; +inf)"
+      ],
+      "hint": {
+        "ro": "$\\operatorname{Im} f$",
+        "en": "$\\operatorname{Im} f$"
+      }
+    }
+  }
+}
