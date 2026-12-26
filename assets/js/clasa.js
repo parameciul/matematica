@@ -11,6 +11,10 @@
   let data = null;
   let failed = false;
   let jumped = false;
+  // The topics as the generator wrote them. They stay until the data is here,
+  // and also when it cannot be read: a "loading" line in their place made the
+  // page jump twice on every visit.
+  const generated = Boolean(container.querySelector('.class-head ~ *'));
 
   // Same text the generator writes: the per-grade intro when the data is
   // loaded, otherwise the generic template with both placeholders filled.
@@ -95,6 +99,11 @@
     // Keep it so the lead never flashes different text or diverges from the
     // server HTML; head() below only runs when it is missing entirely.
     const headEl = container.querySelector('.class-head');
+    if (validGrade && !data && generated) {
+      Site.markGrade(grade, true);
+      collapsibleLead(container);
+      return;
+    }
     container.textContent = '';
     if (!validGrade) {
       message('class.notfound');

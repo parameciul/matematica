@@ -188,6 +188,8 @@ test('buildCsp: no inline or wildcard scripts, exact KaTeX files, YouTube frames
   assert.deepEqual(directives['object-src'], ["'none'"]);
   assert.deepEqual(directives['connect-src'], ['https://mqgrader.ro/math-test/']);
   assert.ok(directives['font-src'].includes('https://cdn.jsdelivr.net/npm/katex@0.18.1/dist/fonts/'));
+  // The site serves its own fonts: the policy lets in none from Google.
+  assert.doesNotMatch(csp, /fonts\.(googleapis|gstatic)\.com/);
 });
 
 // The real build, once, for the checks below.

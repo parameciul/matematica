@@ -2,23 +2,28 @@
 (function () {
   const box = document.getElementById('whats-new');
   const NEWEST = 6;
+  const generated = Boolean(box && box.childElementCount);
   let data = null;
   let failed = false;
 
+  // The page already holds the counts and the list as the generator wrote them.
+  // They stay until the data is here, and also when it cannot be read: clearing
+  // them first made the page jump twice on every visit.
   function renderTiles() {
-    const summary = data ? Catalog.gradeSummary(data, getLang()) : null;
+    if (!data) return;
+    const summary = Catalog.gradeSummary(data, getLang());
     document.querySelectorAll('[data-count]').forEach((node) => {
-      const s = summary && summary[Number(node.getAttribute('data-count'))];
+      const s = summary[Number(node.getAttribute('data-count'))];
       node.textContent = s ? Site.countLabel(s.count) : '';
     });
     document.querySelectorAll('[data-updated]').forEach((node) => {
-      const s = summary && summary[Number(node.getAttribute('data-updated'))];
+      const s = summary[Number(node.getAttribute('data-updated'))];
       node.textContent = s && s.latest ? t('common.updated').replace('{date}', Site.formatDate(s.latest)) : '';
     });
   }
 
   function renderNewest() {
-    if (!box) return;
+    if (!box || (!data && generated)) return;
     box.textContent = '';
     if (failed) {
       box.appendChild(Site.el('p', 'message', t('error.load')));

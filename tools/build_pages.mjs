@@ -65,7 +65,9 @@ const KATEX_RENDER = {
   integrity: 'sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz',
 };
 
-export const FONTS = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Caveat:wght@600&display=swap';
+// The fonts' stylesheet. The site serves its own fonts: one from another host
+// sends every visitor's IP address there (tests/validate.mjs checks it).
+export const FONTS = 'assets/css/fonts.css';
 export const OG_IMAGE = `${SITE_URL}assets/img/og-image.png`;
 // Reuse license for the public content: free for education with attribution.
 // Shown in the footer (rel="license"), in LearningResource JSON-LD and in llms.txt.
@@ -119,6 +121,16 @@ export function gradeNumericOf(grade, lang) {
 export function firstSentence(text) {
   const m = String(text || '').trim().match(/^.*?[.!?…](?=\s|$)/s);
   return (m ? m[0] : String(text || '').trim()).trim();
+}
+
+// A grade intro, with the part that clasa.js folds behind "Mai mult" marked:
+// with JavaScript the stylesheet hides it from the first paint, so the topics
+// under it never jump up. The words are the same, and all show without JavaScript.
+export function gradeLeadHtml(intro) {
+  const text = String(intro || '').trim();
+  const first = firstSentence(text);
+  const rest = text.slice(first.length).trim();
+  return rest ? `${esc(first)}<span class="lead-wait"> ${esc(rest)}</span>` : esc(text);
 }
 
 // Titles that already name a class ("clasa", "clasele", "grade") skip the grade part.
@@ -441,9 +453,12 @@ function renderHead(opts) {
     + "try{var t=localStorage.getItem('matematica.theme');"
     + "if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}"
     + '</script>');
-  lines.push('<link rel="preconnect" href="https://fonts.googleapis.com">');
-  lines.push('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>');
-  lines.push(`<link rel="stylesheet" href="${FONTS}">`);
+  // The body font, asked for before the stylesheet names it: a late font changes
+  // where the lines break and the page jumps. Romanian needs the second file.
+  for (const part of opts.lang === 'en' ? ['latin'] : ['latin', 'latin-ext']) {
+    lines.push(`<link rel="preload" href="${base}assets/fonts/atkinson-hyperlegible-next-${part}-wght-normal.woff2" as="font" type="font/woff2" crossorigin>`);
+  }
+  lines.push(`<link rel="stylesheet" href="${base}${FONTS}${assetQuery(FONTS)}">`);
   if (opts.katex) {
     lines.push(`<link rel="stylesheet" href="${KATEX_CSS.href}" integrity="${KATEX_CSS.integrity}" crossorigin="anonymous">`);
   }
@@ -668,7 +683,7 @@ function renderGradePage({ data, grade, lang, dict, assetBase, pageRoot, selfFil
         <span class="num is-current" aria-hidden="true">${grade}</span>
         <div><h1>${esc(name)}</h1>
         <p>${esc(dict[grade <= 8 ? 'level.gimnaziu' : 'level.liceu'])}</p>
-        <p class="lead">${esc(intro)}</p></div>
+        <p class="lead">${gradeLeadHtml(intro)}</p></div>
       </div>
     ${blocks || `<p class="message">${esc(dict['class.empty'])}</p>`}
     </div>`;
@@ -1649,7 +1664,8 @@ ${robots}
 <meta name="twitter:image" content="${OG_IMAGE}">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfcfe">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1d2925">
-<link rel="manifest" href="../site.webmanifest">${AHREFS_ANALYTICS_KEY ? '\n' + analyticsTag(AHREFS_ANALYTICS_KEY) : ''}
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../${FONTS}${assetQuery(FONTS)}">${AHREFS_ANALYTICS_KEY ? '\n' + analyticsTag(AHREFS_ANALYTICS_KEY) : ''}
   ${jsonLd({
     '@context': 'https://schema.org',
     '@type': 'LearningResource',

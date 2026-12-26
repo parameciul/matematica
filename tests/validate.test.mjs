@@ -978,6 +978,25 @@ test('a shared script injected at runtime fails', () => {
   );
 });
 
+test("a font from Google's servers fails, on a page and in a stylesheet", () => {
+  const link = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat">';
+  expectFailure(
+    withSite((dir) => editFile(dir, 'despre.html', (s) => s.replace('</head>', `${link}</head>`))),
+    /despre\.html: loads a font from Google/,
+  );
+  expectFailure(
+    withSite((dir) => editFile(dir, 'assets/css/style.css', (s) => `${s}\n@font-face { font-family: X; src: url(https://fonts.gstatic.com/x.woff2); }\n`)),
+    /assets\/css\/style\.css: loads a font from Google/,
+  );
+});
+
+test('a font file that is missing fails', () => {
+  expectFailure(
+    withSite((dir) => unlinkSync(join(dir, 'assets', 'fonts', 'caveat-latin-600-normal.woff2'))),
+    /assets\/css\/fonts\.css: the file assets\/fonts\/caveat-latin-600-normal\.woff2 is missing/,
+  );
+});
+
 test('an admin page without the site head fails', () => {
   // Without the js class the theme button stays hidden; without the fonts the
   // grade numerals and the body text fall back to system fonts.
@@ -986,7 +1005,7 @@ test('an admin page without the site head fails', () => {
     /tm25mlg\/index\.html: the head must add the "js" class/,
   );
   expectFailure(
-    withSite((dir) => editFile(dir, 'tm25mlg/index.html', (s) => s.replace(/<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com[^>]*>\n/, ''))),
+    withSite((dir) => editFile(dir, 'tm25mlg/index.html', (s) => s.replace(/<link rel="stylesheet" href="\.\.\/assets\/css\/fonts\.css[^>]*>\n/, ''))),
     /tm25mlg\/index\.html: the head must load the site fonts/,
   );
 });

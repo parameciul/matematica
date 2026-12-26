@@ -52,6 +52,10 @@ The static page generator (no dependencies). It writes every page shell from `da
 
 Every generated page links a file in `assets/` as `<path>?v=<content hash>`. `/assets/*` is cached for a day, so without the hash a browser pairs a new script with yesterday's copy of another one (a new `check.js` with an `i18n.js` that has no `check.*` keys yet). After a change to any file in `assets/`, run the generator; `--check` reports the stale hash.
 
+### Fonts: `assets/css/fonts.css`, `assets/fonts/`
+
+The site serves its own fonts (Atkinson Hyperlegible Next and Caveat; Atkinson Hyperlegible and Baloo 2 for the quiz pages), from the @fontsource packages, version 6.0.0. Never link a font from Google: it sends every visitor's IP address there, and the validator fails on it. The generator links `fonts.css` on every page, inside the `<!-- seo -->` block on a quiz, so a new quiz needs no font link of its own.
+
 ### Scripts in `assets/js/`
 
 - `shell.js`: header/footer markup shared by the browser (`site.js`) and the generator. DOM-free, like `catalog.js`.

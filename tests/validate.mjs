@@ -52,6 +52,7 @@ const REQUIRED_FILES = [
   'site.webmanifest',
   'assets/img/og-image.png',
   'assets/css/style.css',
+  'assets/css/fonts.css',
   'assets/js/i18n.js',
   'assets/js/catalog.js',
   'assets/js/visibility.js',
@@ -625,7 +626,7 @@ for (const f of [`${ADMIN_FOLDER}/index.html`, `${ADMIN_FOLDER}/rezultate.html`]
   if (theme < 0 || theme > head.indexOf('style.css')) {
     fail(`${f}: the head must read the saved theme before the stylesheet`);
   }
-  if (!head.includes(`<link rel="stylesheet" href="${FONTS}">`)) {
+  if (!head.includes(`<link rel="stylesheet" href="../${FONTS}?v=`)) {
     fail(`${f}: the head must load the site fonts (FONTS in tools/build_pages.mjs)`);
   }
 }
@@ -737,6 +738,19 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
   const html = read(f);
   for (const m of html.matchAll(/(?:src|href)="((?:\.\.\/)*assets\/(?:js|css)\/[^"]*)"/g)) {
     if (!m[1].includes('?v=')) fail(`${f}: ${m[0]} must carry a ?v= content hash`);
+  }
+}
+
+// A font from Google's servers sends the IP address of every visitor there,
+// students included. The site has its own copies (assets/css/fonts.css).
+for (const f of files.filter((x) => ['.html', '.css', '.js'].includes(extname(x)))) {
+  if (/fonts\.(?:googleapis|gstatic)\.com/.test(read(f))) {
+    fail(`${f}: loads a font from Google. Use the site's own fonts (assets/css/fonts.css)`);
+  }
+}
+if (exists(FONTS)) {
+  for (const m of read(FONTS).matchAll(/url\("\.\.\/([^"]+)"\)/g)) {
+    if (!exists(`assets/${m[1]}`)) fail(`${FONTS}: the file assets/${m[1]} is missing`);
   }
 }
 
@@ -1072,7 +1086,8 @@ if (exists('sitemap.xsl')) {
       if (data && data.grades && data.grades[String(g)] && data.grades[String(g)].intro) {
         const lang = f.startsWith('en/') ? 'en' : 'ro';
         const intro = data.grades[String(g)].intro[lang] || data.grades[String(g)].intro.ro;
-        if (intro && !src.includes(esc(intro))) fail(`${f}: must contain the full grade intro in the HTML`);
+        const words = src.replace(/<span class="lead-wait">([^<]*)<\/span>/g, '$1');
+        if (intro && !words.includes(esc(intro))) fail(`${f}: must contain the full grade intro in the HTML`);
       }
     }
   }

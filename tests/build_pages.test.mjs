@@ -13,7 +13,7 @@ import {
   stripClipSlots, insertClipSlots, countHeadings, readArticle,
   parseClipSection, compareClipSections, subheadingCounts,
   headingToc, addHeadingIds, stripHeadingIds, tocNavHtml,
-  analyticsTag, AHREFS_ANALYTICS_KEY,
+  analyticsTag, AHREFS_ANALYTICS_KEY, gradeLeadHtml,
 } from '../tools/build_pages.mjs';
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -951,4 +951,11 @@ test('llms-full repeats the summary and FAQ from the data', (t) => {
   assert.match(full, /Întrebări frecvente:/);
   assert.match(full, /Q: Întrebare de probă pentru llms-full\?/);
   assert.match(full, /Test summary for llms-full/);
+});
+
+test('gradeLeadHtml marks what comes after the first sentence and keeps every word', () => {
+  assert.equal(gradeLeadHtml('Prima <propoziție>. A doua. A treia.'),
+    'Prima &lt;propoziție&gt;.<span class="lead-wait"> A doua. A treia.</span>');
+  assert.equal(gradeLeadHtml('O singură propoziție.'), 'O singură propoziție.');
+  assert.equal(gradeLeadHtml(''), '');
 });

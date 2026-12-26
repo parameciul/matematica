@@ -228,8 +228,8 @@ export function buildCsp({ siteUrl, katexVersion, scriptHashes }) {
     // sitemap.xsl: browsers check an XSLT stylesheet against script-src.
     `script-src ${siteUrl}assets/js/ ${siteUrl}sitemap.xsl ${katex}katex.min.js ${katex}contrib/auto-render.min.js ${scriptHashes.join(' ')}`.trim(),
     // KaTeX output and the page scripts set inline styles.
-    `style-src ${siteUrl} 'unsafe-inline' https://fonts.googleapis.com ${katex}katex.min.css`,
-    `font-src ${siteUrl} https://fonts.gstatic.com ${katex}fonts/`,
+    `style-src ${siteUrl} 'unsafe-inline' ${katex}katex.min.css`,
+    `font-src ${siteUrl} ${katex}fonts/`,
     `img-src ${siteUrl} data: https://i.ytimg.com`,
     `connect-src ${siteUrl}`,
     'frame-src https://www.youtube-nocookie.com',
