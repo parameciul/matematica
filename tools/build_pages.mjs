@@ -49,20 +49,18 @@ export function siteUrlFrom(value) {
 
 export const SITE_URL = siteUrlFrom(process.env.MATH_SITE_URL);
 
-// KaTeX for material pages. Material pages must load exactly this version;
-// tests/validate.mjs checks it.
+// KaTeX for material pages, from the site itself: a copy on another server
+// would send it the IP address of every student who opens a lesson. Material
+// pages must load exactly this version. The folder's name holds the version, so
+// a new one is a new address and needs no ?v= hash. The files are the ones of
+// the npm package "katex", with only the woff2 fonts; tests/validate.mjs checks
+// them against these hashes, so a changed file never goes live.
 export const KATEX_VERSION = '0.18.1';
-const KATEX_CSS = {
-  href: `https://cdn.jsdelivr.net/npm/katex@${KATEX_VERSION}/dist/katex.min.css`,
-  integrity: 'sha384-1vdNCNel6Tx/NQa8IR1mGOGKsbGreCkOPfbtPPnUURJ5Tu2PRVfQ/7KLZC+Pi1p1',
-};
-const KATEX_JS = {
-  href: `https://cdn.jsdelivr.net/npm/katex@${KATEX_VERSION}/dist/katex.min.js`,
-  integrity: 'sha384-ycJ6GAwiS15LoUPipwJOrWTvkUHl/YqELValBwI5I4awP1EeEQJYarj+w85ntcz7',
-};
-const KATEX_RENDER = {
-  href: `https://cdn.jsdelivr.net/npm/katex@${KATEX_VERSION}/dist/contrib/auto-render.min.js`,
-  integrity: 'sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz',
+export const KATEX_DIR = `assets/katex-${KATEX_VERSION}`;
+export const KATEX_FILES = {
+  'katex.min.css': 'sha384-1vdNCNel6Tx/NQa8IR1mGOGKsbGreCkOPfbtPPnUURJ5Tu2PRVfQ/7KLZC+Pi1p1',
+  'katex.min.js': 'sha384-ycJ6GAwiS15LoUPipwJOrWTvkUHl/YqELValBwI5I4awP1EeEQJYarj+w85ntcz7',
+  'contrib/auto-render.min.js': 'sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz',
 };
 
 // The fonts' stylesheet. The site serves its own fonts: one from another host
@@ -460,12 +458,12 @@ function renderHead(opts) {
   }
   lines.push(`<link rel="stylesheet" href="${base}${FONTS}${assetQuery(FONTS)}">`);
   if (opts.katex) {
-    lines.push(`<link rel="stylesheet" href="${KATEX_CSS.href}" integrity="${KATEX_CSS.integrity}" crossorigin="anonymous">`);
+    lines.push(`<link rel="stylesheet" href="${base}${KATEX_DIR}/katex.min.css">`);
   }
   lines.push(`<link rel="stylesheet" href="${base}assets/css/style.css${assetQuery('assets/css/style.css')}">`);
   if (opts.katex) {
-    lines.push(`<script defer src="${KATEX_JS.href}" integrity="${KATEX_JS.integrity}" crossorigin="anonymous"></script>`);
-    lines.push(`<script defer src="${KATEX_RENDER.href}" integrity="${KATEX_RENDER.integrity}" crossorigin="anonymous"></script>`);
+    lines.push(`<script defer src="${base}${KATEX_DIR}/katex.min.js"></script>`);
+    lines.push(`<script defer src="${base}${KATEX_DIR}/contrib/auto-render.min.js"></script>`);
   }
   for (const src of opts.pageScripts || []) {
     lines.push(`<script defer src="${base}${src}${assetQuery(src)}"></script>`);

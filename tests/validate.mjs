@@ -2,12 +2,13 @@
 // It also runs the static page generator in memory and fails when a committed
 // file is out of date, so every future page is optimized automatically.
 // Run: node tests/validate.mjs
+import { createHash } from 'node:crypto';
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import vm from 'node:vm';
-import { buildSite, esc, KATEX_VERSION, ADMIN_FOLDER, FONTS, readArticle, countHeadings, parseClipSection, compareClipSections, subheadingCounts } from '../tools/build_pages.mjs';
+import { buildSite, esc, KATEX_VERSION, KATEX_DIR, KATEX_FILES, ADMIN_FOLDER, FONTS, readArticle, countHeadings, parseClipSection, compareClipSections, subheadingCounts } from '../tools/build_pages.mjs';
 import { checkItems, checkTrueKeys, gridPageProblems } from '../tools/results.mjs';
 
 const require = createRequire(import.meta.url);
@@ -449,7 +450,7 @@ for (const [i, m] of materials.entries()) {
     if (!html.includes('data-lang="ro"')) fail(`${page}: must contain an article with data-lang="ro"`);
     if (html.includes('data-lang="en"')) fail(`${page}: the English article lives in en/${page}`);
     if (!html.includes('data-root="../"')) fail(`${page}: body must have data-root="../"`);
-    if (!html.includes(`katex@${KATEX_VERSION}/`)) fail(`${page}: must load KaTeX ${KATEX_VERSION}`);
+    if (!html.includes(`"../${KATEX_DIR}/katex.min.js"`)) fail(`${page}: must load KaTeX ${KATEX_VERSION}`);
     checkClipSections(where, m, page, html, 'ro');
     checkNoLeftoverSlot(page, html, 'ro');
     checkNoHandHeadingIds(page, html, 'ro');
@@ -464,7 +465,7 @@ for (const [i, m] of materials.entries()) {
       if (!enHtml.includes('data-lang="en"')) fail(`${enPage}: must contain an article with data-lang="en"`);
       if (enHtml.includes('data-lang="ro"')) fail(`${enPage}: the Romanian article lives in ${page}`);
       if (!enHtml.includes('data-root="../../"')) fail(`${enPage}: body must have data-root="../../"`);
-      if (!enHtml.includes(`katex@${KATEX_VERSION}/`)) fail(`${enPage}: must load KaTeX ${KATEX_VERSION}`);
+      if (!enHtml.includes(`"../../${KATEX_DIR}/katex.min.js"`)) fail(`${enPage}: must load KaTeX ${KATEX_VERSION}`);
       checkClassMarks(enPage, enHtml);
       checkNoAnswers(enPage, enHtml);
     }
@@ -746,6 +747,26 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
 for (const f of files.filter((x) => ['.html', '.css', '.js'].includes(extname(x)))) {
   if (/fonts\.(?:googleapis|gstatic)\.com/.test(read(f))) {
     fail(`${f}: loads a font from Google. Use the site's own fonts (assets/css/fonts.css)`);
+  }
+}
+// The formula program and its fonts come from the site too, unchanged from the
+// npm package: the page policy lets these files run.
+for (const [name, want] of Object.entries(KATEX_FILES)) {
+  const file = `${KATEX_DIR}/${name}`;
+  if (!exists(file)) {
+    fail(`${file}: missing`);
+    continue;
+  }
+  const text = read(file).replace(/\r\n/g, '\n');
+  const got = `sha384-${createHash('sha384').update(text).digest('base64')}`;
+  if (got !== want) fail(`${file}: is not the KaTeX ${KATEX_VERSION} file (KATEX_FILES in tools/build_pages.mjs)`);
+  for (const m of text.matchAll(/url\((fonts\/[^)]+\.woff2)\)/g)) {
+    if (!exists(`${KATEX_DIR}/${m[1]}`)) fail(`${file}: the file ${m[1]} is missing`);
+  }
+}
+for (const f of files.filter((x) => x.endsWith('.html'))) {
+  if (/<(?:script|link)\b[^>]*(?:src|href)="https:\/\/cdn\./.test(read(f))) {
+    fail(`${f}: loads a file from another server. Put a copy in assets/`);
   }
 }
 if (exists(FONTS)) {

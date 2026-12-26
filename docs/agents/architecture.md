@@ -56,6 +56,8 @@ Every generated page links a file in `assets/` as `<path>?v=<content hash>`. `/a
 
 The site serves its own fonts (Atkinson Hyperlegible Next and Caveat; Atkinson Hyperlegible and Baloo 2 for the quiz pages), from the @fontsource packages, version 6.0.0. Never link a font from Google: it sends every visitor's IP address there, and the validator fails on it. The generator links `fonts.css` on every page, inside the `<!-- seo -->` block on a quiz, so a new quiz needs no font link of its own.
 
+The formula program KaTeX is in `assets/katex-<version>/`, for the same reason: the npm package's `katex.min.css`, `katex.min.js`, `contrib/auto-render.min.js`, the woff2 fonts and the licence. For a new version, add its folder, change `KATEX_VERSION` and the hashes in `KATEX_FILES` (`openssl dgst -sha384 -binary <file> | base64`), update the links in `tm25mlg/rezultate.html`, run the generator and delete the old folder.
+
 ### Scripts in `assets/js/`
 
 - `shell.js`: header/footer markup shared by the browser (`site.js`) and the generator. DOM-free, like `catalog.js`.

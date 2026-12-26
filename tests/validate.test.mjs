@@ -951,7 +951,7 @@ test('cedilla letters instead of comma-below letters fail', () => {
 
 test('material page with a different KaTeX version than the generator fails', () => {
   expectFailure(
-    withSite((dir) => editFile(dir, SAMPLE_PAGE, (s) => s.replaceAll('katex@0.18.1/', 'katex@0.16.0/'))),
+    withSite((dir) => editFile(dir, SAMPLE_PAGE, (s) => s.replaceAll('katex-0.18.1/', 'katex-0.16.0/'))),
     new RegExp(`${SAMPLE_NAME}\\.html: is out of date|must load KaTeX 0\\.18\\.1`),
   );
 });
@@ -987,6 +987,21 @@ test("a font from Google's servers fails, on a page and in a stylesheet", () => 
   expectFailure(
     withSite((dir) => editFile(dir, 'assets/css/style.css', (s) => `${s}\n@font-face { font-family: X; src: url(https://fonts.gstatic.com/x.woff2); }\n`)),
     /assets\/css\/style\.css: loads a font from Google/,
+  );
+});
+
+test('a changed KaTeX file, a missing one, and a file from another server fail', () => {
+  expectFailure(
+    withSite((dir) => editFile(dir, 'assets/katex-0.18.1/katex.min.js', (s) => `${s}\nalert(1);`)),
+    /assets\/katex-0\.18\.1\/katex\.min\.js: is not the KaTeX 0\.18\.1 file/,
+  );
+  expectFailure(
+    withSite((dir) => unlinkSync(join(dir, 'assets', 'katex-0.18.1', 'fonts', 'KaTeX_Main-Regular.woff2'))),
+    /katex\.min\.css: the file fonts\/KaTeX_Main-Regular\.woff2 is missing/,
+  );
+  expectFailure(
+    withSite((dir) => editFile(dir, 'despre.html', (s) => s.replace('</head>', '<script src="https://cdn.jsdelivr.net/npm/x.js"></script></head>'))),
+    /despre\.html: loads a file from another server/,
   );
 });
 
