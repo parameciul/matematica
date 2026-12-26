@@ -49,23 +49,23 @@ export function siteUrlFrom(value) {
 
 export const SITE_URL = siteUrlFrom(process.env.MATH_SITE_URL);
 
-// KaTeX for material pages. Material pages must load exactly this version;
-// tests/validate.mjs checks it.
+// KaTeX for material pages, from the site itself: a copy on another server
+// would send it the IP address of every student who opens a lesson. Material
+// pages must load exactly this version. The folder's name holds the version, so
+// a new one is a new address and needs no ?v= hash. The files are the ones of
+// the npm package "katex", with only the woff2 fonts; tests/validate.mjs checks
+// them against these hashes, so a changed file never goes live.
 export const KATEX_VERSION = '0.18.1';
-const KATEX_CSS = {
-  href: `https://cdn.jsdelivr.net/npm/katex@${KATEX_VERSION}/dist/katex.min.css`,
-  integrity: 'sha384-1vdNCNel6Tx/NQa8IR1mGOGKsbGreCkOPfbtPPnUURJ5Tu2PRVfQ/7KLZC+Pi1p1',
-};
-const KATEX_JS = {
-  href: `https://cdn.jsdelivr.net/npm/katex@${KATEX_VERSION}/dist/katex.min.js`,
-  integrity: 'sha384-ycJ6GAwiS15LoUPipwJOrWTvkUHl/YqELValBwI5I4awP1EeEQJYarj+w85ntcz7',
-};
-const KATEX_RENDER = {
-  href: `https://cdn.jsdelivr.net/npm/katex@${KATEX_VERSION}/dist/contrib/auto-render.min.js`,
-  integrity: 'sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz',
+export const KATEX_DIR = `assets/katex-${KATEX_VERSION}`;
+export const KATEX_FILES = {
+  'katex.min.css': 'sha384-1vdNCNel6Tx/NQa8IR1mGOGKsbGreCkOPfbtPPnUURJ5Tu2PRVfQ/7KLZC+Pi1p1',
+  'katex.min.js': 'sha384-ycJ6GAwiS15LoUPipwJOrWTvkUHl/YqELValBwI5I4awP1EeEQJYarj+w85ntcz7',
+  'contrib/auto-render.min.js': 'sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz',
 };
 
-export const FONTS = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Caveat:wght@600&display=swap';
+// The fonts' stylesheet. The site serves its own fonts: one from another host
+// sends every visitor's IP address there (tests/validate.mjs checks it).
+export const FONTS = 'assets/css/fonts.css';
 export const OG_IMAGE = `${SITE_URL}assets/img/og-image.png`;
 // Reuse license for the public content: free for education with attribution.
 // Shown in the footer (rel="license"), in LearningResource JSON-LD and in llms.txt.
@@ -119,6 +119,16 @@ export function gradeNumericOf(grade, lang) {
 export function firstSentence(text) {
   const m = String(text || '').trim().match(/^.*?[.!?…](?=\s|$)/s);
   return (m ? m[0] : String(text || '').trim()).trim();
+}
+
+// A grade intro, with the part that clasa.js folds behind "Mai mult" marked:
+// with JavaScript the stylesheet hides it from the first paint, so the topics
+// under it never jump up. The words are the same, and all show without JavaScript.
+export function gradeLeadHtml(intro) {
+  const text = String(intro || '').trim();
+  const first = firstSentence(text);
+  const rest = text.slice(first.length).trim();
+  return rest ? `${esc(first)}<span class="lead-wait"> ${esc(rest)}</span>` : esc(text);
 }
 
 // Titles that already name a class ("clasa", "clasele", "grade") skip the grade part.
@@ -441,16 +451,19 @@ function renderHead(opts) {
     + "try{var t=localStorage.getItem('matematica.theme');"
     + "if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}"
     + '</script>');
-  lines.push('<link rel="preconnect" href="https://fonts.googleapis.com">');
-  lines.push('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>');
-  lines.push(`<link rel="stylesheet" href="${FONTS}">`);
+  // The body font, asked for before the stylesheet names it: a late font changes
+  // where the lines break and the page jumps. Romanian needs the second file.
+  for (const part of opts.lang === 'en' ? ['latin'] : ['latin', 'latin-ext']) {
+    lines.push(`<link rel="preload" href="${base}assets/fonts/atkinson-hyperlegible-next-${part}-wght-normal.woff2" as="font" type="font/woff2" crossorigin>`);
+  }
+  lines.push(`<link rel="stylesheet" href="${base}${FONTS}${assetQuery(FONTS)}">`);
   if (opts.katex) {
-    lines.push(`<link rel="stylesheet" href="${KATEX_CSS.href}" integrity="${KATEX_CSS.integrity}" crossorigin="anonymous">`);
+    lines.push(`<link rel="stylesheet" href="${base}${KATEX_DIR}/katex.min.css">`);
   }
   lines.push(`<link rel="stylesheet" href="${base}assets/css/style.css${assetQuery('assets/css/style.css')}">`);
   if (opts.katex) {
-    lines.push(`<script defer src="${KATEX_JS.href}" integrity="${KATEX_JS.integrity}" crossorigin="anonymous"></script>`);
-    lines.push(`<script defer src="${KATEX_RENDER.href}" integrity="${KATEX_RENDER.integrity}" crossorigin="anonymous"></script>`);
+    lines.push(`<script defer src="${base}${KATEX_DIR}/katex.min.js"></script>`);
+    lines.push(`<script defer src="${base}${KATEX_DIR}/contrib/auto-render.min.js"></script>`);
   }
   for (const src of opts.pageScripts || []) {
     lines.push(`<script defer src="${base}${src}${assetQuery(src)}"></script>`);
@@ -668,7 +681,7 @@ function renderGradePage({ data, grade, lang, dict, assetBase, pageRoot, selfFil
         <span class="num is-current" aria-hidden="true">${grade}</span>
         <div><h1>${esc(name)}</h1>
         <p>${esc(dict[grade <= 8 ? 'level.gimnaziu' : 'level.liceu'])}</p>
-        <p class="lead">${esc(intro)}</p></div>
+        <p class="lead">${gradeLeadHtml(intro)}</p></div>
       </div>
     ${blocks || `<p class="message">${esc(dict['class.empty'])}</p>`}
     </div>`;
@@ -1649,7 +1662,8 @@ ${robots}
 <meta name="twitter:image" content="${OG_IMAGE}">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfcfe">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1d2925">
-<link rel="manifest" href="../site.webmanifest">${AHREFS_ANALYTICS_KEY ? '\n' + analyticsTag(AHREFS_ANALYTICS_KEY) : ''}
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../${FONTS}${assetQuery(FONTS)}">${AHREFS_ANALYTICS_KEY ? '\n' + analyticsTag(AHREFS_ANALYTICS_KEY) : ''}
   ${jsonLd({
     '@context': 'https://schema.org',
     '@type': 'LearningResource',

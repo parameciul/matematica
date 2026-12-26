@@ -962,6 +962,11 @@ html:not(.js) .theme-btn {
 }
 
 /* "More / less" toggle for long grade intros: a small inline link-button. */
+/* The rest of a grade intro, until clasa.js folds it behind "Mai mult". */
+.js .lead-wait {
+  display: none;
+}
+
 .lead-toggle {
   padding: 0;
   border: 0;

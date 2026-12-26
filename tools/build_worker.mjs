@@ -219,17 +219,16 @@ export function pinnedHashesJson(found) {
 
 // The content security policy of every page under the base path. The site
 // shares its origin with the MQGrader app, so scripts are limited to the
-// site's own script folder, the exact KaTeX files (the pages also carry SRI
-// hashes for them) and the pinned inline scripts.
+// site's own script folder, the two KaTeX files and the pinned inline scripts.
 export function buildCsp({ siteUrl, katexVersion, scriptHashes }) {
-  const katex = `https://cdn.jsdelivr.net/npm/katex@${katexVersion}/dist/`;
+  const katex = `${siteUrl}assets/katex-${katexVersion}/`;
   return [
     "default-src 'none'",
     // sitemap.xsl: browsers check an XSLT stylesheet against script-src.
     `script-src ${siteUrl}assets/js/ ${siteUrl}sitemap.xsl ${katex}katex.min.js ${katex}contrib/auto-render.min.js ${scriptHashes.join(' ')}`.trim(),
     // KaTeX output and the page scripts set inline styles.
-    `style-src ${siteUrl} 'unsafe-inline' https://fonts.googleapis.com ${katex}katex.min.css`,
-    `font-src ${siteUrl} https://fonts.gstatic.com ${katex}fonts/`,
+    `style-src ${siteUrl} 'unsafe-inline'`,
+    `font-src ${siteUrl}`,
     `img-src ${siteUrl} data: https://i.ytimg.com`,
     `connect-src ${siteUrl}`,
     'frame-src https://www.youtube-nocookie.com',

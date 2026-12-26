@@ -179,15 +179,17 @@ test('buildCsp: no inline or wildcard scripts, exact KaTeX files, YouTube frames
   assert.deepEqual(directives['script-src'], [
     'https://mqgrader.ro/math-test/assets/js/',
     'https://mqgrader.ro/math-test/sitemap.xsl',
-    'https://cdn.jsdelivr.net/npm/katex@0.18.1/dist/katex.min.js',
-    'https://cdn.jsdelivr.net/npm/katex@0.18.1/dist/contrib/auto-render.min.js',
+    'https://mqgrader.ro/math-test/assets/katex-0.18.1/katex.min.js',
+    'https://mqgrader.ro/math-test/assets/katex-0.18.1/contrib/auto-render.min.js',
     "'sha256-abc='",
   ]);
   assert.deepEqual(directives['frame-src'], ['https://www.youtube-nocookie.com']);
   assert.deepEqual(directives['frame-ancestors'], ["'none'"]);
   assert.deepEqual(directives['object-src'], ["'none'"]);
   assert.deepEqual(directives['connect-src'], ['https://mqgrader.ro/math-test/']);
-  assert.ok(directives['font-src'].includes('https://cdn.jsdelivr.net/npm/katex@0.18.1/dist/fonts/'));
+  // Styles, fonts and scripts come from the site only, never from another server.
+  assert.deepEqual(directives['font-src'], ['https://mqgrader.ro/math-test/']);
+  assert.deepEqual(directives['style-src'], ['https://mqgrader.ro/math-test/', "'unsafe-inline'"]);
 });
 
 // The real build, once, for the checks below.
@@ -336,7 +338,7 @@ test('build: the CSP allows every script the pages load, and nothing else', () =
         const url = new URL(src[1], SETTINGS.siteUrl + file).href.replace(/\?.*$/, '');
         const allowed = scriptSrc.some((s) => (s.endsWith('/') ? url.startsWith(s) : url === s));
         assert.ok(allowed, `${file}: script ${url} is not in the CSP`);
-        if (url.startsWith('https://cdn.jsdelivr.net/')) assert.match(attrs, /\sintegrity="sha384-/, `${file}: ${url} has no SRI hash`);
+        assert.ok(url.startsWith(SETTINGS.siteUrl), `${file}: script ${url} comes from another server`);
       }
     }
     assert.doesNotMatch(html, /\son[a-z]+="/, `${file}: an inline event handler would be blocked`);

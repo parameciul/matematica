@@ -2,12 +2,13 @@
 // It also runs the static page generator in memory and fails when a committed
 // file is out of date, so every future page is optimized automatically.
 // Run: node tests/validate.mjs
+import { createHash } from 'node:crypto';
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import vm from 'node:vm';
-import { buildSite, esc, KATEX_VERSION, ADMIN_FOLDER, FONTS, readArticle, countHeadings, parseClipSection, compareClipSections, subheadingCounts } from '../tools/build_pages.mjs';
+import { buildSite, esc, KATEX_VERSION, KATEX_DIR, KATEX_FILES, ADMIN_FOLDER, FONTS, readArticle, countHeadings, parseClipSection, compareClipSections, subheadingCounts } from '../tools/build_pages.mjs';
 import { checkItems, checkTrueKeys, gridPageProblems } from '../tools/results.mjs';
 
 const require = createRequire(import.meta.url);
@@ -52,6 +53,7 @@ const REQUIRED_FILES = [
   'site.webmanifest',
   'assets/img/og-image.png',
   'assets/css/style.css',
+  'assets/css/fonts.css',
   'assets/js/i18n.js',
   'assets/js/catalog.js',
   'assets/js/visibility.js',
@@ -448,7 +450,7 @@ for (const [i, m] of materials.entries()) {
     if (!html.includes('data-lang="ro"')) fail(`${page}: must contain an article with data-lang="ro"`);
     if (html.includes('data-lang="en"')) fail(`${page}: the English article lives in en/${page}`);
     if (!html.includes('data-root="../"')) fail(`${page}: body must have data-root="../"`);
-    if (!html.includes(`katex@${KATEX_VERSION}/`)) fail(`${page}: must load KaTeX ${KATEX_VERSION}`);
+    if (!html.includes(`"../${KATEX_DIR}/katex.min.js"`)) fail(`${page}: must load KaTeX ${KATEX_VERSION}`);
     checkClipSections(where, m, page, html, 'ro');
     checkNoLeftoverSlot(page, html, 'ro');
     checkNoHandHeadingIds(page, html, 'ro');
@@ -463,7 +465,7 @@ for (const [i, m] of materials.entries()) {
       if (!enHtml.includes('data-lang="en"')) fail(`${enPage}: must contain an article with data-lang="en"`);
       if (enHtml.includes('data-lang="ro"')) fail(`${enPage}: the Romanian article lives in ${page}`);
       if (!enHtml.includes('data-root="../../"')) fail(`${enPage}: body must have data-root="../../"`);
-      if (!enHtml.includes(`katex@${KATEX_VERSION}/`)) fail(`${enPage}: must load KaTeX ${KATEX_VERSION}`);
+      if (!enHtml.includes(`"../../${KATEX_DIR}/katex.min.js"`)) fail(`${enPage}: must load KaTeX ${KATEX_VERSION}`);
       checkClassMarks(enPage, enHtml);
       checkNoAnswers(enPage, enHtml);
     }
@@ -625,7 +627,7 @@ for (const f of [`${ADMIN_FOLDER}/index.html`, `${ADMIN_FOLDER}/rezultate.html`]
   if (theme < 0 || theme > head.indexOf('style.css')) {
     fail(`${f}: the head must read the saved theme before the stylesheet`);
   }
-  if (!head.includes(`<link rel="stylesheet" href="${FONTS}">`)) {
+  if (!head.includes(`<link rel="stylesheet" href="../${FONTS}?v=`)) {
     fail(`${f}: the head must load the site fonts (FONTS in tools/build_pages.mjs)`);
   }
 }
@@ -737,6 +739,39 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
   const html = read(f);
   for (const m of html.matchAll(/(?:src|href)="((?:\.\.\/)*assets\/(?:js|css)\/[^"]*)"/g)) {
     if (!m[1].includes('?v=')) fail(`${f}: ${m[0]} must carry a ?v= content hash`);
+  }
+}
+
+// A font from Google's servers sends the IP address of every visitor there,
+// students included. The site has its own copies (assets/css/fonts.css).
+for (const f of files.filter((x) => ['.html', '.css', '.js'].includes(extname(x)))) {
+  if (/fonts\.(?:googleapis|gstatic)\.com/.test(read(f))) {
+    fail(`${f}: loads a font from Google. Use the site's own fonts (assets/css/fonts.css)`);
+  }
+}
+// The formula program and its fonts come from the site too, unchanged from the
+// npm package: the page policy lets these files run.
+for (const [name, want] of Object.entries(KATEX_FILES)) {
+  const file = `${KATEX_DIR}/${name}`;
+  if (!exists(file)) {
+    fail(`${file}: missing`);
+    continue;
+  }
+  const text = read(file).replace(/\r\n/g, '\n');
+  const got = `sha384-${createHash('sha384').update(text).digest('base64')}`;
+  if (got !== want) fail(`${file}: is not the KaTeX ${KATEX_VERSION} file (KATEX_FILES in tools/build_pages.mjs)`);
+  for (const m of text.matchAll(/url\((fonts\/[^)]+\.woff2)\)/g)) {
+    if (!exists(`${KATEX_DIR}/${m[1]}`)) fail(`${file}: the file ${m[1]} is missing`);
+  }
+}
+for (const f of files.filter((x) => x.endsWith('.html'))) {
+  if (/<(?:script|link)\b[^>]*(?:src|href)="https:\/\/cdn\./.test(read(f))) {
+    fail(`${f}: loads a file from another server. Put a copy in assets/`);
+  }
+}
+if (exists(FONTS)) {
+  for (const m of read(FONTS).matchAll(/url\("\.\.\/([^"]+)"\)/g)) {
+    if (!exists(`assets/${m[1]}`)) fail(`${FONTS}: the file assets/${m[1]} is missing`);
   }
 }
 
@@ -1072,7 +1107,8 @@ if (exists('sitemap.xsl')) {
       if (data && data.grades && data.grades[String(g)] && data.grades[String(g)].intro) {
         const lang = f.startsWith('en/') ? 'en' : 'ro';
         const intro = data.grades[String(g)].intro[lang] || data.grades[String(g)].intro.ro;
-        if (intro && !src.includes(esc(intro))) fail(`${f}: must contain the full grade intro in the HTML`);
+        const words = src.replace(/<span class="lead-wait">([^<]*)<\/span>/g, '$1');
+        if (intro && !words.includes(esc(intro))) fail(`${f}: must contain the full grade intro in the HTML`);
       }
     }
   }
